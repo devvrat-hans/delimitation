@@ -1,0 +1,3 @@
+6 of 6 tasks to run; 60 bursts/seat
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(

@@ -1,0 +1,12 @@
+,0
+rows,61725
+states,36
+pcs,542
+segments,4134
+special_segments,11
+evm_total,635292105
+ac_pc_mismatches,17
+segments_without_polygon,19
+party_pc_pairs,8356
+pairs_with_any_difference,0
+abs_vote_difference,0

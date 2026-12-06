@@ -17,7 +17,15 @@ SHA-256 hashes of every raw input, as downloaded, are in [`data/raw_manifest.sha
 
 ## Phase 2+ (after the blind maps were committed): election results
 
-Added to this table once downloaded. See [blind_protocol.md](blind_protocol.md) for the ordering.
+Downloaded only **after** the phase-1 commit `cc050f5` (03:54:46 IST). See [blind_protocol.md](blind_protocol.md). Hashes: [`data/raw_manifest_phase2.sha256`](../data/raw_manifest_phase2.sha256).
+
+| Dataset | Used for | Publisher / licence |
+|---|---|---|
+| 2024 Lok Sabha, constituency-wise detailed result (ECI Statistical Report 33): EVM + postal votes per candidate, 542 PCs | Postal votes, validation, alliance grouping, PC-level robustness variant | Election Commission of India, via data.gov.in (GODL-India); CSV snapshot from the india-geodata release `electoral-results-eci-2026-11-28` |
+| 2024 Lok Sabha, details of assembly segment of PC (ECI Statistical Report 34): EVM votes per candidate per assembly segment | **Main vote data** | Election Commission of India (also republished on data.gov.in, GODL-India). Tidy CSV copy from GitHub `Axelpuff/cs2380-final-project` (`data/lok-sabha-2024/assembly-segment-candidate-results.csv`) |
+| 2019 Lok Sabha, Report 34 (West Bengal rows only) | West Bengal replication | Election Commission of India; CSV copy from the same GitHub repository (`data/lok-sabha-2019/...`) |
+
+ECI describes its statistical reports as being for academic and research purposes, with the statutory forms remaining final. We checked the 2024 segment data against Report 33 (exact match for every party in every PC).
 
 ## Licensing of this repository's outputs
 

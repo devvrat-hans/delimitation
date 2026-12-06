@@ -15,7 +15,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from delim.config import OUTPUTS, PROCESSED, ROUND_SEEDS, seats  # noqa: E402
-from delim.scoring import unit_votes, vote_context  # noqa: E402
+from delim.scoring import current_plan_units, unit_votes, vote_context  # noqa: E402
 
 P1 = OUTPUTS / "phase1_blind"
 OUT = OUTPUTS / "case_studies"
@@ -26,7 +26,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     uv = unit_votes(ELECTION)
     comp_bloc = uv[uv.kind == "comp"].drop_duplicates("name").set_index("name").bloc.to_dict()
-    u = gpd.read_file(PROCESSED / "units.gpkg", ignore_geometry=True)
+    u = current_plan_units()
     rows = []
     for code, k in seats("s543").items():
         k = int(k)

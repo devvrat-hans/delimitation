@@ -86,7 +86,7 @@ def plot_plan(d: gpd.GeoDataFrame, colors, title: str, out: Path, subtitle: str 
     plt.close(fig)
 
 
-BLOC_COLORS = {"NDA": "#f28e2b", "INDIA": "#4e79a7", "OTHERS": "#9c9c9c"}
+BLOC_COLORS = {"NDA": "#f47230", "INDIA": "#257de0", "OTHERS": "#9c9c9c"}  # validated (dataviz validator); grey = neutral "Others"
 
 
 def plot_winners(d: gpd.GeoDataFrame, bloc_col: str, title: str, out: Path, subtitle: str = "",

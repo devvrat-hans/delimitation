@@ -87,7 +87,7 @@ def _run_task(task):
 def main():
     TASKS.mkdir(parents=True, exist_ok=True)
     (OUT / "plans").mkdir(exist_ok=True)
-    scen = ["s824", "s543"] if ELECTION == "2024" else ["s824"]
+    scen = ["s824", "s543"] if ELECTION.startswith("2024") else ["s824"]
     tasks = []
     for sc in scen:
         for rnd in ROUND_SEEDS:

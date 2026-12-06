@@ -24,6 +24,15 @@ Seats are never moved between states. Every experiment is done state by state an
 * **Pieces:** each AC is split by recursive population bisection into k roughly equal-population pieces, with k chosen so a constituency in the 824-seat scenario contains about 16 pieces. This gives 13,331 pieces nationally.
 * **Votes per piece** (phase 2): each AC's votes are spread over its pieces in proportion to 2011 population. This assumes votes are **uniform within an AC**, because finer results (polling-booth level) are not published in usable form. The consequence is that our gerrymanders can only exploit differences **between** ACs, not within them. A line-drawer with booth-level data could do more, so our ranges are likely **conservative** (an underestimate of what is possible).
 
+## 3b. Votes and competitors
+
+* **Results:** 2024 Lok Sabha, official ECI figures (EVM + postal votes per candidate).
+* **Competitors:** parties of one alliance (NDA / INDIA / AIADMK front) are pooled in a state only where they did not stand against each other. Kerala's UDF and LDF are kept separate. The tables are `data/reference/alliances_2024.csv` and `alliance_state_overrides_2024.csv`.
+* **Minor parties:** a party or independent with under 3% of the statewide vote that won no 2024 seat in the state cannot win a constituency. Its votes are kept out of the seat contest, which keeps the optimiser fast.
+* **BJP seats:** a seat won by the NDA is credited to the NDA party with the most votes inside it.
+* **Surat** (BJP elected unopposed, so no votes were cast): we impute votes at Gujarat's average votes per person, using the shares of neighbouring Navsari.
+* **Validation:** scoring the actual 2024 map with this machinery reproduces all 543 winners (NDA 293, INDIA 234, others 16, BJP 240).
+
 ## 4. Rules every plan must obey
 
 1. **Contiguity:** every constituency is one connected piece. Islands and enclaves are linked to the nearest piece of their state.

@@ -1,0 +1,919 @@
+plan,scenario,round,code,comp,bloc,seats
+neutral,s543,1,AP,NDA,NDA,24
+neutral,s543,1,AP,YSRCP,OTHERS,1
+neutral,s543,1,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s543,1,AP,BJP (credited),BJP,3
+neutral,s543,1,AR,NDA,NDA,2
+neutral,s543,1,AR,INDIA,INDIA,0
+neutral,s543,1,AR,IND:TECHI RANA,OTHERS,0
+neutral,s543,1,AR,GNASURKP,OTHERS,0
+neutral,s543,1,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s543,1,AR,BJP (credited),BJP,2
+neutral,s543,1,AS,NDA,NDA,10
+neutral,s543,1,AS,INDIA:INC+ASMJTYP,INDIA,4
+neutral,s543,1,AS,BOPF,OTHERS,0
+neutral,s543,1,AS,AIUDF,OTHERS,0
+neutral,s543,1,AS,BJP (credited),BJP,9
+neutral,s543,1,BR,NDA,NDA,31
+neutral,s543,1,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,9
+neutral,s543,1,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,0
+neutral,s543,1,BR,BJP (credited),BJP,12
+neutral,s543,1,GA,NDA,NDA,1
+neutral,s543,1,GA,INDIA,INDIA,1
+neutral,s543,1,GA,RVLTGONP,OTHERS,0
+neutral,s543,1,GA,BJP (credited),BJP,1
+neutral,s543,1,GJ,NDA,NDA,25
+neutral,s543,1,GJ,INDIA:INC+AAAP,INDIA,1
+neutral,s543,1,GJ,BJP (credited),BJP,25
+neutral,s543,1,HR,NDA,NDA,5
+neutral,s543,1,HR,INDIA:INC+AAAP,INDIA,5
+neutral,s543,1,HR,BJP (credited),BJP,5
+neutral,s543,1,HP,NDA,NDA,4
+neutral,s543,1,HP,INDIA,INDIA,0
+neutral,s543,1,HP,BJP (credited),BJP,4
+neutral,s543,1,KA,NDA,NDA,21
+neutral,s543,1,KA,INDIA:INC,INDIA,7
+neutral,s543,1,KA,BJP (credited),BJP,18
+neutral,s543,1,KL,NDA,NDA,0
+neutral,s543,1,KL,UDF,INDIA,19
+neutral,s543,1,KL,LDF,INDIA,1
+neutral,s543,1,KL,BJP (credited),BJP,0
+neutral,s543,1,MP,NDA,NDA,29
+neutral,s543,1,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s543,1,MP,BSP,OTHERS,0
+neutral,s543,1,MP,BJP (credited),BJP,29
+neutral,s543,1,MH,NDA,NDA,17
+neutral,s543,1,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,31
+neutral,s543,1,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,0
+neutral,s543,1,MH,BJP (credited),BJP,11
+neutral,s543,1,MN,NDA,NDA,0
+neutral,s543,1,MN,INDIA,INDIA,2
+neutral,s543,1,MN,RPPRINAT,OTHERS,0
+neutral,s543,1,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s543,1,MN,BJP (credited),BJP,0
+neutral,s543,1,ML,NDA,NDA,0
+neutral,s543,1,ML,INDIA:INC,INDIA,1
+neutral,s543,1,ML,VOTPP,OTHERS,1
+neutral,s543,1,ML,BJP (credited),BJP,0
+neutral,s543,1,MZ,NDA,NDA,0
+neutral,s543,1,MZ,ZPM,OTHERS,1
+neutral,s543,1,MZ,MNF,OTHERS,0
+neutral,s543,1,MZ,INDIA,INDIA,0
+neutral,s543,1,MZ,BJP (credited),BJP,0
+neutral,s543,1,NL,NDA,NDA,0
+neutral,s543,1,NL,INDIA,INDIA,1
+neutral,s543,1,NL,BJP (credited),BJP,0
+neutral,s543,1,OD,NDA,NDA,20
+neutral,s543,1,OD,BJD,OTHERS,0
+neutral,s543,1,OD,INDIA:INC+JMM,INDIA,1
+neutral,s543,1,OD,BJP (credited),BJP,20
+neutral,s543,1,PB,NDA,NDA,0
+neutral,s543,1,PB,INDIA:INC,INDIA,7
+neutral,s543,1,PB,INDIA:AAAP,INDIA,5
+neutral,s543,1,PB,SAD,OTHERS,0
+neutral,s543,1,PB,SAD(M),OTHERS,0
+neutral,s543,1,PB,IND:AMRITPAL SINGH,OTHERS,1
+neutral,s543,1,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s543,1,PB,BJP (credited),BJP,0
+neutral,s543,1,RJ,NDA,NDA,15
+neutral,s543,1,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,10
+neutral,s543,1,RJ,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,1,RJ,BJP (credited),BJP,15
+neutral,s543,1,SK,NDA,NDA,1
+neutral,s543,1,SK,CAPS,OTHERS,0
+neutral,s543,1,SK,SDF,OTHERS,0
+neutral,s543,1,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s543,1,SK,NDA-sep:BJP,NDA,0
+neutral,s543,1,SK,BJP (credited),BJP,0
+neutral,s543,1,TN,NDA,NDA,0
+neutral,s543,1,TN,INDIA,INDIA,39
+neutral,s543,1,TN,ADMK+,OTHERS,0
+neutral,s543,1,TN,NTK,OTHERS,0
+neutral,s543,1,TN,BJP (credited),BJP,0
+neutral,s543,1,TR,NDA,NDA,2
+neutral,s543,1,TR,INDIA,INDIA,0
+neutral,s543,1,TR,BJP (credited),BJP,2
+neutral,s543,1,UP,NDA,NDA,37
+neutral,s543,1,UP,INDIA:SP+INC+AITC,INDIA,43
+neutral,s543,1,UP,BSP,OTHERS,0
+neutral,s543,1,UP,ASPKR,OTHERS,0
+neutral,s543,1,UP,BJP (credited),BJP,36
+neutral,s543,1,WB,NDA,NDA,9
+neutral,s543,1,WB,INDIA:AITC,INDIA,32
+neutral,s543,1,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s543,1,WB,BJP (credited),BJP,9
+neutral,s543,1,CT,NDA,NDA,11
+neutral,s543,1,CT,INDIA:INC,INDIA,0
+neutral,s543,1,CT,BJP (credited),BJP,11
+neutral,s543,1,JH,NDA,NDA,10
+neutral,s543,1,JH,INDIA:INC+JMM+RJD,INDIA,4
+neutral,s543,1,JH,BJP (credited),BJP,10
+neutral,s543,1,UK,NDA,NDA,5
+neutral,s543,1,UK,INDIA,INDIA,0
+neutral,s543,1,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s543,1,UK,BJP (credited),BJP,5
+neutral,s543,1,TG,NDA,NDA,10
+neutral,s543,1,TG,INDIA:INC,INDIA,7
+neutral,s543,1,TG,BHRS,OTHERS,0
+neutral,s543,1,TG,AIMIM,OTHERS,0
+neutral,s543,1,TG,BJP (credited),BJP,10
+neutral,s543,1,AN,NDA,NDA,1
+neutral,s543,1,AN,INDIA:INC,INDIA,0
+neutral,s543,1,AN,ANDC,OTHERS,0
+neutral,s543,1,AN,BJP (credited),BJP,1
+neutral,s543,1,CH,NDA,NDA,0
+neutral,s543,1,CH,INDIA,INDIA,1
+neutral,s543,1,CH,BJP (credited),BJP,0
+neutral,s543,1,DH,NDA,NDA,2
+neutral,s543,1,DH,INDIA:INC,INDIA,0
+neutral,s543,1,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s543,1,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,1,DH,BJP (credited),BJP,2
+neutral,s543,1,DL,NDA,NDA,7
+neutral,s543,1,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s543,1,DL,BJP (credited),BJP,7
+neutral,s543,1,LD,NDA,NDA,0
+neutral,s543,1,LD,INDIA:INC,INDIA,1
+neutral,s543,1,LD,INDIA:NCPSP,INDIA,0
+neutral,s543,1,LD,BJP (credited),BJP,0
+neutral,s543,1,PY,NDA,NDA,0
+neutral,s543,1,PY,INDIA,INDIA,1
+neutral,s543,1,PY,NTK,OTHERS,0
+neutral,s543,1,PY,ADMK+,OTHERS,0
+neutral,s543,1,PY,BJP (credited),BJP,0
+neutral,s543,1,JK,NDA,NDA,1
+neutral,s543,1,JK,INDIA:JKN+INC,INDIA,3
+neutral,s543,1,JK,IND:ABDUL RASHID SHEIKH,OTHERS,1
+neutral,s543,1,JK,JKPDP,OTHERS,0
+neutral,s543,1,JK,JAKAP,OTHERS,0
+neutral,s543,1,JK,JPC,OTHERS,0
+neutral,s543,1,JK,BJP (credited),BJP,1
+neutral,s543,1,LA,NDA,NDA,0
+neutral,s543,1,LA,IND:MOHMAD HANEEFA,OTHERS,1
+neutral,s543,1,LA,INDIA,INDIA,0
+neutral,s543,1,LA,BJP (credited),BJP,0
+neutral,s543,2,AP,NDA,NDA,24
+neutral,s543,2,AP,YSRCP,OTHERS,1
+neutral,s543,2,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s543,2,AP,BJP (credited),BJP,3
+neutral,s543,2,AR,NDA,NDA,2
+neutral,s543,2,AR,INDIA,INDIA,0
+neutral,s543,2,AR,IND:TECHI RANA,OTHERS,0
+neutral,s543,2,AR,GNASURKP,OTHERS,0
+neutral,s543,2,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s543,2,AR,BJP (credited),BJP,2
+neutral,s543,2,AS,NDA,NDA,12
+neutral,s543,2,AS,INDIA:INC+ASMJTYP,INDIA,2
+neutral,s543,2,AS,BOPF,OTHERS,0
+neutral,s543,2,AS,AIUDF,OTHERS,0
+neutral,s543,2,AS,BJP (credited),BJP,11
+neutral,s543,2,BR,NDA,NDA,32
+neutral,s543,2,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,8
+neutral,s543,2,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,0
+neutral,s543,2,BR,BJP (credited),BJP,13
+neutral,s543,2,GA,NDA,NDA,1
+neutral,s543,2,GA,INDIA,INDIA,1
+neutral,s543,2,GA,RVLTGONP,OTHERS,0
+neutral,s543,2,GA,BJP (credited),BJP,1
+neutral,s543,2,GJ,NDA,NDA,25
+neutral,s543,2,GJ,INDIA:INC+AAAP,INDIA,1
+neutral,s543,2,GJ,BJP (credited),BJP,25
+neutral,s543,2,HR,NDA,NDA,5
+neutral,s543,2,HR,INDIA:INC+AAAP,INDIA,5
+neutral,s543,2,HR,BJP (credited),BJP,5
+neutral,s543,2,HP,NDA,NDA,4
+neutral,s543,2,HP,INDIA,INDIA,0
+neutral,s543,2,HP,BJP (credited),BJP,4
+neutral,s543,2,KA,NDA,NDA,20
+neutral,s543,2,KA,INDIA:INC,INDIA,8
+neutral,s543,2,KA,BJP (credited),BJP,18
+neutral,s543,2,KL,NDA,NDA,0
+neutral,s543,2,KL,UDF,INDIA,20
+neutral,s543,2,KL,LDF,INDIA,0
+neutral,s543,2,KL,BJP (credited),BJP,0
+neutral,s543,2,MP,NDA,NDA,29
+neutral,s543,2,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s543,2,MP,BSP,OTHERS,0
+neutral,s543,2,MP,BJP (credited),BJP,29
+neutral,s543,2,MH,NDA,NDA,16
+neutral,s543,2,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,31
+neutral,s543,2,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,1
+neutral,s543,2,MH,BJP (credited),BJP,10
+neutral,s543,2,MN,NDA,NDA,0
+neutral,s543,2,MN,INDIA,INDIA,2
+neutral,s543,2,MN,RPPRINAT,OTHERS,0
+neutral,s543,2,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s543,2,MN,BJP (credited),BJP,0
+neutral,s543,2,ML,NDA,NDA,0
+neutral,s543,2,ML,INDIA:INC,INDIA,1
+neutral,s543,2,ML,VOTPP,OTHERS,1
+neutral,s543,2,ML,BJP (credited),BJP,0
+neutral,s543,2,MZ,NDA,NDA,0
+neutral,s543,2,MZ,ZPM,OTHERS,1
+neutral,s543,2,MZ,MNF,OTHERS,0
+neutral,s543,2,MZ,INDIA,INDIA,0
+neutral,s543,2,MZ,BJP (credited),BJP,0
+neutral,s543,2,NL,NDA,NDA,0
+neutral,s543,2,NL,INDIA,INDIA,1
+neutral,s543,2,NL,BJP (credited),BJP,0
+neutral,s543,2,OD,NDA,NDA,19
+neutral,s543,2,OD,BJD,OTHERS,1
+neutral,s543,2,OD,INDIA:INC+JMM,INDIA,1
+neutral,s543,2,OD,BJP (credited),BJP,19
+neutral,s543,2,PB,NDA,NDA,0
+neutral,s543,2,PB,INDIA:INC,INDIA,7
+neutral,s543,2,PB,INDIA:AAAP,INDIA,4
+neutral,s543,2,PB,SAD,OTHERS,1
+neutral,s543,2,PB,SAD(M),OTHERS,0
+neutral,s543,2,PB,IND:AMRITPAL SINGH,OTHERS,1
+neutral,s543,2,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s543,2,PB,BJP (credited),BJP,0
+neutral,s543,2,RJ,NDA,NDA,15
+neutral,s543,2,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,10
+neutral,s543,2,RJ,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,2,RJ,BJP (credited),BJP,15
+neutral,s543,2,SK,NDA,NDA,1
+neutral,s543,2,SK,CAPS,OTHERS,0
+neutral,s543,2,SK,SDF,OTHERS,0
+neutral,s543,2,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s543,2,SK,NDA-sep:BJP,NDA,0
+neutral,s543,2,SK,BJP (credited),BJP,0
+neutral,s543,2,TN,NDA,NDA,0
+neutral,s543,2,TN,INDIA,INDIA,39
+neutral,s543,2,TN,ADMK+,OTHERS,0
+neutral,s543,2,TN,NTK,OTHERS,0
+neutral,s543,2,TN,BJP (credited),BJP,0
+neutral,s543,2,TR,NDA,NDA,2
+neutral,s543,2,TR,INDIA,INDIA,0
+neutral,s543,2,TR,BJP (credited),BJP,2
+neutral,s543,2,UP,NDA,NDA,38
+neutral,s543,2,UP,INDIA:SP+INC+AITC,INDIA,42
+neutral,s543,2,UP,BSP,OTHERS,0
+neutral,s543,2,UP,ASPKR,OTHERS,0
+neutral,s543,2,UP,BJP (credited),BJP,37
+neutral,s543,2,WB,NDA,NDA,10
+neutral,s543,2,WB,INDIA:AITC,INDIA,31
+neutral,s543,2,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s543,2,WB,BJP (credited),BJP,10
+neutral,s543,2,CT,NDA,NDA,11
+neutral,s543,2,CT,INDIA:INC,INDIA,0
+neutral,s543,2,CT,BJP (credited),BJP,11
+neutral,s543,2,JH,NDA,NDA,10
+neutral,s543,2,JH,INDIA:INC+JMM+RJD,INDIA,4
+neutral,s543,2,JH,BJP (credited),BJP,10
+neutral,s543,2,UK,NDA,NDA,5
+neutral,s543,2,UK,INDIA,INDIA,0
+neutral,s543,2,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s543,2,UK,BJP (credited),BJP,5
+neutral,s543,2,TG,NDA,NDA,10
+neutral,s543,2,TG,INDIA:INC,INDIA,7
+neutral,s543,2,TG,BHRS,OTHERS,0
+neutral,s543,2,TG,AIMIM,OTHERS,0
+neutral,s543,2,TG,BJP (credited),BJP,10
+neutral,s543,2,AN,NDA,NDA,1
+neutral,s543,2,AN,INDIA:INC,INDIA,0
+neutral,s543,2,AN,ANDC,OTHERS,0
+neutral,s543,2,AN,BJP (credited),BJP,1
+neutral,s543,2,CH,NDA,NDA,0
+neutral,s543,2,CH,INDIA,INDIA,1
+neutral,s543,2,CH,BJP (credited),BJP,0
+neutral,s543,2,DH,NDA,NDA,2
+neutral,s543,2,DH,INDIA:INC,INDIA,0
+neutral,s543,2,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s543,2,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,2,DH,BJP (credited),BJP,2
+neutral,s543,2,DL,NDA,NDA,7
+neutral,s543,2,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s543,2,DL,BJP (credited),BJP,7
+neutral,s543,2,LD,NDA,NDA,0
+neutral,s543,2,LD,INDIA:INC,INDIA,1
+neutral,s543,2,LD,INDIA:NCPSP,INDIA,0
+neutral,s543,2,LD,BJP (credited),BJP,0
+neutral,s543,2,PY,NDA,NDA,0
+neutral,s543,2,PY,INDIA,INDIA,1
+neutral,s543,2,PY,NTK,OTHERS,0
+neutral,s543,2,PY,ADMK+,OTHERS,0
+neutral,s543,2,PY,BJP (credited),BJP,0
+neutral,s543,2,JK,NDA,NDA,1
+neutral,s543,2,JK,INDIA:JKN+INC,INDIA,3
+neutral,s543,2,JK,IND:ABDUL RASHID SHEIKH,OTHERS,1
+neutral,s543,2,JK,JKPDP,OTHERS,0
+neutral,s543,2,JK,JAKAP,OTHERS,0
+neutral,s543,2,JK,JPC,OTHERS,0
+neutral,s543,2,JK,BJP (credited),BJP,1
+neutral,s543,2,LA,NDA,NDA,0
+neutral,s543,2,LA,IND:MOHMAD HANEEFA,OTHERS,1
+neutral,s543,2,LA,INDIA,INDIA,0
+neutral,s543,2,LA,BJP (credited),BJP,0
+neutral,s543,3,AP,NDA,NDA,24
+neutral,s543,3,AP,YSRCP,OTHERS,1
+neutral,s543,3,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s543,3,AP,BJP (credited),BJP,4
+neutral,s543,3,AR,NDA,NDA,2
+neutral,s543,3,AR,INDIA,INDIA,0
+neutral,s543,3,AR,IND:TECHI RANA,OTHERS,0
+neutral,s543,3,AR,GNASURKP,OTHERS,0
+neutral,s543,3,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s543,3,AR,BJP (credited),BJP,2
+neutral,s543,3,AS,NDA,NDA,11
+neutral,s543,3,AS,INDIA:INC+ASMJTYP,INDIA,3
+neutral,s543,3,AS,BOPF,OTHERS,0
+neutral,s543,3,AS,AIUDF,OTHERS,0
+neutral,s543,3,AS,BJP (credited),BJP,9
+neutral,s543,3,BR,NDA,NDA,31
+neutral,s543,3,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,9
+neutral,s543,3,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,0
+neutral,s543,3,BR,BJP (credited),BJP,10
+neutral,s543,3,GA,NDA,NDA,1
+neutral,s543,3,GA,INDIA,INDIA,1
+neutral,s543,3,GA,RVLTGONP,OTHERS,0
+neutral,s543,3,GA,BJP (credited),BJP,1
+neutral,s543,3,GJ,NDA,NDA,25
+neutral,s543,3,GJ,INDIA:INC+AAAP,INDIA,1
+neutral,s543,3,GJ,BJP (credited),BJP,25
+neutral,s543,3,HR,NDA,NDA,5
+neutral,s543,3,HR,INDIA:INC+AAAP,INDIA,5
+neutral,s543,3,HR,BJP (credited),BJP,5
+neutral,s543,3,HP,NDA,NDA,4
+neutral,s543,3,HP,INDIA,INDIA,0
+neutral,s543,3,HP,BJP (credited),BJP,4
+neutral,s543,3,KA,NDA,NDA,21
+neutral,s543,3,KA,INDIA:INC,INDIA,7
+neutral,s543,3,KA,BJP (credited),BJP,18
+neutral,s543,3,KL,NDA,NDA,0
+neutral,s543,3,KL,UDF,INDIA,19
+neutral,s543,3,KL,LDF,INDIA,1
+neutral,s543,3,KL,BJP (credited),BJP,0
+neutral,s543,3,MP,NDA,NDA,29
+neutral,s543,3,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s543,3,MP,BSP,OTHERS,0
+neutral,s543,3,MP,BJP (credited),BJP,29
+neutral,s543,3,MH,NDA,NDA,19
+neutral,s543,3,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,29
+neutral,s543,3,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,0
+neutral,s543,3,MH,BJP (credited),BJP,12
+neutral,s543,3,MN,NDA,NDA,0
+neutral,s543,3,MN,INDIA,INDIA,2
+neutral,s543,3,MN,RPPRINAT,OTHERS,0
+neutral,s543,3,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s543,3,MN,BJP (credited),BJP,0
+neutral,s543,3,ML,NDA,NDA,0
+neutral,s543,3,ML,INDIA:INC,INDIA,1
+neutral,s543,3,ML,VOTPP,OTHERS,1
+neutral,s543,3,ML,BJP (credited),BJP,0
+neutral,s543,3,MZ,NDA,NDA,0
+neutral,s543,3,MZ,ZPM,OTHERS,1
+neutral,s543,3,MZ,MNF,OTHERS,0
+neutral,s543,3,MZ,INDIA,INDIA,0
+neutral,s543,3,MZ,BJP (credited),BJP,0
+neutral,s543,3,NL,NDA,NDA,0
+neutral,s543,3,NL,INDIA,INDIA,1
+neutral,s543,3,NL,BJP (credited),BJP,0
+neutral,s543,3,OD,NDA,NDA,20
+neutral,s543,3,OD,BJD,OTHERS,0
+neutral,s543,3,OD,INDIA:INC+JMM,INDIA,1
+neutral,s543,3,OD,BJP (credited),BJP,20
+neutral,s543,3,PB,NDA,NDA,0
+neutral,s543,3,PB,INDIA:INC,INDIA,7
+neutral,s543,3,PB,INDIA:AAAP,INDIA,4
+neutral,s543,3,PB,SAD,OTHERS,1
+neutral,s543,3,PB,SAD(M),OTHERS,0
+neutral,s543,3,PB,IND:AMRITPAL SINGH,OTHERS,1
+neutral,s543,3,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s543,3,PB,BJP (credited),BJP,0
+neutral,s543,3,RJ,NDA,NDA,16
+neutral,s543,3,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,9
+neutral,s543,3,RJ,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,3,RJ,BJP (credited),BJP,16
+neutral,s543,3,SK,NDA,NDA,1
+neutral,s543,3,SK,CAPS,OTHERS,0
+neutral,s543,3,SK,SDF,OTHERS,0
+neutral,s543,3,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s543,3,SK,NDA-sep:BJP,NDA,0
+neutral,s543,3,SK,BJP (credited),BJP,0
+neutral,s543,3,TN,NDA,NDA,0
+neutral,s543,3,TN,INDIA,INDIA,39
+neutral,s543,3,TN,ADMK+,OTHERS,0
+neutral,s543,3,TN,NTK,OTHERS,0
+neutral,s543,3,TN,BJP (credited),BJP,0
+neutral,s543,3,TR,NDA,NDA,2
+neutral,s543,3,TR,INDIA,INDIA,0
+neutral,s543,3,TR,BJP (credited),BJP,2
+neutral,s543,3,UP,NDA,NDA,35
+neutral,s543,3,UP,INDIA:SP+INC+AITC,INDIA,45
+neutral,s543,3,UP,BSP,OTHERS,0
+neutral,s543,3,UP,ASPKR,OTHERS,0
+neutral,s543,3,UP,BJP (credited),BJP,34
+neutral,s543,3,WB,NDA,NDA,10
+neutral,s543,3,WB,INDIA:AITC,INDIA,31
+neutral,s543,3,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s543,3,WB,BJP (credited),BJP,10
+neutral,s543,3,CT,NDA,NDA,11
+neutral,s543,3,CT,INDIA:INC,INDIA,0
+neutral,s543,3,CT,BJP (credited),BJP,11
+neutral,s543,3,JH,NDA,NDA,9
+neutral,s543,3,JH,INDIA:INC+JMM+RJD,INDIA,5
+neutral,s543,3,JH,BJP (credited),BJP,9
+neutral,s543,3,UK,NDA,NDA,5
+neutral,s543,3,UK,INDIA,INDIA,0
+neutral,s543,3,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s543,3,UK,BJP (credited),BJP,5
+neutral,s543,3,TG,NDA,NDA,10
+neutral,s543,3,TG,INDIA:INC,INDIA,6
+neutral,s543,3,TG,BHRS,OTHERS,0
+neutral,s543,3,TG,AIMIM,OTHERS,1
+neutral,s543,3,TG,BJP (credited),BJP,10
+neutral,s543,3,AN,NDA,NDA,1
+neutral,s543,3,AN,INDIA:INC,INDIA,0
+neutral,s543,3,AN,ANDC,OTHERS,0
+neutral,s543,3,AN,BJP (credited),BJP,1
+neutral,s543,3,CH,NDA,NDA,0
+neutral,s543,3,CH,INDIA,INDIA,1
+neutral,s543,3,CH,BJP (credited),BJP,0
+neutral,s543,3,DH,NDA,NDA,2
+neutral,s543,3,DH,INDIA:INC,INDIA,0
+neutral,s543,3,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s543,3,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s543,3,DH,BJP (credited),BJP,2
+neutral,s543,3,DL,NDA,NDA,7
+neutral,s543,3,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s543,3,DL,BJP (credited),BJP,7
+neutral,s543,3,LD,NDA,NDA,0
+neutral,s543,3,LD,INDIA:INC,INDIA,1
+neutral,s543,3,LD,INDIA:NCPSP,INDIA,0
+neutral,s543,3,LD,BJP (credited),BJP,0
+neutral,s543,3,PY,NDA,NDA,0
+neutral,s543,3,PY,INDIA,INDIA,1
+neutral,s543,3,PY,NTK,OTHERS,0
+neutral,s543,3,PY,ADMK+,OTHERS,0
+neutral,s543,3,PY,BJP (credited),BJP,0
+neutral,s543,3,JK,NDA,NDA,1
+neutral,s543,3,JK,INDIA:JKN+INC,INDIA,3
+neutral,s543,3,JK,IND:ABDUL RASHID SHEIKH,OTHERS,1
+neutral,s543,3,JK,JKPDP,OTHERS,0
+neutral,s543,3,JK,JAKAP,OTHERS,0
+neutral,s543,3,JK,JPC,OTHERS,0
+neutral,s543,3,JK,BJP (credited),BJP,1
+neutral,s543,3,LA,NDA,NDA,0
+neutral,s543,3,LA,IND:MOHMAD HANEEFA,OTHERS,1
+neutral,s543,3,LA,INDIA,INDIA,0
+neutral,s543,3,LA,BJP (credited),BJP,0
+neutral,s824,1,AP,NDA,NDA,34
+neutral,s824,1,AP,YSRCP,OTHERS,4
+neutral,s824,1,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s824,1,AP,BJP (credited),BJP,5
+neutral,s824,1,AR,NDA,NDA,3
+neutral,s824,1,AR,INDIA,INDIA,0
+neutral,s824,1,AR,IND:TECHI RANA,OTHERS,0
+neutral,s824,1,AR,GNASURKP,OTHERS,0
+neutral,s824,1,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s824,1,AR,BJP (credited),BJP,3
+neutral,s824,1,AS,NDA,NDA,16
+neutral,s824,1,AS,INDIA:INC+ASMJTYP,INDIA,5
+neutral,s824,1,AS,BOPF,OTHERS,0
+neutral,s824,1,AS,AIUDF,OTHERS,0
+neutral,s824,1,AS,BJP (credited),BJP,12
+neutral,s824,1,BR,NDA,NDA,48
+neutral,s824,1,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,12
+neutral,s824,1,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,0
+neutral,s824,1,BR,BJP (credited),BJP,19
+neutral,s824,1,GA,NDA,NDA,2
+neutral,s824,1,GA,INDIA,INDIA,1
+neutral,s824,1,GA,RVLTGONP,OTHERS,0
+neutral,s824,1,GA,BJP (credited),BJP,2
+neutral,s824,1,GJ,NDA,NDA,37
+neutral,s824,1,GJ,INDIA:INC+AAAP,INDIA,2
+neutral,s824,1,GJ,BJP (credited),BJP,37
+neutral,s824,1,HR,NDA,NDA,7
+neutral,s824,1,HR,INDIA:INC+AAAP,INDIA,8
+neutral,s824,1,HR,BJP (credited),BJP,7
+neutral,s824,1,HP,NDA,NDA,6
+neutral,s824,1,HP,INDIA,INDIA,0
+neutral,s824,1,HP,BJP (credited),BJP,6
+neutral,s824,1,KA,NDA,NDA,28
+neutral,s824,1,KA,INDIA:INC,INDIA,14
+neutral,s824,1,KA,BJP (credited),BJP,26
+neutral,s824,1,KL,NDA,NDA,1
+neutral,s824,1,KL,UDF,INDIA,28
+neutral,s824,1,KL,LDF,INDIA,1
+neutral,s824,1,KL,BJP (credited),BJP,1
+neutral,s824,1,MP,NDA,NDA,44
+neutral,s824,1,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s824,1,MP,BSP,OTHERS,0
+neutral,s824,1,MP,BJP (credited),BJP,44
+neutral,s824,1,MH,NDA,NDA,29
+neutral,s824,1,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,43
+neutral,s824,1,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,0
+neutral,s824,1,MH,BJP (credited),BJP,18
+neutral,s824,1,MN,NDA,NDA,0
+neutral,s824,1,MN,INDIA,INDIA,3
+neutral,s824,1,MN,RPPRINAT,OTHERS,0
+neutral,s824,1,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s824,1,MN,BJP (credited),BJP,0
+neutral,s824,1,ML,NDA,NDA,0
+neutral,s824,1,ML,INDIA:INC,INDIA,1
+neutral,s824,1,ML,VOTPP,OTHERS,2
+neutral,s824,1,ML,BJP (credited),BJP,0
+neutral,s824,1,MZ,NDA,NDA,0
+neutral,s824,1,MZ,ZPM,OTHERS,2
+neutral,s824,1,MZ,MNF,OTHERS,0
+neutral,s824,1,MZ,INDIA,INDIA,0
+neutral,s824,1,MZ,BJP (credited),BJP,0
+neutral,s824,1,NL,NDA,NDA,0
+neutral,s824,1,NL,INDIA,INDIA,2
+neutral,s824,1,NL,BJP (credited),BJP,0
+neutral,s824,1,OD,NDA,NDA,31
+neutral,s824,1,OD,BJD,OTHERS,0
+neutral,s824,1,OD,INDIA:INC+JMM,INDIA,1
+neutral,s824,1,OD,BJP (credited),BJP,31
+neutral,s824,1,PB,NDA,NDA,0
+neutral,s824,1,PB,INDIA:INC,INDIA,10
+neutral,s824,1,PB,INDIA:AAAP,INDIA,8
+neutral,s824,1,PB,SAD,OTHERS,1
+neutral,s824,1,PB,SAD(M),OTHERS,0
+neutral,s824,1,PB,IND:AMRITPAL SINGH,OTHERS,1
+neutral,s824,1,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s824,1,PB,BJP (credited),BJP,0
+neutral,s824,1,RJ,NDA,NDA,21
+neutral,s824,1,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,16
+neutral,s824,1,RJ,INDIA:BHRTADVSIP,INDIA,1
+neutral,s824,1,RJ,BJP (credited),BJP,21
+neutral,s824,1,SK,NDA,NDA,2
+neutral,s824,1,SK,CAPS,OTHERS,0
+neutral,s824,1,SK,SDF,OTHERS,0
+neutral,s824,1,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s824,1,SK,NDA-sep:BJP,NDA,0
+neutral,s824,1,SK,BJP (credited),BJP,0
+neutral,s824,1,TN,NDA,NDA,0
+neutral,s824,1,TN,INDIA,INDIA,59
+neutral,s824,1,TN,ADMK+,OTHERS,0
+neutral,s824,1,TN,NTK,OTHERS,0
+neutral,s824,1,TN,BJP (credited),BJP,0
+neutral,s824,1,TR,NDA,NDA,3
+neutral,s824,1,TR,INDIA,INDIA,0
+neutral,s824,1,TR,BJP (credited),BJP,3
+neutral,s824,1,UP,NDA,NDA,57
+neutral,s824,1,UP,INDIA:SP+INC+AITC,INDIA,62
+neutral,s824,1,UP,BSP,OTHERS,0
+neutral,s824,1,UP,ASPKR,OTHERS,1
+neutral,s824,1,UP,BJP (credited),BJP,56
+neutral,s824,1,WB,NDA,NDA,17
+neutral,s824,1,WB,INDIA:AITC,INDIA,45
+neutral,s824,1,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s824,1,WB,BJP (credited),BJP,17
+neutral,s824,1,CT,NDA,NDA,17
+neutral,s824,1,CT,INDIA:INC,INDIA,0
+neutral,s824,1,CT,BJP (credited),BJP,17
+neutral,s824,1,JH,NDA,NDA,15
+neutral,s824,1,JH,INDIA:INC+JMM+RJD,INDIA,6
+neutral,s824,1,JH,BJP (credited),BJP,15
+neutral,s824,1,UK,NDA,NDA,8
+neutral,s824,1,UK,INDIA,INDIA,0
+neutral,s824,1,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s824,1,UK,BJP (credited),BJP,8
+neutral,s824,1,TG,NDA,NDA,14
+neutral,s824,1,TG,INDIA:INC,INDIA,11
+neutral,s824,1,TG,BHRS,OTHERS,0
+neutral,s824,1,TG,AIMIM,OTHERS,1
+neutral,s824,1,TG,BJP (credited),BJP,14
+neutral,s824,1,AN,NDA,NDA,2
+neutral,s824,1,AN,INDIA:INC,INDIA,0
+neutral,s824,1,AN,ANDC,OTHERS,0
+neutral,s824,1,AN,BJP (credited),BJP,2
+neutral,s824,1,CH,NDA,NDA,0
+neutral,s824,1,CH,INDIA,INDIA,2
+neutral,s824,1,CH,BJP (credited),BJP,0
+neutral,s824,1,DH,NDA,NDA,3
+neutral,s824,1,DH,INDIA:INC,INDIA,0
+neutral,s824,1,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s824,1,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s824,1,DH,BJP (credited),BJP,3
+neutral,s824,1,DL,NDA,NDA,11
+neutral,s824,1,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s824,1,DL,BJP (credited),BJP,11
+neutral,s824,1,LD,NDA,NDA,0
+neutral,s824,1,LD,INDIA:INC,INDIA,2
+neutral,s824,1,LD,INDIA:NCPSP,INDIA,0
+neutral,s824,1,LD,BJP (credited),BJP,0
+neutral,s824,1,PY,NDA,NDA,0
+neutral,s824,1,PY,INDIA,INDIA,2
+neutral,s824,1,PY,NTK,OTHERS,0
+neutral,s824,1,PY,ADMK+,OTHERS,0
+neutral,s824,1,PY,BJP (credited),BJP,0
+neutral,s824,1,JK,NDA,NDA,2
+neutral,s824,1,JK,INDIA:JKN+INC,INDIA,5
+neutral,s824,1,JK,IND:ABDUL RASHID SHEIKH,OTHERS,1
+neutral,s824,1,JK,JKPDP,OTHERS,0
+neutral,s824,1,JK,JAKAP,OTHERS,0
+neutral,s824,1,JK,JPC,OTHERS,0
+neutral,s824,1,JK,BJP (credited),BJP,2
+neutral,s824,1,LA,NDA,NDA,0
+neutral,s824,1,LA,IND:MOHMAD HANEEFA,OTHERS,2
+neutral,s824,1,LA,INDIA,INDIA,0
+neutral,s824,1,LA,BJP (credited),BJP,0
+neutral,s824,2,AP,NDA,NDA,36
+neutral,s824,2,AP,YSRCP,OTHERS,2
+neutral,s824,2,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s824,2,AP,BJP (credited),BJP,7
+neutral,s824,2,AR,NDA,NDA,3
+neutral,s824,2,AR,INDIA,INDIA,0
+neutral,s824,2,AR,IND:TECHI RANA,OTHERS,0
+neutral,s824,2,AR,GNASURKP,OTHERS,0
+neutral,s824,2,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s824,2,AR,BJP (credited),BJP,3
+neutral,s824,2,AS,NDA,NDA,16
+neutral,s824,2,AS,INDIA:INC+ASMJTYP,INDIA,5
+neutral,s824,2,AS,BOPF,OTHERS,0
+neutral,s824,2,AS,AIUDF,OTHERS,0
+neutral,s824,2,AS,BJP (credited),BJP,14
+neutral,s824,2,BR,NDA,NDA,47
+neutral,s824,2,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,12
+neutral,s824,2,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,1
+neutral,s824,2,BR,BJP (credited),BJP,18
+neutral,s824,2,GA,NDA,NDA,2
+neutral,s824,2,GA,INDIA,INDIA,1
+neutral,s824,2,GA,RVLTGONP,OTHERS,0
+neutral,s824,2,GA,BJP (credited),BJP,2
+neutral,s824,2,GJ,NDA,NDA,38
+neutral,s824,2,GJ,INDIA:INC+AAAP,INDIA,1
+neutral,s824,2,GJ,BJP (credited),BJP,38
+neutral,s824,2,HR,NDA,NDA,6
+neutral,s824,2,HR,INDIA:INC+AAAP,INDIA,9
+neutral,s824,2,HR,BJP (credited),BJP,6
+neutral,s824,2,HP,NDA,NDA,6
+neutral,s824,2,HP,INDIA,INDIA,0
+neutral,s824,2,HP,BJP (credited),BJP,6
+neutral,s824,2,KA,NDA,NDA,30
+neutral,s824,2,KA,INDIA:INC,INDIA,12
+neutral,s824,2,KA,BJP (credited),BJP,28
+neutral,s824,2,KL,NDA,NDA,0
+neutral,s824,2,KL,UDF,INDIA,28
+neutral,s824,2,KL,LDF,INDIA,2
+neutral,s824,2,KL,BJP (credited),BJP,0
+neutral,s824,2,MP,NDA,NDA,44
+neutral,s824,2,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s824,2,MP,BSP,OTHERS,0
+neutral,s824,2,MP,BJP (credited),BJP,44
+neutral,s824,2,MH,NDA,NDA,27
+neutral,s824,2,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,44
+neutral,s824,2,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,1
+neutral,s824,2,MH,BJP (credited),BJP,16
+neutral,s824,2,MN,NDA,NDA,0
+neutral,s824,2,MN,INDIA,INDIA,3
+neutral,s824,2,MN,RPPRINAT,OTHERS,0
+neutral,s824,2,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s824,2,MN,BJP (credited),BJP,0
+neutral,s824,2,ML,NDA,NDA,0
+neutral,s824,2,ML,INDIA:INC,INDIA,1
+neutral,s824,2,ML,VOTPP,OTHERS,2
+neutral,s824,2,ML,BJP (credited),BJP,0
+neutral,s824,2,MZ,NDA,NDA,0
+neutral,s824,2,MZ,ZPM,OTHERS,2
+neutral,s824,2,MZ,MNF,OTHERS,0
+neutral,s824,2,MZ,INDIA,INDIA,0
+neutral,s824,2,MZ,BJP (credited),BJP,0
+neutral,s824,2,NL,NDA,NDA,0
+neutral,s824,2,NL,INDIA,INDIA,2
+neutral,s824,2,NL,BJP (credited),BJP,0
+neutral,s824,2,OD,NDA,NDA,31
+neutral,s824,2,OD,BJD,OTHERS,0
+neutral,s824,2,OD,INDIA:INC+JMM,INDIA,1
+neutral,s824,2,OD,BJP (credited),BJP,31
+neutral,s824,2,PB,NDA,NDA,0
+neutral,s824,2,PB,INDIA:INC,INDIA,9
+neutral,s824,2,PB,INDIA:AAAP,INDIA,8
+neutral,s824,2,PB,SAD,OTHERS,2
+neutral,s824,2,PB,SAD(M),OTHERS,0
+neutral,s824,2,PB,IND:AMRITPAL SINGH,OTHERS,1
+neutral,s824,2,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s824,2,PB,BJP (credited),BJP,0
+neutral,s824,2,RJ,NDA,NDA,21
+neutral,s824,2,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,16
+neutral,s824,2,RJ,INDIA:BHRTADVSIP,INDIA,1
+neutral,s824,2,RJ,BJP (credited),BJP,21
+neutral,s824,2,SK,NDA,NDA,2
+neutral,s824,2,SK,CAPS,OTHERS,0
+neutral,s824,2,SK,SDF,OTHERS,0
+neutral,s824,2,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s824,2,SK,NDA-sep:BJP,NDA,0
+neutral,s824,2,SK,BJP (credited),BJP,0
+neutral,s824,2,TN,NDA,NDA,0
+neutral,s824,2,TN,INDIA,INDIA,59
+neutral,s824,2,TN,ADMK+,OTHERS,0
+neutral,s824,2,TN,NTK,OTHERS,0
+neutral,s824,2,TN,BJP (credited),BJP,0
+neutral,s824,2,TR,NDA,NDA,3
+neutral,s824,2,TR,INDIA,INDIA,0
+neutral,s824,2,TR,BJP (credited),BJP,3
+neutral,s824,2,UP,NDA,NDA,59
+neutral,s824,2,UP,INDIA:SP+INC+AITC,INDIA,60
+neutral,s824,2,UP,BSP,OTHERS,0
+neutral,s824,2,UP,ASPKR,OTHERS,1
+neutral,s824,2,UP,BJP (credited),BJP,55
+neutral,s824,2,WB,NDA,NDA,18
+neutral,s824,2,WB,INDIA:AITC,INDIA,44
+neutral,s824,2,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s824,2,WB,BJP (credited),BJP,18
+neutral,s824,2,CT,NDA,NDA,16
+neutral,s824,2,CT,INDIA:INC,INDIA,1
+neutral,s824,2,CT,BJP (credited),BJP,16
+neutral,s824,2,JH,NDA,NDA,16
+neutral,s824,2,JH,INDIA:INC+JMM+RJD,INDIA,5
+neutral,s824,2,JH,BJP (credited),BJP,16
+neutral,s824,2,UK,NDA,NDA,8
+neutral,s824,2,UK,INDIA,INDIA,0
+neutral,s824,2,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s824,2,UK,BJP (credited),BJP,8
+neutral,s824,2,TG,NDA,NDA,14
+neutral,s824,2,TG,INDIA:INC,INDIA,11
+neutral,s824,2,TG,BHRS,OTHERS,0
+neutral,s824,2,TG,AIMIM,OTHERS,1
+neutral,s824,2,TG,BJP (credited),BJP,14
+neutral,s824,2,AN,NDA,NDA,2
+neutral,s824,2,AN,INDIA:INC,INDIA,0
+neutral,s824,2,AN,ANDC,OTHERS,0
+neutral,s824,2,AN,BJP (credited),BJP,2
+neutral,s824,2,CH,NDA,NDA,0
+neutral,s824,2,CH,INDIA,INDIA,2
+neutral,s824,2,CH,BJP (credited),BJP,0
+neutral,s824,2,DH,NDA,NDA,3
+neutral,s824,2,DH,INDIA:INC,INDIA,0
+neutral,s824,2,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s824,2,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s824,2,DH,BJP (credited),BJP,3
+neutral,s824,2,DL,NDA,NDA,11
+neutral,s824,2,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s824,2,DL,BJP (credited),BJP,11
+neutral,s824,2,LD,NDA,NDA,0
+neutral,s824,2,LD,INDIA:INC,INDIA,2
+neutral,s824,2,LD,INDIA:NCPSP,INDIA,0
+neutral,s824,2,LD,BJP (credited),BJP,0
+neutral,s824,2,PY,NDA,NDA,0
+neutral,s824,2,PY,INDIA,INDIA,2
+neutral,s824,2,PY,NTK,OTHERS,0
+neutral,s824,2,PY,ADMK+,OTHERS,0
+neutral,s824,2,PY,BJP (credited),BJP,0
+neutral,s824,2,JK,NDA,NDA,2
+neutral,s824,2,JK,INDIA:JKN+INC,INDIA,4
+neutral,s824,2,JK,IND:ABDUL RASHID SHEIKH,OTHERS,2
+neutral,s824,2,JK,JKPDP,OTHERS,0
+neutral,s824,2,JK,JAKAP,OTHERS,0
+neutral,s824,2,JK,JPC,OTHERS,0
+neutral,s824,2,JK,BJP (credited),BJP,2
+neutral,s824,2,LA,NDA,NDA,0
+neutral,s824,2,LA,IND:MOHMAD HANEEFA,OTHERS,2
+neutral,s824,2,LA,INDIA,INDIA,0
+neutral,s824,2,LA,BJP (credited),BJP,0
+neutral,s824,3,AP,NDA,NDA,36
+neutral,s824,3,AP,YSRCP,OTHERS,2
+neutral,s824,3,AP,INDIA:INC+CPI(M)+CPI,INDIA,0
+neutral,s824,3,AP,BJP (credited),BJP,5
+neutral,s824,3,AR,NDA,NDA,3
+neutral,s824,3,AR,INDIA,INDIA,0
+neutral,s824,3,AR,IND:TECHI RANA,OTHERS,0
+neutral,s824,3,AR,GNASURKP,OTHERS,0
+neutral,s824,3,AR,IND:TAMAT GAMOH,OTHERS,0
+neutral,s824,3,AR,BJP (credited),BJP,3
+neutral,s824,3,AS,NDA,NDA,16
+neutral,s824,3,AS,INDIA:INC+ASMJTYP,INDIA,5
+neutral,s824,3,AS,BOPF,OTHERS,0
+neutral,s824,3,AS,AIUDF,OTHERS,0
+neutral,s824,3,AS,BJP (credited),BJP,13
+neutral,s824,3,BR,NDA,NDA,47
+neutral,s824,3,BR,INDIA:RJD+INC+CPI(ML)(L),INDIA,12
+neutral,s824,3,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,OTHERS,1
+neutral,s824,3,BR,BJP (credited),BJP,18
+neutral,s824,3,GA,NDA,NDA,2
+neutral,s824,3,GA,INDIA,INDIA,1
+neutral,s824,3,GA,RVLTGONP,OTHERS,0
+neutral,s824,3,GA,BJP (credited),BJP,2
+neutral,s824,3,GJ,NDA,NDA,38
+neutral,s824,3,GJ,INDIA:INC+AAAP,INDIA,1
+neutral,s824,3,GJ,BJP (credited),BJP,38
+neutral,s824,3,HR,NDA,NDA,6
+neutral,s824,3,HR,INDIA:INC+AAAP,INDIA,9
+neutral,s824,3,HR,BJP (credited),BJP,6
+neutral,s824,3,HP,NDA,NDA,6
+neutral,s824,3,HP,INDIA,INDIA,0
+neutral,s824,3,HP,BJP (credited),BJP,6
+neutral,s824,3,KA,NDA,NDA,31
+neutral,s824,3,KA,INDIA:INC,INDIA,11
+neutral,s824,3,KA,BJP (credited),BJP,27
+neutral,s824,3,KL,NDA,NDA,1
+neutral,s824,3,KL,UDF,INDIA,29
+neutral,s824,3,KL,LDF,INDIA,0
+neutral,s824,3,KL,BJP (credited),BJP,1
+neutral,s824,3,MP,NDA,NDA,44
+neutral,s824,3,MP,INDIA:INC+AIFB,INDIA,0
+neutral,s824,3,MP,BSP,OTHERS,0
+neutral,s824,3,MP,BJP (credited),BJP,44
+neutral,s824,3,MH,NDA,NDA,29
+neutral,s824,3,MH,INDIA:INC+SHSUBT+NCPSP,INDIA,43
+neutral,s824,3,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,OTHERS,0
+neutral,s824,3,MH,BJP (credited),BJP,20
+neutral,s824,3,MN,NDA,NDA,0
+neutral,s824,3,MN,INDIA,INDIA,3
+neutral,s824,3,MN,RPPRINAT,OTHERS,0
+neutral,s824,3,MN,IND:S KHO JOHN,OTHERS,0
+neutral,s824,3,MN,BJP (credited),BJP,0
+neutral,s824,3,ML,NDA,NDA,0
+neutral,s824,3,ML,INDIA:INC,INDIA,1
+neutral,s824,3,ML,VOTPP,OTHERS,2
+neutral,s824,3,ML,BJP (credited),BJP,0
+neutral,s824,3,MZ,NDA,NDA,0
+neutral,s824,3,MZ,ZPM,OTHERS,2
+neutral,s824,3,MZ,MNF,OTHERS,0
+neutral,s824,3,MZ,INDIA,INDIA,0
+neutral,s824,3,MZ,BJP (credited),BJP,0
+neutral,s824,3,NL,NDA,NDA,0
+neutral,s824,3,NL,INDIA,INDIA,2
+neutral,s824,3,NL,BJP (credited),BJP,0
+neutral,s824,3,OD,NDA,NDA,31
+neutral,s824,3,OD,BJD,OTHERS,0
+neutral,s824,3,OD,INDIA:INC+JMM,INDIA,1
+neutral,s824,3,OD,BJP (credited),BJP,31
+neutral,s824,3,PB,NDA,NDA,0
+neutral,s824,3,PB,INDIA:INC,INDIA,10
+neutral,s824,3,PB,INDIA:AAAP,INDIA,7
+neutral,s824,3,PB,SAD,OTHERS,1
+neutral,s824,3,PB,SAD(M),OTHERS,0
+neutral,s824,3,PB,IND:AMRITPAL SINGH,OTHERS,2
+neutral,s824,3,PB,IND:SARABJEET SINGH KHALSA,OTHERS,0
+neutral,s824,3,PB,BJP (credited),BJP,0
+neutral,s824,3,RJ,NDA,NDA,21
+neutral,s824,3,RJ,INDIA:INC+CPI(M)+RLTP,INDIA,15
+neutral,s824,3,RJ,INDIA:BHRTADVSIP,INDIA,2
+neutral,s824,3,RJ,BJP (credited),BJP,21
+neutral,s824,3,SK,NDA,NDA,2
+neutral,s824,3,SK,CAPS,OTHERS,0
+neutral,s824,3,SK,SDF,OTHERS,0
+neutral,s824,3,SK,IND:LATEN TSHERING SHERPA,OTHERS,0
+neutral,s824,3,SK,NDA-sep:BJP,NDA,0
+neutral,s824,3,SK,BJP (credited),BJP,0
+neutral,s824,3,TN,NDA,NDA,0
+neutral,s824,3,TN,INDIA,INDIA,59
+neutral,s824,3,TN,ADMK+,OTHERS,0
+neutral,s824,3,TN,NTK,OTHERS,0
+neutral,s824,3,TN,BJP (credited),BJP,0
+neutral,s824,3,TR,NDA,NDA,3
+neutral,s824,3,TR,INDIA,INDIA,0
+neutral,s824,3,TR,BJP (credited),BJP,3
+neutral,s824,3,UP,NDA,NDA,58
+neutral,s824,3,UP,INDIA:SP+INC+AITC,INDIA,62
+neutral,s824,3,UP,BSP,OTHERS,0
+neutral,s824,3,UP,ASPKR,OTHERS,0
+neutral,s824,3,UP,BJP (credited),BJP,56
+neutral,s824,3,WB,NDA,NDA,16
+neutral,s824,3,WB,INDIA:AITC,INDIA,46
+neutral,s824,3,WB,INDIA:CPI(M)+INC+RSP,INDIA,1
+neutral,s824,3,WB,BJP (credited),BJP,16
+neutral,s824,3,CT,NDA,NDA,15
+neutral,s824,3,CT,INDIA:INC,INDIA,2
+neutral,s824,3,CT,BJP (credited),BJP,15
+neutral,s824,3,JH,NDA,NDA,15
+neutral,s824,3,JH,INDIA:INC+JMM+RJD,INDIA,6
+neutral,s824,3,JH,BJP (credited),BJP,15
+neutral,s824,3,UK,NDA,NDA,8
+neutral,s824,3,UK,INDIA,INDIA,0
+neutral,s824,3,UK,IND:BOBY PANWAR,OTHERS,0
+neutral,s824,3,UK,BJP (credited),BJP,8
+neutral,s824,3,TG,NDA,NDA,13
+neutral,s824,3,TG,INDIA:INC,INDIA,12
+neutral,s824,3,TG,BHRS,OTHERS,0
+neutral,s824,3,TG,AIMIM,OTHERS,1
+neutral,s824,3,TG,BJP (credited),BJP,13
+neutral,s824,3,AN,NDA,NDA,2
+neutral,s824,3,AN,INDIA:INC,INDIA,0
+neutral,s824,3,AN,ANDC,OTHERS,0
+neutral,s824,3,AN,BJP (credited),BJP,2
+neutral,s824,3,CH,NDA,NDA,0
+neutral,s824,3,CH,INDIA,INDIA,2
+neutral,s824,3,CH,BJP (credited),BJP,0
+neutral,s824,3,DH,NDA,NDA,3
+neutral,s824,3,DH,INDIA:INC,INDIA,0
+neutral,s824,3,DH,IND:PATEL UMESHBHAI BABUBHAI,OTHERS,0
+neutral,s824,3,DH,INDIA:BHRTADVSIP,INDIA,0
+neutral,s824,3,DH,BJP (credited),BJP,3
+neutral,s824,3,DL,NDA,NDA,11
+neutral,s824,3,DL,INDIA:AAAP+INC,INDIA,0
+neutral,s824,3,DL,BJP (credited),BJP,11
+neutral,s824,3,LD,NDA,NDA,0
+neutral,s824,3,LD,INDIA:INC,INDIA,2
+neutral,s824,3,LD,INDIA:NCPSP,INDIA,0
+neutral,s824,3,LD,BJP (credited),BJP,0
+neutral,s824,3,PY,NDA,NDA,0
+neutral,s824,3,PY,INDIA,INDIA,2
+neutral,s824,3,PY,NTK,OTHERS,0
+neutral,s824,3,PY,ADMK+,OTHERS,0
+neutral,s824,3,PY,BJP (credited),BJP,0
+neutral,s824,3,JK,NDA,NDA,2
+neutral,s824,3,JK,INDIA:JKN+INC,INDIA,5
+neutral,s824,3,JK,IND:ABDUL RASHID SHEIKH,OTHERS,1
+neutral,s824,3,JK,JKPDP,OTHERS,0
+neutral,s824,3,JK,JAKAP,OTHERS,0
+neutral,s824,3,JK,JPC,OTHERS,0
+neutral,s824,3,JK,BJP (credited),BJP,2
+neutral,s824,3,LA,NDA,NDA,0
+neutral,s824,3,LA,IND:MOHMAD HANEEFA,OTHERS,2
+neutral,s824,3,LA,INDIA,INDIA,0
+neutral,s824,3,LA,BJP (credited),BJP,0

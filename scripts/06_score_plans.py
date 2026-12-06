@@ -15,7 +15,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from delim.config import OUTPUTS, ROUND_SEEDS, SCENARIOS, seats  # noqa: E402
-from delim.scoring import plan_array, unit_votes, vote_context  # noqa: E402
+from delim.scoring import current_plan_units, plan_array, unit_votes, vote_context  # noqa: E402
 
 P1 = OUTPUTS / "phase1_blind"
 OUT = OUTPUTS / "phase2_scored"
@@ -42,9 +42,7 @@ def main():
     units = pd.read_csv(P1 / "plans" / "neutral_s543_r1.csv")[["uid", "code"]]
 
     # ---- current 2024 map --------------------------------------------------
-    import geopandas as gpd
-    from delim.config import PROCESSED
-    u = gpd.read_file(PROCESSED / "units.gpkg", ignore_geometry=True)
+    u = current_plan_units()
     cur_rows, cur_bjp, cur_winners = [], {}, []
     for code, k in seats("s543").items():
         ctx = vote_context(code, int(k), ELECTION)

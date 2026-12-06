@@ -42,3 +42,14 @@ def plan_array(ctx, plan: pd.DataFrame) -> np.ndarray:
     """plan: DataFrame(uid, district) for one state -> array aligned with ctx.nodes."""
     s = plan.set_index("uid").loc[ctx.nodes, "district"]
     return pd.factorize(s)[0].astype(np.int32)
+
+
+def current_plan_units():
+    """Building blocks with their 2024 PC, using the official PC numbering
+    (17 ACs whose boundary file carries a different PC number are corrected)."""
+    import geopandas as gpd
+    u = gpd.read_file(PROCESSED / "units.gpkg", ignore_geometry=True)
+    corr = pd.read_csv(PROCESSED / "ac_pc_corrections_2024.csv")
+    fix = {(r.code, r.ac_no): r.pc_no_results for r in corr.itertuples()}
+    u["pc_no"] = [fix.get((c, a), p) for c, a, p in zip(u.code, u.ac_no, u.pc_no)]
+    return u

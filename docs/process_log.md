@@ -139,4 +139,26 @@ All made **before any vote data was touched**:
   * Competitors under 3% statewide that won no 2024 seat are merged into one "Minor" competitor. UP had 428 competitors, mostly independents; this changes no outcome.
   * The burst length is adaptive: 10 → 100 steps while stalled. Tested on UP (120 seats, PC-level votes): the plain version plateaued at 74 NDA seats; the adaptive one reached 77 (best case) and 39 (worst case), from a neutral 57.
 
+## Step 10 — Assembly-segment results found and checked (04:14 → 04:21)
+
+* 04:16 — the sub-agent (19.5 min, 90 tool calls) found **ECI Statistical Report 34, "Details of Assembly Segment of PC"** (2024 and 2019): EVM votes per candidate per assembly segment. The official `.xls` is on eci.gov.in behind a click-through agreement pop-up, and data.gov.in republishes it under GODL-India. We used the **byte-identical public GitHub copy** (repository `Axelpuff/cs2380-final-project`, tidy CSV), fetched via jsDelivr at 04:17 (SHA-256 in `data/raw_manifest_phase2.sha256`).
+* 04:14–04:17 — while waiting, a PC-level-vote gerrymander run had started as a robustness variant. It was stopped once segment data arrived (1 task finished, kept) and will be resumed if time allows.
+* **Checks** (`scripts/05a_parse_ac_results.py`):
+  * Summed per PC and party, the segment EVM votes equal ECI Report 33's EVM votes **exactly for all 8,356 party-PC pairs (0 votes difference)**. This would have caught any swapped rows.
+  * 4,134 segment records in 542 PCs. Surat is absent because it was uncontested. 11 virtual "special polling" segments (J&K migrant and Manipur displaced voters) have no territory, so their votes are spread over their PC.
+  * 17 ACs carry a different PC number in the boundary file than in the official results. The official numbering is used (`data/processed/ac_pc_corrections_2024.csv`).
+  * 19 ACs have no polygon of their own: 15 in Ahmedabad and Surat, 4 in Indore. They follow the phase-1 rule (the most populous AC polygon of the same PC). In practice that is each city's large polygon, except Surat's Limbayat, Udhna and Majura (Navsari PC), which go to neighbouring Choryasi. That is a few km off but inside the same urban area.
+* **Validation:** rebuilding the actual 2024 map from building-block votes reproduces **all 543 winners** (NDA 293, INDIA 234, others 16, BJP 240).
+* 2019 (West Bengal only, for the replication): reproduces the 2019 result (TMC 22, BJP 18, INC 2).
+
+## Step 11 — Scoring the blind plans (04:20)
+
+* `scripts/06_score_plans.py 2024`: every neutral map and all 6,000 ensemble maps scored with 2024 votes. The phase-1 files were read but not modified; their hashes still match `MANIFEST.sha256`.
+
+## Step 12 — Gerrymander runs (04:20:39 → )
+
+* `scripts/07_gerrymander.py 60 2024`: 432 tasks (2 scenarios × 3 rounds × 36 states × 2 directions), 60 bursts per seat with adaptive length. Each run starts from that round's neutral map; shape bounds come from the same round's ensemble. 2 workers.
+* `scripts/07_gerrymander.py 60 2019 WB`: West Bengal replication, 1 worker.
+* Thermal guard tightened at 04:21 to a 1 s interval, pause at 88 °C, resume at 75 °C. Observed peaks ~91 °C, because a hot spot climbs from ~60 to ~90 °C within a second of resuming. That is below the owner's 95 °C limit, at roughly 50% duty.
+
 *(log continues below as phases complete)*
