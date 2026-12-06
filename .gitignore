@@ -6,5 +6,5 @@ __pycache__/
 data/raw/
 # large intermediate artefacts (reproducible); small summaries are committed
 data/processed/*.parquet
-outputs/**/ensemble_*.npz
 outputs/phase1_blind/_tasks/
+outputs/phase3_gerrymander*/_tasks/

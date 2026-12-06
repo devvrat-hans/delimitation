@@ -33,7 +33,8 @@ def dissolve_plan(plan: pd.DataFrame) -> gpd.GeoDataFrame:
     extra = [c for c in plan.columns if c not in ("uid", "code", "district")]
     agg = {c: "first" for c in ["code", "district", *extra]}
     d = u.dissolve(by="key", aggfunc=agg).reset_index()
-    d["geometry"] = d.buffer(0)
+    # close hairline gaps between building blocks from different sources (display only)
+    d["geometry"] = d.buffer(300).buffer(-300)
     return d
 
 
@@ -48,8 +49,18 @@ def color_districts(d: gpd.GeoDataFrame) -> np.ndarray:
     return np.array([NEUTRAL_PALETTE[col[i] % len(NEUTRAL_PALETTE)] for i in range(len(d))])
 
 
+_STATES = None
+
+
 def state_outlines() -> gpd.GeoDataFrame:
-    return units()[["code", "geometry"]].dissolve(by="code").reset_index()
+    global _STATES
+    if _STATES is None:
+        s = units()[["code", "geometry"]].copy()
+        s["geometry"] = s.buffer(300)
+        s = s.dissolve(by="code").reset_index()
+        s["geometry"] = s.buffer(-300)
+        _STATES = s
+    return _STATES
 
 
 def plot_plan(d: gpd.GeoDataFrame, colors, title: str, out: Path, subtitle: str = "",

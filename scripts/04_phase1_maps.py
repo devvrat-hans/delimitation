@@ -73,7 +73,7 @@ def main():
     # manifest of phase-1 outputs
     lines = []
     for p in sorted(OUT.rglob("*")):
-        if p.is_file() and p.name != "MANIFEST.sha256":
+        if p.is_file() and p.name != "MANIFEST.sha256" and "_tasks" not in p.parts:
             lines.append(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(OUT.parent.parent)}")
     (OUT / "MANIFEST.sha256").write_text("\n".join(lines) + "\n")
     print("manifest entries:", len(lines))

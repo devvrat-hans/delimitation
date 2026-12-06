@@ -1,0 +1,816 @@
+151 tasks to run
+/Users/devvrathans/delimitation/src/delim/plans.py:108: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+[1/151] s543 r2 AP k= 25     45s tol=0.10 cut=3987 splits=24 maxdev=0.094 (elapsed 46s)
+[2/151] s543 r2 RJ k= 25     44s tol=0.10 cut=6858 splits=22 maxdev=0.093 (elapsed 90s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[3/151] s543 r3 AP k= 25     55s tol=0.10 cut=4027 splits=22 maxdev=0.094 (elapsed 145s)
+[4/151] s543 r3 RJ k= 25     39s tol=0.10 cut=7066 splits=14 maxdev=0.085 (elapsed 184s)
+[5/151] s543 r1 OD k= 21     35s tol=0.10 cut=4269 splits=16 maxdev=0.089 (elapsed 219s)
+[6/151] s543 r2 OD k= 21     34s tol=0.10 cut=4111 splits=16 maxdev=0.086 (elapsed 253s)
+[7/151] s543 r3 OD k= 21     34s tol=0.10 cut=4346 splits=15 maxdev=0.076 (elapsed 287s)
+[8/151] s824 r1 AS k= 21     25s tol=0.10 cut=3090 splits=20 maxdev=0.075 (elapsed 312s)
+[9/151] s824 r1 JH k= 21     28s tol=0.10 cut=2622 splits=15 maxdev=0.090 (elapsed 340s)
+[10/151] s824 r2 AS k= 21     25s tol=0.10 cut=3205 splits=17 maxdev=0.085 (elapsed 365s)
+[11/151] s824 r2 JH k= 21     25s tol=0.10 cut=2328 splits=15 maxdev=0.055 (elapsed 390s)
+[12/151] s824 r3 AS k= 21     25s tol=0.10 cut=3060 splits=24 maxdev=0.065 (elapsed 415s)
+[13/151] s824 r3 JH k= 21     25s tol=0.10 cut=2422 splits=15 maxdev=0.083 (elapsed 440s)
+[14/151] s543 r1 KL k= 20     33s tol=0.10 cut=1675 splits=18 maxdev=0.086 (elapsed 474s)
+[15/151] s543 r2 KL k= 20     32s tol=0.10 cut=1649 splits=19 maxdev=0.072 (elapsed 506s)
+[16/151] s543 r3 KL k= 20     32s tol=0.10 cut=1730 splits=17 maxdev=0.073 (elapsed 538s)
+[17/151] s824 r1 PB k= 20     26s tol=0.10 cut=2346 splits=13 maxdev=0.093 (elapsed 564s)
+[18/151] s824 r2 PB k= 20     24s tol=0.10 cut=2351 splits=16 maxdev=0.079 (elapsed 588s)
+[19/151] s824 r3 PB k= 20     25s tol=0.10 cut=2421 splits=16 maxdev=0.063 (elapsed 613s)
+[20/151] s543 r1 TG k= 17     29s tol=0.10 cut=2769 splits=17 maxdev=0.089 (elapsed 642s)
+[21/151] s543 r2 TG k= 17     28s tol=0.10 cut=2935 splits=16 maxdev=0.066 (elapsed 670s)
+[22/151] s543 r3 TG k= 17     30s tol=0.10 cut=2979 splits=15 maxdev=0.078 (elapsed 700s)
+[23/151] s824 r1 CT k= 17     22s tol=0.10 cut=2963 splits=14 maxdev=0.054 (elapsed 721s)
+[24/151] s824 r2 CT k= 17     28s tol=0.10 cut=3014 splits=14 maxdev=0.088 (elapsed 750s)
+[25/151] s824 r3 CT k= 17     21s tol=0.10 cut=2999 splits=13 maxdev=0.087 (elapsed 770s)
+[26/151] s824 r1 HR k= 15     19s tol=0.10 cut=1565 splits=10 maxdev=0.081 (elapsed 789s)
+[27/151] s824 r2 HR k= 15     19s tol=0.10 cut=1616 splits=8 maxdev=0.079 (elapsed 808s)
+[28/151] s824 r3 HR k= 15     19s tol=0.10 cut=1554 splits=10 maxdev=0.063 (elapsed 827s)
+[29/151] s543 r1 AS k= 14     25s tol=0.10 cut=2538 splits=9 maxdev=0.082 (elapsed 851s)
+[30/151] s543 r1 JH k= 14     23s tol=0.10 cut=1897 splits=7 maxdev=0.035 (elapsed 875s)
+[31/151] s543 r2 AS k= 14     25s tol=0.10 cut=2393 splits=10 maxdev=0.071 (elapsed 900s)
+[32/151] s543 r2 JH k= 14     23s tol=0.10 cut=1897 splits=7 maxdev=0.035 (elapsed 922s)
+[33/151] s543 r3 AS k= 14     24s tol=0.10 cut=2363 splits=10 maxdev=0.063 (elapsed 946s)
+[34/151] s543 r3 JH k= 14     23s tol=0.10 cut=1867 splits=7 maxdev=0.055 (elapsed 969s)
+[35/151] s543 r1 PB k= 13     23s tol=0.10 cut=1816 splits=11 maxdev=0.091 (elapsed 992s)
+[36/151] s543 r2 PB k= 13     23s tol=0.10 cut=1783 splits=8 maxdev=0.089 (elapsed 1016s)
+[37/151] s543 r3 PB k= 13     22s tol=0.10 cut=1941 splits=6 maxdev=0.089 (elapsed 1038s)
+[38/151] s543 r1 CT k= 11     21s tol=0.10 cut=2163 splits=9 maxdev=0.023 (elapsed 1059s)
+[39/151] s543 r2 CT k= 11     21s tol=0.10 cut=2225 splits=11 maxdev=0.089 (elapsed 1080s)
+[40/151] s543 r3 CT k= 11     21s tol=0.10 cut=2485 splits=7 maxdev=0.089 (elapsed 1101s)
+[41/151] s824 r1 DL k= 11     14s tol=0.10 cut=220 splits=8 maxdev=0.053 (elapsed 1115s)
+[42/151] s824 r2 DL k= 11     15s tol=0.10 cut=230 splits=8 maxdev=0.045 (elapsed 1131s)
+[43/151] s824 r3 DL k= 11     15s tol=0.10 cut=232 splits=9 maxdev=0.048 (elapsed 1146s)
+[44/151] s543 r1 HR k= 10     19s tol=0.10 cut=1288 splits=5 maxdev=0.093 (elapsed 1165s)
+[45/151] s543 r2 HR k= 10     20s tol=0.10 cut=1343 splits=5 maxdev=0.051 (elapsed 1186s)
+[46/151] s543 r3 HR k= 10     21s tol=0.10 cut=1156 splits=5 maxdev=0.087 (elapsed 1206s)
+[47/151] s824 r1 UK k=  8     14s tol=0.10 cut=1081 splits=7 maxdev=0.080 (elapsed 1220s)
+[48/151] s824 r1 JK k=  8     13s tol=0.10 cut=1152 splits=7 maxdev=0.046 (elapsed 1233s)
+[49/151] s824 r2 UK k=  8     13s tol=0.10 cut=1125 splits=6 maxdev=0.080 (elapsed 1246s)
+[50/151] s824 r2 JK k=  8     12s tol=0.10 cut=1254 splits=4 maxdev=0.057 (elapsed 1259s)
+[51/151] s824 r3 UK k=  8     13s tol=0.10 cut=1197 splits=4 maxdev=0.072 (elapsed 1271s)
+[52/151] s824 r3 JK k=  8     21s tol=0.10 cut=1273 splits=5 maxdev=0.046 (elapsed 1292s)
+[53/151] s543 r1 DL k=  7     16s tol=0.10 cut=154 splits=6 maxdev=0.044 (elapsed 1309s)
+[54/151] s543 r2 DL k=  7     17s tol=0.10 cut=175 splits=7 maxdev=0.024 (elapsed 1325s)
+[55/151] s543 r3 DL k=  7     16s tol=0.10 cut=168 splits=5 maxdev=0.055 (elapsed 1341s)
+[56/151] s824 r1 HP k=  6     11s tol=0.10 cut=958 splits=5 maxdev=0.023 (elapsed 1351s)
+[57/151] s824 r2 HP k=  6     11s tol=0.10 cut=1117 splits=4 maxdev=0.004 (elapsed 1363s)
+[58/151] s824 r3 HP k=  6     11s tol=0.10 cut=985 splits=4 maxdev=0.063 (elapsed 1374s)
+[59/151] s543 r1 UK k=  5     14s tol=0.10 cut=843 splits=2 maxdev=0.076 (elapsed 1388s)
+[60/151] s543 r1 JK k=  5     14s tol=0.10 cut=904 splits=1 maxdev=0.039 (elapsed 1402s)
+[61/151] s543 r2 UK k=  5     14s tol=0.10 cut=866 splits=3 maxdev=0.027 (elapsed 1416s)
+[62/151] s543 r2 JK k=  5     14s tol=0.10 cut=904 splits=1 maxdev=0.039 (elapsed 1430s)
+[63/151] s543 r3 UK k=  5     15s tol=0.10 cut=890 splits=3 maxdev=0.027 (elapsed 1445s)
+[64/151] s543 r3 JK k=  5     14s tol=0.10 cut=904 splits=1 maxdev=0.039 (elapsed 1459s)
+[65/151] s543 r1 HP k=  4     12s tol=0.10 cut=832 splits=2 maxdev=0.004 (elapsed 1471s)
+[66/151] s543 r2 HP k=  4     13s tol=0.10 cut=643 splits=3 maxdev=0.017 (elapsed 1484s)
+[67/151] s543 r3 HP k=  4     13s tol=0.10 cut=886 splits=2 maxdev=0.003 (elapsed 1497s)
+[68/151] s824 r1 AR k=  3     10s tol=0.10 cut=452 splits=1 maxdev=0.028 (elapsed 1507s)
+[69/151] s824 r1 GA k=  3     10s tol=0.10 cut=90 splits=2 maxdev=0.008 (elapsed 1517s)
+[70/151] s824 r1 MN k=  3     12s tol=0.10 cut=376 splits=2 maxdev=0.002 (elapsed 1529s)
+[71/151] s824 r1 ML k=  3     11s tol=0.10 cut=248 splits=2 maxdev=0.008 (elapsed 1541s)
+[72/151] s824 r1 TR k=  3      9s tol=0.10 cut=187 splits=2 maxdev=0.005 (elapsed 1550s)
+[73/151] s824 r1 DH k=  3      7s tol=0.10 cut=27 splits=2 maxdev=0.012 (elapsed 1557s)
+[74/151] s824 r2 AR k=  3     10s tol=0.10 cut=452 splits=1 maxdev=0.028 (elapsed 1567s)
+[75/151] s824 r2 GA k=  3     10s tol=0.10 cut=90 splits=2 maxdev=0.008 (elapsed 1577s)
+[76/151] s824 r2 MN k=  3     12s tol=0.10 cut=350 splits=2 maxdev=0.007 (elapsed 1589s)
+[77/151] s824 r2 ML k=  3     11s tol=0.10 cut=248 splits=2 maxdev=0.008 (elapsed 1600s)
+[78/151] s824 r2 TR k=  3      9s tol=0.10 cut=187 splits=2 maxdev=0.005 (elapsed 1609s)
+[79/151] s824 r2 DH k=  3      7s tol=0.10 cut=27 splits=2 maxdev=0.012 (elapsed 1617s)
+[80/151] s824 r3 AR k=  3     10s tol=0.10 cut=452 splits=1 maxdev=0.028 (elapsed 1627s)
+[81/151] s824 r3 GA k=  3     10s tol=0.10 cut=90 splits=2 maxdev=0.008 (elapsed 1637s)
+[82/151] s824 r3 MN k=  3     12s tol=0.10 cut=396 splits=2 maxdev=0.002 (elapsed 1649s)
+[83/151] s824 r3 ML k=  3     11s tol=0.10 cut=248 splits=2 maxdev=0.008 (elapsed 1661s)
+[84/151] s824 r3 TR k=  3      9s tol=0.10 cut=187 splits=2 maxdev=0.005 (elapsed 1670s)
+[85/151] s824 r3 DH k=  3      7s tol=0.10 cut=27 splits=2 maxdev=0.012 (elapsed 1677s)
+[86/151] s543 r1 AR k=  2     10s tol=0.10 cut=218 splits=1 maxdev=0.005 (elapsed 1687s)
+[87/151] s543 r1 GA k=  2      7s tol=0.10 cut=53 splits=1 maxdev=0.003 (elapsed 1694s)
+[88/151] s543 r1 MN k=  2     13s tol=0.10 cut=241 splits=1 maxdev=0.002 (elapsed 1707s)
+[89/151] s543 r1 ML k=  2     10s tol=0.10 cut=145 splits=1 maxdev=0.008 (elapsed 1717s)
+[90/151] s543 r1 TR k=  2     14s tol=0.10 cut=125 splits=1 maxdev=0.002 (elapsed 1731s)
+[91/151] s543 r1 DH k=  2      9s tol=0.10 cut=18 splits=1 maxdev=0.003 (elapsed 1740s)
+[92/151] s543 r2 AR k=  2     10s tol=0.10 cut=218 splits=1 maxdev=0.005 (elapsed 1750s)
+[93/151] s543 r2 GA k=  2      7s tol=0.10 cut=53 splits=1 maxdev=0.003 (elapsed 1757s)
+[94/151] s543 r2 MN k=  2     13s tol=0.10 cut=241 splits=1 maxdev=0.002 (elapsed 1770s)
+[95/151] s543 r2 ML k=  2     10s tol=0.10 cut=145 splits=1 maxdev=0.008 (elapsed 1780s)
+[96/151] s543 r2 TR k=  2     14s tol=0.10 cut=125 splits=1 maxdev=0.002 (elapsed 1794s)
+[97/151] s543 r2 DH k=  2      9s tol=0.10 cut=18 splits=1 maxdev=0.003 (elapsed 1802s)
+[98/151] s543 r3 AR k=  2     10s tol=0.10 cut=250 splits=1 maxdev=0.001 (elapsed 1812s)
+[99/151] s543 r3 GA k=  2      7s tol=0.10 cut=53 splits=1 maxdev=0.003 (elapsed 1819s)
+[100/151] s543 r3 MN k=  2     13s tol=0.10 cut=241 splits=1 maxdev=0.002 (elapsed 1833s)
+[101/151] s543 r3 ML k=  2     10s tol=0.10 cut=145 splits=1 maxdev=0.008 (elapsed 1843s)
+[102/151] s543 r3 TR k=  2     14s tol=0.10 cut=125 splits=1 maxdev=0.002 (elapsed 1856s)
+[103/151] s543 r3 DH k=  2      9s tol=0.10 cut=18 splits=1 maxdev=0.003 (elapsed 1865s)
+[104/151] s824 r1 MZ k=  2      8s tol=0.10 cut=200 splits=1 maxdev=0.001 (elapsed 1873s)
+[105/151] s824 r1 NL k=  2     10s tol=0.10 cut=131 splits=1 maxdev=0.003 (elapsed 1883s)
+[106/151] s824 r1 SK k=  2      6s tol=0.10 cut=132 splits=1 maxdev=0.005 (elapsed 1890s)
+[107/151] s824 r1 AN k=  2      6s tol=0.10 cut=16 splits=1 maxdev=0.002 (elapsed 1896s)
+[108/151] s824 r1 CH k=  2      7s tol=0.10 cut=14 splits=1 maxdev=0.001 (elapsed 1903s)
+[109/151] s824 r1 LD k=  2     55s tol=0.15 cut=4 splits=1 maxdev=0.098 (elapsed 1957s)
+[110/151] s824 r1 PY k=  2      7s tol=0.10 cut=8 splits=1 maxdev=0.003 (elapsed 1964s)
+[111/151] s824 r1 LA k=  2      6s tol=0.10 cut=193 splits=1 maxdev=0.000 (elapsed 1971s)
+[112/151] s824 r2 MZ k=  2      8s tol=0.10 cut=200 splits=1 maxdev=0.001 (elapsed 1978s)
+[113/151] s824 r2 NL k=  2     10s tol=0.10 cut=131 splits=1 maxdev=0.003 (elapsed 1988s)
+[114/151] s824 r2 SK k=  2      6s tol=0.10 cut=132 splits=1 maxdev=0.005 (elapsed 1995s)
+[115/151] s824 r2 AN k=  2      6s tol=0.10 cut=16 splits=1 maxdev=0.002 (elapsed 2001s)
+[116/151] s824 r2 CH k=  2      7s tol=0.10 cut=14 splits=1 maxdev=0.001 (elapsed 2008s)
+[117/151] s824 r2 LD k=  2     55s tol=0.15 cut=4 splits=1 maxdev=0.098 (elapsed 2062s)
+[118/151] s824 r2 PY k=  2      7s tol=0.10 cut=8 splits=1 maxdev=0.003 (elapsed 2069s)
+[119/151] s824 r2 LA k=  2      6s tol=0.10 cut=193 splits=1 maxdev=0.000 (elapsed 2076s)
+[120/151] s824 r3 MZ k=  2      8s tol=0.10 cut=200 splits=1 maxdev=0.001 (elapsed 2084s)
+[121/151] s824 r3 NL k=  2     10s tol=0.10 cut=131 splits=1 maxdev=0.003 (elapsed 2094s)
+[122/151] s824 r3 SK k=  2      6s tol=0.10 cut=132 splits=1 maxdev=0.005 (elapsed 2100s)
+[123/151] s824 r3 AN k=  2      6s tol=0.10 cut=16 splits=1 maxdev=0.002 (elapsed 2106s)
+[124/151] s824 r3 CH k=  2      7s tol=0.10 cut=14 splits=1 maxdev=0.001 (elapsed 2113s)
+[125/151] s824 r3 LD k=  2     55s tol=0.15 cut=4 splits=1 maxdev=0.098 (elapsed 2168s)
+[126/151] s824 r3 PY k=  2      7s tol=0.10 cut=8 splits=1 maxdev=0.003 (elapsed 2175s)
+[127/151] s824 r3 LA k=  2      6s tol=0.10 cut=193 splits=1 maxdev=0.000 (elapsed 2181s)
+[128/151] s543 r1 MZ k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[129/151] s543 r1 NL k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[130/151] s543 r1 SK k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[131/151] s543 r1 AN k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[132/151] s543 r1 CH k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[133/151] s543 r1 LD k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[134/151] s543 r1 PY k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[135/151] s543 r1 LA k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[136/151] s543 r2 MZ k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[137/151] s543 r2 NL k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[138/151] s543 r2 SK k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[139/151] s543 r2 AN k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[140/151] s543 r2 CH k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[141/151] s543 r2 LD k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[142/151] s543 r2 PY k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[143/151] s543 r2 LA k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[144/151] s543 r3 MZ k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[145/151] s543 r3 NL k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[146/151] s543 r3 SK k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[147/151] s543 r3 AN k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[148/151] s543 r3 CH k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[149/151] s543 r3 LD k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[150/151] s543 r3 PY k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+[151/151] s543 r3 LA k=  1      0s tol=0.10 cut=0 splits=0 maxdev=0.000 (elapsed 2181s)
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s543_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/03_blind_phase.py:144: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase1_blind/_tasks/s824_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(p) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done in 2184 s

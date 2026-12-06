@@ -30,6 +30,8 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 23 | 02:10:57 | — | — | **Commit `17b668c` pushed** (runner fixes, docs, logs; no votes) | git log |
 | 24 | 02:31 | 02:31 | — | Attempted a web search for where 2024 results are hosted; **blocked by the assistant's safety classifier** as premature under the blind protocol. Nothing was searched or downloaded. | this log |
 | 25 | 02:41 | 02:42 | 1 min | Benchmark: efficiency cores ~11 ms/step vs ~1 ms on performance cores | process log 7d |
-| 26 | 02:43:22 | *running* | | **Blind run 5** (3 low-priority workers, neutral budget 150·k + 500) | `logs/03_blind_phase_run5.log` |
+| 26 | 02:43:22 | 03:10:00 | 26 min 38 s | **Blind run 5** (3 low-priority workers, neutral budget 150·k + 500): 65 tasks done, stopped because cores still reached 95–103 °C | `logs/03_blind_phase_run5.log` |
+| 28 | 03:15 | 03:22:26 | ~7 min | SMC temperature reader + thermal guard (pause ≥ 90 °C, resume ≤ 80 °C) | `logs/thermal_guard.log` |
+| 27 | 03:10:13 | *running* | | **Blind run 6** (1 worker, `nice -n 15`): the remaining 151 tasks | `logs/03_blind_phase_run6.log` |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

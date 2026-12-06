@@ -15,7 +15,7 @@ def unit_votes(election: str = "2024") -> pd.DataFrame:
     return _CACHE[election]
 
 
-def vote_context(code: str, k: int, election: str = "2024") -> VoteContext:
+def vote_context(code: str, k: int, election: str = "2024", tol: float = None) -> VoteContext:
     uv = unit_votes(election)
     s = uv[uv.code == code]
     comp = s[s.kind == "comp"].pivot_table(index="uid", columns="name", values="votes", aggfunc="sum", fill_value=0)
@@ -24,6 +24,8 @@ def vote_context(code: str, k: int, election: str = "2024") -> VoteContext:
     from .plans import load_nx
     nodes = sorted(load_nx(code).nodes)
     comp = comp.reindex(nodes, fill_value=0)
+    if "NDA" not in comp.columns:  # e.g. a state where no NDA party stood
+        comp["NDA"] = 0.0
     # order competitors: NDA first, then by statewide votes
     order = sorted(comp.columns, key=lambda c: (c != "NDA", -comp[c].sum()))
     comp = comp[order]
@@ -33,7 +35,7 @@ def vote_context(code: str, k: int, election: str = "2024") -> VoteContext:
         N, parties = nda.to_numpy(), list(nda.columns)
     else:
         N, parties = None, []
-    return VoteContext(code, k, comp.to_numpy(), list(comp.columns), "NDA", N, parties)
+    return VoteContext(code, k, comp.to_numpy(), list(comp.columns), "NDA", N, parties, tol=tol)
 
 
 def plan_array(ctx, plan: pd.DataFrame) -> np.ndarray:

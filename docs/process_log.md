@@ -99,4 +99,29 @@ All made **before any vote data was touched**:
 * The two tasks saved under the old budget were deleted and re-run, so every state and round uses identical settings.
 * **Run 5** started at **02:43:22**.
 
+## Step 7e — Still too hot; one worker (03:10)
+
+* Run 5 was fast (UP at 120 seats in ~4 min per round; 65 of 216 tasks done by 03:09), but at ~03:09 the owner reported performance cores at **95–103 °C** even with 3 workers.
+* Stopped run 5 (its 65 finished tasks are kept) and started **run 6 at 03:10:13 with a single worker** at the lowest practical priority (`nice -n 15`). Same parameters, so results are identical in kind to the tasks already finished.
+
+## Step 7f — Thermal guard (03:15 → 03:22)
+
+* At the owner's request, temperatures are now monitored so no core exceeds 95 °C.
+* `tools/cpu_temps.py` reads the HID "PMU tdie" sensors, but these under-report relative to the per-core readings in the owner's monitoring app. `tools/smc_temps.py` instead reads the Apple SMC per-core sensors (the `Tp*`/`Te*` keys, no sudo needed), which match the app. With one worker the hottest sensor read 83.5 °C.
+* `tools/thermal_guard.py`, started at 03:22:26, checks the hottest SMC CPU sensor every 3 s. It **pauses (SIGSTOP)** every Python process from this repository's virtualenv when any sensor reaches **90 °C** and **resumes** them below **80 °C**. Every minute's reading and every pause/resume is logged to `logs/thermal_guard.log`.
+
+## Step 8 — Blind phase complete (03:46:37) and phase-1 outputs (03:53 → 03:55)
+
+* Run 6 finished the remaining 151 tasks in 2,184 s (36 min) on one worker. During it the hottest CPU sensor stayed at 82–84 °C, and the guard never needed to pause.
+* `scripts/04_phase1_maps.py` (~20 s): maps, summary and SHA-256 manifest. The first version of the maps showed hairline gaps between building blocks from different source files; these are closed for display only (300 m buffer in and out).
+* Vote-blind summary (`outputs/phase1_blind/summary.csv`):
+
+| Plan | Seats | Mean abs. population deviation (seat-weighted) | Worst constituency deviation | 2011-district splits | Boundary length (km) |
+|---|---:|---:|---:|---:|---:|
+| Neutral, 543 seats, rounds 1/2/3 | 543 | 2.9% / 2.8% / 3.1% | ±9.5% | 435 / 455 / 433 | 83,399 / 83,000 / 83,351 |
+| Neutral, 824 seats, rounds 1/2/3 | 824 | 3.4% / 3.3% / 3.3% | ±9.8% (Lakshadweep, ±15% band) | 761 / 768 / 781 | 104,856 / 104,756 / 104,904 |
+| **Current 2024 map** (2008 delimitation), measured on 2011 population | 543 | **10.0%** | **+107%** (Telangana's Malkajgiri) | 466 | 100,417 |
+
+* Observation (vote-blind): on Census 2011 population, today's constituencies are far less equal than the neutral maps. Their average deviation is about 10%, and one seat has more than twice its state's ideal population, because the current map was drawn on 2001 data.
+
 *(log continues below as phases complete)*
