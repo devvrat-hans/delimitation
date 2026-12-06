@@ -93,17 +93,25 @@ class VoteContext(StateContext):
 
 def optimise(ctx: VoteContext, init: Partition, direction: int, n_bursts: int, burst_len: int,
              rng: random.Random, max_cut_km: float, max_splits: int, log_every: int = 0):
-    """Short-burst ReCom optimisation of the seat objective, subject to the same
-    population/contiguity rules as every other plan, PLUS shape-plausibility
-    bounds: the plan may be no less compact (boundary km) and split no more
-    2011 districts than the least compact plan in that state's neutral ensemble."""
+    """Short-burst ReCom optimisation of the seat objective (Cannon et al. 2022),
+    with an adaptive burst length: while no strictly better plan is found the
+    bursts get longer (10 -> 100 steps, +10 per k stagnant bursts), which lets
+    the walk escape local optima; the length resets after every improvement.
+    The total step budget is fixed at n_bursts * burst_len.
+
+    Same population/contiguity rules as every other plan, PLUS shape-plausibility
+    bounds: the plan may be no less compact (boundary km) and split no more 2011
+    districts than the least compact plan in that state's neutral ensemble."""
     best = init
     best_s = ctx.objective(init, direction)
     trace = [best_s]
-    for b in range(n_bursts):
+    budget = n_bursts * burst_len
+    used, stagnant, L = 0, 0, burst_len
+    while used < budget:
         chain = MarkovChain(ctx.proposal(rng), ctx.constraints(init), always_accept, best,
-                            total_steps=burst_len + 1)
+                            total_steps=L + 1)
         first = True
+        improved = False
         for p in chain:
             if first:
                 first = False
@@ -112,8 +120,12 @@ def optimise(ctx: VoteContext, init: Partition, direction: int, n_bursts: int, b
             if s >= best_s:
                 a = ctx.arr(p)
                 if ctx.cut_km(a) <= max_cut_km and ctx.admin_splits(a) <= max_splits:
+                    improved = improved or s > best_s + 1e-12
                     best, best_s = p, s
+        used += L
+        stagnant = 0 if improved else stagnant + 1
+        L = min(10 * burst_len, burst_len * (1 + stagnant // max(ctx.k, 1)))
         trace.append(best_s)
-        if log_every and (b + 1) % log_every == 0:
-            print(f"  [{ctx.code} dir={direction}] burst {b + 1}/{n_bursts} best={best_s:.4f}", flush=True)
+        if log_every and len(trace) % log_every == 0:
+            print(f"  [{ctx.code} dir={direction}] steps {used}/{budget} L={L} best={best_s:.4f}", flush=True)
     return best, ctx.arr(best), best_s, trace
