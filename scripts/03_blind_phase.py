@@ -86,7 +86,7 @@ def _run_task(task):
 
         # --- neutral map: minimise the vote-blind score -----------------------
         rng_n = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "neutral"))
-        n_bursts = 400 * k + 1000
+        n_bursts = 150 * k + 500
         _, best_a, best_s, trace = short_bursts(ctx, init, lambda a: -ctx.neutral_score(a), n_bursts, 10, rng_n)
         res = dict(task=task, neutral=canonical(best_a).astype(np.int16), ensemble=ens, nodes=ctx.nodes,
                    secs=time.time() - t0, tol=tol, neutral_metrics=metrics(ctx, best_a), ens_metrics=ens_m)

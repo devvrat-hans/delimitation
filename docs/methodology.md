@@ -38,7 +38,7 @@ Seats are never moved between states. Every experiment is done state by state an
 
   `score = boundary_km / L0 + 1 × district_splits + 100 × mean |population deviation|`
 
-  Here L0 is the typical width of one constituency, √(state area / seats). In words: one unnecessary district split costs as much as one constituency-width of extra boundary, and every 1% of average population deviation costs as much as one split. Budget: 400k + 1,000 bursts of 10 ReCom steps per state.
+  Here L0 is the typical width of one constituency, √(state area / seats). In words: one unnecessary district split costs as much as one constituency-width of extra boundary, and every 1% of average population deviation costs as much as one split. Budget: 150k + 500 bursts of 10 ReCom steps per state (reduced from 400k + 1,000 to limit heat; see process log 7d).
 * **Gerrymanders** (phase 3): the same short-burst optimiser, starting from that round's neutral map. It maximises (or minimises) NDA seats, with a smooth tie-breaker rewarding narrowing (or widening) margins in close races.
 
 ## 6. Independence: three rounds

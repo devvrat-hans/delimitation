@@ -26,6 +26,10 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 19 | 01:57:49 | 02:05:01 | 7 min 12 s | **Blind run 2** (11 workers), stopped because the Mac was overheating | `logs/03_blind_phase_run2.log` |
 | 20 | 02:05:10 | 02:09:00 | 3 min 50 s | **Blind run 3** (4 workers, background QoS), stopped to deploy a faster optimiser | `logs/03_blind_phase_run3.log` |
 | 21 | 02:06:07 | 02:08:30 | ~2 min | Incremental-array optimisation; correctness and determinism checks | `plans.py` M-time |
-| 22 | 02:09:02 | *running* | | **Blind run 4** (4 workers, background QoS) | `logs/03_blind_phase_run4.log` |
+| 22 | 02:09:02 | 02:43:00 | 34 min | **Blind run 4** (4 workers, background QoS): no task finished, stopped | `logs/03_blind_phase_run4.log` |
+| 23 | 02:10:57 | — | — | **Commit `17b668c` pushed** (runner fixes, docs, logs; no votes) | git log |
+| 24 | 02:31 | 02:31 | — | Attempted a web search for where 2024 results are hosted; **blocked by the assistant's safety classifier** as premature under the blind protocol. Nothing was searched or downloaded. | this log |
+| 25 | 02:41 | 02:42 | 1 min | Benchmark: efficiency cores ~11 ms/step vs ~1 ms on performance cores | process log 7d |
+| 26 | 02:43:22 | *running* | | **Blind run 5** (3 low-priority workers, neutral budget 150·k + 500) | `logs/03_blind_phase_run5.log` |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

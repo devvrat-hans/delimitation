@@ -90,4 +90,13 @@ All made **before any vote data was touched**:
 * **Reproducibility finding:** that check showed that **GerryChain 1.0 ReCom chains are not bit-for-bit reproducible even with fixed seeds**. Two runs of the original, unmodified code from the same seed diverged. The starting plans *are* reproducible. Consequence: re-running gives statistically equivalent plans, not identical ones. This is why the exact plans produced are published and the three independent rounds are reported separately.
 * Run 3 was stopped after 4 minutes (02:09:00), and **run 4** started at **02:09:02** with the faster code (4 workers, background QoS).
 
+## Step 7d — Too slow on efficiency cores; final configuration (02:09 → 02:43)
+
+* Run 4 completed no task in 34 minutes. A benchmark (02:42) showed ReCom steps take **~11 ms on background-QoS efficiency cores versus ~1 ms on a performance core**. At that speed the blind phase alone would need about 7 hours.
+* Final configuration, chosen to balance heat against time (the owner accepted a longer run):
+  * **3 workers** at reduced priority (`nice`) on any core: about a quarter of the original 11-worker load;
+  * neutral-map optimiser budget reduced from 400·k + 1,000 to **150·k + 500 bursts** (k = seats in the state). Ensemble settings are unchanged.
+* The two tasks saved under the old budget were deleted and re-run, so every state and round uses identical settings.
+* **Run 5** started at **02:43:22**.
+
 *(log continues below as phases complete)*
