@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# raw downloads are re-fetched by scripts/00_download_data.sh (hashes recorded in data/raw_manifest.json)
+data/raw/
+# large intermediate artefacts (reproducible); small summaries are committed
+data/processed/*.parquet
+outputs/**/ensemble_*.npz
+*.log
+logs/

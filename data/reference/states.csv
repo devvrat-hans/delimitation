@@ -1,0 +1,37 @@
+code,name,census2011_pop,seats_2024,seats_bill2026,pc_source_code
+AP,Andhra Pradesh,49577103,25,38,S01
+AR,Arunachal Pradesh,1383727,2,3,S02
+AS,Assam,31205576,14,21,S03
+BR,Bihar,104099452,40,60,S04
+GA,Goa,1458545,2,3,S05
+GJ,Gujarat,60439692,26,39,S06
+HR,Haryana,25351462,10,15,S07
+HP,Himachal Pradesh,6864602,4,6,S08
+KA,Karnataka,61095297,28,42,S10
+KL,Kerala,33406061,20,30,S11
+MP,Madhya Pradesh,72626809,29,44,S12
+MH,Maharashtra,112374333,48,72,S13
+MN,Manipur,2855794,2,3,S14
+ML,Meghalaya,2966889,2,3,S15
+MZ,Mizoram,1097206,1,2,S16
+NL,Nagaland,1978502,1,2,S17
+OD,Odisha,41974218,21,32,S18
+PB,Punjab,27743338,13,20,S19
+RJ,Rajasthan,68548437,25,38,S20
+SK,Sikkim,610577,1,2,S21
+TN,Tamil Nadu,72147030,39,59,S22
+TR,Tripura,3673917,2,3,S23
+UP,Uttar Pradesh,199812341,80,120,S24
+WB,West Bengal,91276115,42,63,S25
+CT,Chhattisgarh,25545198,11,17,S26
+JH,Jharkhand,32988134,14,21,S27
+UK,Uttarakhand,10086292,5,8,S28
+TG,Telangana,35003674,17,26,S29
+AN,Andaman and Nicobar Islands,380581,1,2,U01
+CH,Chandigarh,1055450,1,2,U02
+DH,Dadra and Nagar Haveli and Daman and Diu,586956,2,3,U03
+DL,Delhi,16787941,7,11,U05
+LD,Lakshadweep,64473,1,2,U06
+PY,Puducherry,1247953,1,2,U07
+JK,Jammu and Kashmir,12267013,5,8,U08
+LA,Ladakh,274289,1,2,U09
