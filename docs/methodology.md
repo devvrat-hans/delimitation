@@ -1,0 +1,56 @@
+# Methodology
+
+## 1. Question
+
+Hold every vote of the 2024 Lok Sabha election fixed. How many seats would each alliance win if constituency boundaries were redrawn under the 2026 delimitation bill:
+
+* by a **neutral** process (population and geography only)?
+* by a process trying to **maximise** NDA seats?
+* by a process trying to **minimise** NDA seats?
+
+The gap between the last two is the **range that boundary-drawing alone controls** for these votes and these rules.
+
+## 2. Seats per state
+
+* **s824**: the 132nd Amendment allocation, each state's 2024 seats × 1.5 with odd counts rounded up (824 total).
+* **s543**: today's allocation (543). This isolates the boundary effect and makes the actual 2024 map a valid comparison point.
+
+Seats are never moved between states. Every experiment is done state by state and summed.
+
+## 3. Building blocks
+
+* **Population:** WorldPop 2011 1 km grid, rescaled so each state's total equals Census 2011, the census the bill uses.
+* **Assembly constituencies (ACs):** the current ACs used to report 2024 results (post-2023 Assam, post-2022 J&K; UTs without assemblies use their seat polygon).
+* **Pieces:** each AC is split by recursive population bisection into k roughly equal-population pieces, with k chosen so a constituency in the 824-seat scenario contains about 16 pieces. This gives 13,331 pieces nationally.
+* **Votes per piece** (phase 2): each AC's votes are spread over its pieces in proportion to 2011 population. This assumes votes are **uniform within an AC**, because finer results (polling-booth level) are not published in usable form. The consequence is that our gerrymanders can only exploit differences **between** ACs, not within them. A line-drawer with booth-level data could do more, so our ranges are likely **conservative** (an underestimate of what is possible).
+
+## 4. Rules every plan must obey
+
+1. **Contiguity:** every constituency is one connected piece. Islands and enclaves are linked to the nearest piece of their state.
+2. **Population equality:** every constituency within **±10%** of its state's ideal (state population ÷ seats). ±10% is the band commonly cited for the 2002–08 Delimitation Commission. The PTI-reported West Bengal simulation by Yogendra Yadav and collaborators used the same band.
+3. **Shape plausibility** (gerrymanders only): no worse than the **least compact** of the 1,000 neutral-ensemble maps of that state, round and scenario on two measures, total internal boundary length and number of 2011 census districts split. So no gerrymandered map could be flagged as unusual by shape alone.
+
+## 5. The redistricting engine
+
+* **ReCom** (recombination; DeFord, Duchin & Solomon 2021) via GerryChain 1.0. At each step, two adjacent constituencies are merged and a random spanning tree is drawn on their pieces. The tree is cut at an edge that leaves two population-balanced halves. Spanning trees get a small surcharge for crossing 2011 district lines (`region_surcharge = 0.5`), a standard way to favour keeping administrative units whole.
+* **Neutral ensemble:** an unbiased ReCom random walk. After a burn-in of max(2,000, 30k) steps, 1,000 plans are kept at even spacing. These are the maps a neutral, rules-following process could plausibly produce.
+* **Neutral map ("best possible delimitation"):** short-burst optimisation (Cannon et al. 2022) that **minimises** a vote-blind score:
+
+  `score = boundary_km / L0 + 1 × district_splits + 100 × mean |population deviation|`
+
+  Here L0 is the typical width of one constituency, √(state area / seats). In words: one unnecessary district split costs as much as one constituency-width of extra boundary, and every 1% of average population deviation costs as much as one split. Budget: 400k + 1,000 bursts of 10 ReCom steps per state.
+* **Gerrymanders** (phase 3): the same short-burst optimiser, starting from that round's neutral map. It maximises (or minimises) NDA seats, with a smooth tie-breaker rewarding narrowing (or widening) margins in close races.
+
+## 6. Independence: three rounds
+
+Each round uses a different master seed (`ROUND_SEEDS` in `src/delim/config.py`). Each (scenario, state, purpose) gets its own seed derived from it. Round results are reported **separately**, as requested, so their agreement or disagreement is visible.
+
+## 7. AI assistance
+
+This analysis was designed and coded with the AI assistant Claude Opus 5.5 (Anthropic). The prompts are in [prompts.md](prompts.md), and the full chronology is in [process_log.md](process_log.md).
+
+## References
+
+* DeFord, Duchin & Solomon (2021), *Recombination: A Family of Markov Chains for Redistricting*, Harvard Data Science Review.
+* Cannon, Goldbloom-Helzner, Gupta, Matthews & Suwal (2022), *Voting Rights, Markov Chains, and Optimization by Short Bursts*, Methodology and Computing in Applied Probability.
+* MGGG Redistricting Lab, GerryChain: <https://github.com/mggg/gerrychain>

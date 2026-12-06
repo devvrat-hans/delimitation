@@ -45,8 +45,9 @@ def load_graph(code: str) -> Graph:
 class StateContext:
     """Arrays + helpers for fast scoring of one state's plans."""
 
-    def __init__(self, code: str, k: int):
+    def __init__(self, code: str, k: int, tol: float = POP_TOL):
         self.code, self.k = code, k
+        self.tol = tol  # population tolerance (+/-); only widened if +/-10% is infeasible
         self.nxg = load_nx(code)
         self.graph = Graph.from_networkx(self.nxg)
         self.nodes = sorted(self.nxg.nodes)  # original unit ids (uid)
@@ -100,7 +101,7 @@ class StateContext:
 
     # -- GerryChain plumbing -------------------------------------------------
     def initial_partition(self, rng: random.Random, eps: float = None) -> Partition:
-        eps = POP_TOL * 0.9 if eps is None else eps
+        eps = self.tol * 0.9 if eps is None else eps
         if self.k == 1:
             assign = {n: 0 for n in self.nodes}
         else:
@@ -108,16 +109,30 @@ class StateContext:
                                          node_repeats=5, rng=rng)
         return self.partition(assign)
 
+    def robust_initial_partition(self, seed_fn, tols=(POP_TOL, 0.15, 0.20, 0.30, 0.50), attempts=6):
+        """Random valid starting plan. Retries with fresh seeds; widens the
+        population band only if +/-10% proves infeasible (e.g. island UTs whose
+        indivisible islands cannot be balanced). Returns (partition, tol)."""
+        last = None
+        for tol in tols:
+            self.tol = tol
+            for i in range(attempts):
+                try:
+                    return self.initial_partition(random.Random(seed_fn(tol, i))), tol
+                except Exception as e:  # noqa: BLE001 - GerryChain raises RuntimeError/BalanceError
+                    last = e
+        raise RuntimeError(f"{self.code}: no valid plan even at +/-{tols[-1]:.0%}: {last}")
+
     def partition(self, assign) -> Partition:
         return Partition(self.graph, assign, updaters={"population": Tally("pop", alias="population"),
                                                         "cut_edges": cut_edges})
 
     def proposal(self, rng: random.Random):
-        return partial(recom, pop_col="pop", pop_target=self.ideal, epsilon=POP_TOL * 0.95,
+        return partial(recom, pop_col="pop", pop_target=self.ideal, epsilon=self.tol * 0.95,
                        node_repeats=2, region_surcharge=REGION_SURCHARGE, rng=rng)
 
     def constraints(self, init, extra=()):
-        return [within_percent_of_ideal_population(init, POP_TOL), *extra]
+        return [within_percent_of_ideal_population(init, self.tol), *extra]
 
 
 def short_bursts(ctx: StateContext, init: Partition, score, n_bursts: int, burst_len: int,
@@ -130,18 +145,22 @@ def short_bursts(ctx: StateContext, init: Partition, score, n_bursts: int, burst
     best_p, best_a = init, ctx.arr(init)
     best_s = score(best_a)
     trace = [best_s]
+    m = ctx._internal  # built by the ctx.arr(init) call above
     for b in range(n_bursts):
         chain = MarkovChain(ctx.proposal(rng), ctx.constraints(init, constraints_extra), always_accept,
                             best_p, total_steps=burst_len + 1)
-        first = True
+        cur, prev = best_a.copy(), None
         for p in chain:
-            if first:  # the chain yields its start state first
-                first = False
+            if prev is None:  # the chain yields its start state first
+                prev = p
                 continue
-            a = ctx.arr(p)
-            s = score(a)
+            if p is not prev:  # accepted move: apply only the changed nodes
+                for n, d in p.flips.items():
+                    cur[m[n]] = d
+                prev = p
+            s = score(cur)
             if s >= best_s:
-                best_p, best_a, best_s = p, a, s
+                best_p, best_a, best_s = p, cur.copy(), s
         trace.append(best_s)
         if log_every and (b + 1) % log_every == 0:
             print(f"  [{ctx.code}] burst {b + 1}/{n_bursts} best={best_s:.4f}", flush=True)

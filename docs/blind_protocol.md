@@ -11,7 +11,7 @@ The project owner required that the first (neutral) maps be drawn with **no acce
 
 ## What this protocol can and cannot guarantee
 
-* **Can:** the neutral maps are deterministic outputs of published code, parameters and seeds that take no vote input. Anyone can re-run `scripts/03_blind_phase.py` and get the same plans (same library versions). The git history shows they existed before results were added.
+* **Can:** the neutral maps are outputs of published code, parameters and seeds that take no vote input, and the git history shows they existed before any results were added. Note that GerryChain 1.0's ReCom chains turned out **not** to be bit-for-bit reproducible even with fixed seeds (see [process_log.md](process_log.md), step 7c). Re-running `scripts/03_blind_phase.py` gives statistically equivalent maps, not identical ones. The exact maps used are therefore published and hash-locked in `MANIFEST.sha256`.
 * **Cannot:** erase background knowledge. Like any analyst, the AI model that wrote the code has general knowledge of Indian election outcomes from its training. This is why the neutral procedure is a fixed algorithm with no hand-tuning and no case-by-case choices. The only judgment calls (score weights, ±10% tolerance, block size) are documented with their reasons and apply identically to every state.
 
 ## Timeline (filled in as commits are pushed)

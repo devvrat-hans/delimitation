@@ -1,63 +1,93 @@
 # Process log: what was done, in what order, and why
 
-This is a chronological record of the work, including dead ends, written as it happened. Times are IST on 7 December 2026. Git commit hashes (added as each phase is committed) are the authoritative timeline: GitHub records when each commit was pushed.
+A chronological record of the work, including dead ends and mistakes, written as it happened. All times are **IST, 7 December 2026**. Exact times come from file creation/modification timestamps (`stat`), run logs (`logs/`, committed) and git commit times; they are collected in [timeline.md](timeline.md). Durations are wall-clock.
 
 ---
 
-## Step 0 — Understanding the request (~00:50)
+## Step 0 — Understanding the request (00:50 → 01:02, ~12 min)
 
-* Read the owner's request (see [prompts.md](prompts.md)).
-* Researched the bill: web search, then PRS, Wikipedia, Al Jazeera and a Substack explainer (summary in [bill.md](bill.md)). Key facts for the design: the 132nd Amendment gives every state **+50% seats (543 → 824)**, freezes state shares, and has boundaries drawn on **Census 2011** data by a centrally appointed commission.
-* Tried to read the YouTube video. The title was available; transcripts were rate-limited (HTTP 429). The description and linked sources sheet were retrieved later (see [video_notes.md](video_notes.md)).
-* Asked four clarifying questions before the owner went to sleep (answers in [prompts.md](prompts.md)): push freely; run **3 independent rounds**; simulate **824 and 543** seats; **optimise NDA, report BJP**; short AI-disclosure note.
+* 00:42:48 — the owner created the empty repository.
+* ~00:50 — read the owner's request ([prompts.md](prompts.md)).
+* 00:51–00:55 — researched the bill: one web search, then a sub-agent read PRS, Wikipedia, Al Jazeera and a Substack explainer (summary in [bill.md](bill.md)). Key facts for the design: the 132nd Amendment gives every state **+50% seats (543 → 824)**, freezes state shares, and has boundaries drawn on **Census 2011** data by a centrally appointed commission.
+* 00:53–00:57 — tried to read the YouTube video. The title was available; the transcript download was rate-limited (HTTP 429 at 00:56:50). The description and the linked sources sheet were retrieved later (01:25:54 and 01:26:12; see [video_notes.md](video_notes.md)).
+* ~00:58–01:01 — asked four clarifying questions before the owner went to sleep (answers in [prompts.md](prompts.md)): push freely; run **3 independent rounds**; simulate **824 and 543** seats; **optimise NDA, report BJP**; short AI-disclosure note.
 
-## Step 1 — Environment (~01:00)
+## Step 1 — Environment (01:02:43 → 01:03:00, ~20 s)
 
-* Python 3.12 virtual environment via `uv`. GerryChain 1.0 (rustworkx backend), GeoPandas, Shapely 2, rasterio, exactextract. Pinned versions are in `requirements.txt`.
-* Machine: Apple M4 Pro, 12 cores, 24 GB RAM.
+* Python 3.12 virtual environment via `uv` (the system Python 3.15 lacked geo wheels). GerryChain 1.0 (rustworkx backend), GeoPandas, Shapely 2, rasterio, exactextract. Pinned versions are in `requirements.txt`.
+* Machine: Apple M4 Pro (8 performance + 4 efficiency cores), 24 GB RAM.
 
-## Step 2 — Finding boundary data (no vote data) (~01:03–01:13)
+## Step 2 — Finding boundary data, no vote data (01:03 → 01:13, ~10 min)
 
 Requirement: polygons for the **current** assembly constituencies (ACs) used in the 2024 Lok Sabha election, because 2024 results are reported per AC segment.
 
-| Tried | Outcome |
-|---|---|
-| DataMeet `maps/assembly-constituencies` (`India_AC.shp`) | Downloaded. Its README warns that Assam, J&K, Jharkhand, Manipur, Nagaland and Arunachal are pre-delimitation boundaries (correct for the last four, since their 2008 delimitation was deferred; wrong for Assam and J&K). |
-| `raw.githubusercontent.com` | ~1 KB/s throughput. Switched to the jsDelivr CDN mirror of the same commits. |
-| garudadevdataservices/indian_mlas `india_asm.geojson` | Geometry-only file (we printed **only the column names** to confirm it carries no results). Includes **post-2022 J&K** ACs. Assam is still pre-2023. Missing 20 Gujarat ACs (Ahmedabad 45–56, Surat 160–167) and 4 MP ACs (Indore 205–208); those areas are covered by a neighbouring polygon. |
-| yashveeeeeeer/india-geodata release `electoral-boundaries-2026-11` | 2024-reference **543-seat PC map**, **Assam 2023 PCs**, J&K 2022 ACs/PCs, Sikkim 2024 ACs, Ladakh PC. |
-| saisantoshv3/assemnbly_gis_files | **Post-2023 Assam ACs** (126), extracted from the ECI 2026 results portal. Geometry only (columns checked). |
-| Other files in those repos containing election results (`india_asm.xlsx`, results tables) | **Deliberately not downloaded** during the blind phase. |
+| Time | Tried | Outcome |
+|---|---|---|
+| 01:03–01:07 | DataMeet `maps/assembly-constituencies` via `raw.githubusercontent.com` | ~1 KB/s throughput; the 6 MB file did not finish in 3 minutes. Cancelled. |
+| 01:07–01:10 | Search for current-delimitation AC files | Sub-agent found nothing directly usable; a GitHub API search found the candidates below. |
+| 01:10:15 | DataMeet `India_AC.shp`, via the jsDelivr CDN mirror | Downloaded in seconds. Its README warns that Assam, J&K, Jharkhand, Manipur, Nagaland and Arunachal are pre-delimitation boundaries (correct for the last four, since their 2008 delimitation was deferred; wrong for Assam and J&K). |
+| 01:10:20 | garudadevdataservices/indian_mlas `india_asm.geojson` | Geometry-only file (we printed **only the column names** to confirm it carries no results). Includes **post-2022 J&K** ACs. Assam is still pre-2023. 20 Gujarat ACs (Ahmedabad 45–56, Surat 160–167) and 4 MP ACs (Indore 205–208) have no polygon of their own; their areas are covered by a neighbouring polygon. |
+| 01:12:01 | yashveeeeeeer/india-geodata release `electoral-boundaries-2026-11` | 2024-reference **543-seat PC map**, **Assam 2023 PCs**, J&K 2022 ACs/PCs, Sikkim 2024 ACs, Ladakh PC. |
+| 01:12:12 | saisantoshv3/assemnbly_gis_files | **Post-2023 Assam ACs** (126), extracted from the ECI 2026 results portal. Geometry only (columns checked). |
+| — | Other files in those repos containing election results (`india_asm.xlsx`, results tables) | **Deliberately not downloaded** during the blind phase. |
 
-## Step 3 — Population (~01:15)
+## Step 3 — Population (01:13 → 01:18, ~5 min)
 
-* The bill uses **Census 2011**. Census population is not published per AC, so we used the **WorldPop 2011 1 km** gridded population for India (CC BY 4.0). Its national sum is 1.2112 bn against the census figure of 1.2109 bn.
-* Raster sums were taken per polygon with exact pixel-coverage weighting (`exactextract`), then **rescaled per state to the official Census 2011 totals** (`data/reference/states.csv`, checked against Wikipedia's census table; Ladakh and Manipur use full census figures). Scale factors are in `data/processed/state_population_scaling.csv`. Most are within ±2%; small island and city UTs are higher because 1 km pixels clip at coastlines.
+* 01:13:16–01:15:43 — downloaded the **WorldPop 2011 1 km** gridded population for India (19 MB, CC BY 4.0). The bill uses **Census 2011**, and census population is not published per AC. The raster's national sum is 1.2112 bn against the census figure of 1.2109 bn.
+* 01:16–01:18 — a sub-agent retrieved the Census 2011 state table (Wikipedia). Written to `data/reference/states.csv` at 01:18:06; Ladakh and Manipur use full census figures. The table sums exactly to **1,210,854,977**, and the 543 → 824 seat rule (×1.5, odd rounded up) was verified for all 36 states/UTs.
+* Raster sums were taken per polygon with exact pixel-coverage weighting (`exactextract`), then **rescaled per state to the official Census 2011 totals**. Scale factors are in `data/processed/state_population_scaling.csv`. Most are within ±2%; small island and city UTs are higher because 1 km pixels clip at coastlines.
 
-## Step 4 — One clean AC layer (`scripts/01_build_ac_layer.py`) (~01:20)
+## Step 4 — One clean AC layer, `scripts/01_build_ac_layer.py` (01:18 → 01:20, ~2 min; the script runs in ~5 s)
 
+* First attempt failed (mixed geometry types after repairing invalid polygons). Fixed with a polygon-only cleaning helper (`src/delim/geo.py`).
 * Base: garudadev ACs. Replaced with better sources for Assam (post-2023), Sikkim (2024 reference) and the UTs without assemblies (A&N, Chandigarh, DNH&DD, Lakshadweep, Ladakh: the Lok Sabha seat polygon is used as one pseudo-AC).
 * Gaps against the 2024 PC polygons: one populated gap (>150k people) became a "missing-AC block" (Ahmedabad). 48 small populated slivers were merged into the neighbouring AC.
-* Result: 4,105 polygons covering all 543 seats, with population summing exactly to 1,210,854,977.
-* **Rule fixed now, applied in phase 2:** when a 2024 results row refers to an AC that has no polygon of its own (e.g. Ahmedabad, Surat, Indore city ACs), its votes are assigned to the polygon of the same Lok Sabha seat that covers its area (the missing-AC block if present, otherwise the most populous AC polygon in that seat).
+* Result at 01:19:46: 4,105 polygons covering all 543 seats, with population summing exactly to 1,210,854,977.
+* A check showed that the Ahmedabad, Surat and Indore city ACs that lack polygons are absorbed into a neighbouring AC polygon of the same Lok Sabha seat (e.g. one "Ahmedabad West" polygon holds ~4.6 M people).
+* **Rule fixed now, applied in phase 2:** when a 2024 results row refers to an AC with no polygon of its own, its votes are assigned to the polygon of the same Lok Sabha seat that covers its area: the missing-AC block if present, otherwise the most populous AC polygon in that seat.
 
-## Step 5 — Building blocks (`scripts/02_build_units.py`) (~01:25)
+## Step 5 — Building blocks, `scripts/02_build_units.py` (01:20 → 01:21:27, ~1.5 min; the script runs in 10 s)
 
 * Problem: under the bill UP gets 120 seats but has only 403 ACs (~3.4 per seat), too coarse to hit ±10% population equality. So every AC is cut into population-balanced pieces by **recursive population bisection**, sized so that one 824-seat constituency is about **16 pieces** (about 24 at 543 seats). Pieces nest inside ACs, so the real 2024 map is still exactly representable.
 * 13,331 pieces. Each gets its 2011 population (exact zonal sum, rescaled to the AC total) and its **2011 census district** (for the "respect administrative boundaries" criterion).
 * Adjacency graph per state, tolerant of sliver gaps between sources: two pieces are neighbours if they share at least ~150 m of border. Islands and enclaves are linked to their nearest piece (1 link in DNH&DD, 4 in Puducherry, 1 in West Bengal).
 * Known modelling assumption (documented in [methodology.md](methodology.md)): votes are later spread **uniformly within each AC**, because results are not public below the AC level.
 
-## Step 6 — Algorithm choice and benchmark (~01:30)
+## Step 6 — Algorithm choice and benchmark (01:22 → 01:25, ~3 min)
 
-* GerryChain **ReCom** (recombination) proposals: merge two adjacent constituencies, draw a random spanning tree, and cut it into two population-balanced halves. This is the standard tool in academic redistricting analysis. Each step takes ~1 ms on UP.
+* GerryChain **ReCom** (recombination) proposals: merge two adjacent constituencies, draw a random spanning tree, and cut it into two population-balanced halves. This is the standard tool in academic redistricting analysis.
+* First benchmark crashed: GerryChain 1.0 relabels nodes internally (rustworkx), so node data must be looked up through a mapping. Fixed in `StateContext.arr`.
+* Benchmark: ~1 ms per ReCom step on UP (120 districts, 1,918 pieces).
 * Hard rules for **every** plan: contiguity, and population within **±10%** of the state ideal.
-* The neutral score was fixed before any vote data existed: boundary length / typical constituency width + 1 × (2011-district splits) + 100 × (mean |population deviation|).
+* The neutral score was fixed before any vote data existed: boundary length / typical constituency width + 1 × (2011-district splits) + 100 × (mean |population deviation|). The population weight was raised from 20 to 100 before the full run so that equal population counts for more.
 
-## Step 7 — Blind phase run (`scripts/03_blind_phase.py`) (~01:35, running)
+## Step 7 — Blind phase, run 1 (01:25:18 → 01:52:36, 27 min, **crashed**)
 
 * 2 scenarios × 3 rounds × 36 states/UTs = 216 independent tasks, each with its own seed derived from `(round seed, scenario, state)`.
-* Per task: (a) 1,000-plan neutral ensemble (ReCom random walk after burn-in); (b) neutral map from short-burst optimisation of the vote-blind score.
-* Inspiration from the video's linked sources: the West Bengal simulation by Yogendra Yadav with Prateik Mahajan (Yale) and a Harvard team. **Added a replication experiment for phase 3.**
+* Per task: (a) a 1,000-plan neutral ensemble (ReCom random walk after burn-in); (b) a neutral map from short-burst optimisation of the vote-blind score.
+* 11 parallel workers (all performance and efficiency cores).
+* While it ran: wrote the docs, and committed and pushed **Phase 0** (code + docs, no outputs) at **01:31:04** as `6cde88d`.
+* 01:26:12 — the video's linked sources sheet named a West Bengal simulation by Yogendra Yadav with Prateik Mahajan (Yale) and a Harvard team. **Added a replication experiment for phase 3.**
+* **Crash:** after 27 minutes and 51 finished tasks, **Lakshadweep (2 seats under the bill)** could not produce a valid starting plan at ±10%, because its population sits on a few indivisible islands. One worker's exception aborted the whole process pool, and all finished results (held in memory) were lost.
+
+## Step 7a — Fixes (01:52 → 01:57, ~5 min)
+
+All made **before any vote data was touched**:
+1. Each task writes its result to disk as soon as it finishes, and the script resumes from those files.
+2. A failing task is reported and the others carry on.
+3. A random starting plan is retried with fresh seeds (Gujarat at 543 seats failed 1 time in 3 by chance).
+4. Only if ±10% is infeasible for a state, its band is widened step by step (±15%, ±20%, ±30%, ±50%). The tolerance used is recorded per state in `neutral_plan_metrics.csv`. Tested: Lakshadweep at 824 seats needs ±15% (01:55:52); Gujarat succeeds at ±10% on retry (01:57:41).
+
+## Step 7b — Run 2 (01:57:49 → 02:05:01, stopped by us)
+
+* Relaunched with 11 workers. At ~02:04 the owner reported the Mac **running hot (CPU cores at 90–99 °C)** and asked for a cooler approach, accepting a longer run.
+* Stopped run 2. Its in-flight tasks were lost (about 7 minutes of work); the two saved tasks were kept.
+
+## Step 7c — Cool mode (02:05:10 → 02:09:02)
+
+* Run 3 relaunched with **4 workers under macOS background QoS** (`taskpolicy -b`). This keeps the work on the efficiency cores at the lowest scheduling priority; each worker shows ~50–60% CPU.
+* Meanwhile (02:06) the neutral optimiser was made cheaper per step: the plan array is updated from GerryChain's per-step `flips` instead of being rebuilt from all nodes. Verified correct: 0 mismatches against the full rebuild over 200 steps × 2 runs.
+* **Reproducibility finding:** that check showed that **GerryChain 1.0 ReCom chains are not bit-for-bit reproducible even with fixed seeds**. Two runs of the original, unmodified code from the same seed diverged. The starting plans *are* reproducible. Consequence: re-running gives statistically equivalent plans, not identical ones. This is why the exact plans produced are published and the three independent rounds are reported separately.
+* Run 3 was stopped after 4 minutes (02:09:00), and **run 4** started at **02:09:02** with the faster code (4 workers, background QoS).
 
 *(log continues below as phases complete)*

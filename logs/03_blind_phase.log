@@ -1,0 +1,251 @@
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/src/delim/plans.py:107: DeprecationWarning: gerrychain.tree.recursive_tree_part is deprecated; use gerrychain.partition.recursive_tree_part instead. The legacy import will be removed in GerryChain 2.0.
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[1/216] s824 r2 WB k= 63    317s cut=4485 splits=63 maxdev=0.092 (elapsed 318s)
+[2/216] s824 r1 WB k= 63    334s cut=4622 splits=66 maxdev=0.095 (elapsed 335s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[3/216] s824 r1 MH k= 72    386s cut=10570 splits=71 maxdev=0.092 (elapsed 388s)
+[4/216] s824 r2 MH k= 72    389s cut=10440 splits=69 maxdev=0.093 (elapsed 390s)
+[5/216] s824 r3 MH k= 72    396s cut=10358 splits=77 maxdev=0.094 (elapsed 397s)
+[6/216] s543 r1 UP k= 80    625s cut=10981 splits=60 maxdev=0.095 (elapsed 627s)
+[7/216] s543 r3 UP k= 80    635s cut=10630 splits=72 maxdev=0.092 (elapsed 636s)
+[8/216] s543 r2 UP k= 80    646s cut=10737 splits=75 maxdev=0.094 (elapsed 647s)
+[9/216] s824 r1 BR k= 60    327s cut=5642 splits=50 maxdev=0.092 (elapsed 662s)
+[10/216] s824 r3 WB k= 63    348s cut=4535 splits=63 maxdev=0.092 (elapsed 666s)
+[11/216] s824 r3 BR k= 60    334s cut=5765 splits=50 maxdev=0.094 (elapsed 724s)
+[12/216] s824 r2 BR k= 60    338s cut=5788 splits=57 maxdev=0.091 (elapsed 726s)
+[13/216] s824 r1 TN k= 59    348s cut=6599 splits=68 maxdev=0.094 (elapsed 745s)
+[14/216] s824 r3 UP k=120    915s cut=13224 splits=109 maxdev=0.094 (elapsed 917s)
+[15/216] s824 r1 UP k=120    940s cut=13419 splits=111 maxdev=0.094 (elapsed 941s)
+[16/216] s824 r2 UP k=120    941s cut=13125 splits=115 maxdev=0.092 (elapsed 943s)
+[17/216] s824 r1 MP k= 44    259s cut=8993 splits=32 maxdev=0.092 (elapsed 984s)
+[18/216] s824 r2 TN k= 59    368s cut=6496 splits=60 maxdev=0.094 (elapsed 994s)
+[19/216] s824 r2 MP k= 44    271s cut=9047 splits=35 maxdev=0.091 (elapsed 997s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[20/216] s824 r3 MP k= 44    259s cut=9120 splits=30 maxdev=0.093 (elapsed 1004s)
+[21/216] s824 r3 TN k= 59    374s cut=6383 splits=64 maxdev=0.091 (elapsed 1010s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[22/216] s543 r1 MH k= 48    376s cut=8444 splits=44 maxdev=0.082 (elapsed 1023s)
+[23/216] s543 r2 MH k= 48    374s cut=8259 splits=47 maxdev=0.093 (elapsed 1036s)
+[24/216] s543 r3 MH k= 48    375s cut=8531 splits=41 maxdev=0.091 (elapsed 1041s)
+[25/216] s543 r1 WB k= 42    298s cut=3571 splits=42 maxdev=0.087 (elapsed 1215s)
+[26/216] s824 r1 KA k= 42    235s cut=6895 splits=34 maxdev=0.090 (elapsed 1219s)
+[27/216] s824 r2 KA k= 42    230s cut=6573 splits=34 maxdev=0.091 (elapsed 1225s)
+[28/216] s824 r3 KA k= 42    229s cut=6675 splits=38 maxdev=0.094 (elapsed 1226s)
+[29/216] s543 r2 WB k= 42    287s cut=3596 splits=43 maxdev=0.088 (elapsed 1229s)
+[30/216] s543 r3 WB k= 42    293s cut=3606 splits=43 maxdev=0.077 (elapsed 1236s)
+[31/216] s543 r1 BR k= 40    294s cut=4480 splits=35 maxdev=0.095 (elapsed 1298s)
+[32/216] s543 r2 BR k= 40    289s cut=4459 splits=34 maxdev=0.085 (elapsed 1299s)
+[33/216] s543 r3 BR k= 40    294s cut=4509 splits=35 maxdev=0.089 (elapsed 1317s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[34/216] s543 r2 TN k= 39    286s cut=5212 splits=37 maxdev=0.093 (elapsed 1327s)
+[35/216] s543 r1 TN k= 39    295s cut=5707 splits=38 maxdev=0.092 (elapsed 1331s)
+[36/216] s824 r1 GJ k= 39    219s cut=5757 splits=36 maxdev=0.089 (elapsed 1438s)
+[37/216] s824 r1 AP k= 38    209s cut=5112 splits=36 maxdev=0.087 (elapsed 1438s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[38/216] s824 r2 GJ k= 39    214s cut=5850 splits=35 maxdev=0.075 (elapsed 1439s)
+[39/216] s824 r3 GJ k= 39    217s cut=5593 splits=40 maxdev=0.090 (elapsed 1443s)
+[40/216] s824 r1 RJ k= 38    213s cut=8815 splits=33 maxdev=0.073 (elapsed 1449s)
+[41/216] s543 r3 TN k= 39    289s cut=5648 splits=35 maxdev=0.094 (elapsed 1503s)
+[42/216] s824 r1 OD k= 32    177s cut=5207 splits=27 maxdev=0.094 (elapsed 1508s)
+[43/216] s824 r2 AP k= 38    216s cut=5123 splits=41 maxdev=0.091 (elapsed 1514s)
+[44/216] s824 r2 RJ k= 38    216s cut=8549 splits=33 maxdev=0.093 (elapsed 1516s)
+[45/216] s824 r3 AP k= 38    213s cut=5129 splits=37 maxdev=0.093 (elapsed 1531s)
+[46/216] s824 r3 RJ k= 38    205s cut=8610 splits=29 maxdev=0.090 (elapsed 1531s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[47/216] s824 r1 KL k= 30    166s cut=2177 splits=27 maxdev=0.064 (elapsed 1605s)
+[48/216] s824 r3 KL k= 30    171s cut=2117 splits=27 maxdev=0.080 (elapsed 1619s)
+[49/216] s824 r2 KL k= 30    177s cut=2124 splits=25 maxdev=0.095 (elapsed 1620s)
+[50/216] s824 r2 OD k= 32    183s cut=5507 splits=33 maxdev=0.094 (elapsed 1621s)
+[51/216] s824 r3 OD k= 32    190s cut=5385 splits=29 maxdev=0.093 (elapsed 1628s)
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/Users/devvrathans/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/scripts/03_blind_phase.py", line 48, in run_task
+    init = ctx.initial_partition(rng)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/src/delim/plans.py", line 107, in initial_partition
+    assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/_deprecated.py", line 362, in wrapped
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/_deprecated.py", line 107, in wrapped
+    return fn(*args, **mutable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/partition/initial_partition_generators.py", line 180, in recursive_tree_part
+    node_ids = bipartition_tree_fn(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/_deprecated.py", line 107, in wrapped
+    return fn(*args, **mutable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py", line 1246, in bipartition_tree
+    num_cuts, node_ids = _internal_bipartition_tree(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py", line 1081, in _internal_bipartition_tree
+    possible_cuts, populated_graph = _get_possible_edge_cuts_and_populated_graph(
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py", line 1433, in _get_possible_edge_cuts_and_populated_graph
+    raise RuntimeError(f"Could not find a possible cut after {max_attempts} attempts.")
+RuntimeError: Could not find a possible cut after 100000 attempts.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/devvrathans/delimitation/scripts/03_blind_phase.py", line 126, in <module>
+    main()
+  File "/Users/devvrathans/delimitation/scripts/03_blind_phase.py", line 91, in main
+    for i, r in enumerate(pool.imap_unordered(run_task, tasks)):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/devvrathans/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/multiprocessing/pool.py", line 873, in next
+    raise value
+RuntimeError: Could not find a possible cut after 100000 attempts.

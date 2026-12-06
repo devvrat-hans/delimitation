@@ -8,14 +8,17 @@ state/UT:
   3. NEUTRAL MAP: short-burst optimisation of a vote-blind score
      (boundary length + administrative-district splits + population deviation).
 
-Nothing here reads, downloads or references election results. The outputs are
-committed and pushed before any vote file is fetched (see docs/blind_protocol.md).
+Each finished task is saved immediately under outputs/phase1_blind/_tasks/ so
+the run can resume after an interruption. Nothing here reads, downloads or
+references election results.
 """
 import hashlib
+import os
 import json
 import random
 import sys
 import time
+import traceback
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -27,46 +30,12 @@ from delim.config import OUTPUTS, ROUND_SEEDS, SCENARIOS, seats  # noqa: E402
 from delim.plans import StateContext, canonical, random_walk, short_bursts  # noqa: E402
 
 OUT = OUTPUTS / "phase1_blind"
+TASKS = OUT / "_tasks"
 N_SAMPLES = 1000
 
 
 def seed_for(*parts) -> int:
     return int(hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:12], 16)
-
-
-def run_task(task):
-    scenario, rnd, code, k = task
-    t0 = time.time()
-    ctx = StateContext(code, k)
-    n = len(ctx.nodes)
-    if k == 1:
-        a = np.zeros(n, dtype=np.int16)
-        ens = np.zeros((N_SAMPLES, n), dtype=np.int16)
-        return dict(task=task, neutral=a, ensemble=ens, nodes=ctx.nodes, secs=0.0,
-                    neutral_metrics=metrics(ctx, a), ens_metrics=[metrics(ctx, a)] * 1)
-    rng = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "init"))
-    init = ctx.initial_partition(rng)
-
-    # --- ensemble: burn-in then 1,000 samples ---------------------------------
-    rng_e = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "ensemble"))
-    burn = max(2000, 30 * k)
-    thin = max(5, (20 * k) // 100)
-    from gerrychain import MarkovChain
-    from gerrychain.accept import always_accept
-    chain = MarkovChain(ctx.proposal(rng_e), ctx.constraints(init), always_accept, init, total_steps=burn)
-    last = None
-    for last in chain:
-        pass
-    ens = random_walk(ctx, last, N_SAMPLES * thin, thin, rng_e)
-    ens_m = [metrics(ctx, e) for e in ens]
-
-    # --- neutral map: minimise the vote-blind score ---------------------------
-    rng_n = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "neutral"))
-    n_bursts = 400 * k + 1000
-    _, best_a, best_s, trace = short_bursts(ctx, init, lambda a: -ctx.neutral_score(a), n_bursts, 10, rng_n)
-    return dict(task=task, neutral=canonical(best_a).astype(np.int16), ensemble=ens, nodes=ctx.nodes,
-                secs=time.time() - t0, neutral_metrics=metrics(ctx, best_a), ens_metrics=ens_m,
-                trace=[float(trace[0]), float(trace[-1])])
 
 
 def metrics(ctx, a):
@@ -75,42 +44,112 @@ def metrics(ctx, a):
                 mean_abs_dev=float(np.abs(dev).mean()), neutral_score=float(ctx.neutral_score(a)))
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "plans").mkdir(exist_ok=True)
+def task_path(task):
+    scenario, rnd, code, k = task
+    return TASKS / f"{scenario}_r{rnd}_{code}"
+
+
+def run_task(task):
+    try:
+        return _run_task(task)
+    except Exception:  # never let one state kill the whole pool
+        return dict(task=task, error=traceback.format_exc())
+
+
+def _run_task(task):
+    scenario, rnd, code, k = task
+    t0 = time.time()
+    ctx = StateContext(code, k)
+    n = len(ctx.nodes)
+    if k == 1:
+        a = np.zeros(n, dtype=np.int16)
+        ens = np.zeros((N_SAMPLES, n), dtype=np.int16)
+        nm = metrics(ctx, a)
+        res = dict(task=task, neutral=a, ensemble=ens, nodes=ctx.nodes, secs=0.0, tol=ctx.tol,
+                   neutral_metrics=nm, ens_metrics=[nm])
+    else:
+        init, tol = ctx.robust_initial_partition(
+            lambda t, i: seed_for(ROUND_SEEDS[rnd], scenario, code, "init", t, i))
+
+        # --- ensemble: burn-in then 1,000 samples -----------------------------
+        rng_e = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "ensemble"))
+        burn = max(2000, 30 * k)
+        thin = max(5, (20 * k) // 100)
+        from gerrychain import MarkovChain
+        from gerrychain.accept import always_accept
+        chain = MarkovChain(ctx.proposal(rng_e), ctx.constraints(init), always_accept, init, total_steps=burn)
+        last = None
+        for last in chain:
+            pass
+        ens = random_walk(ctx, last, N_SAMPLES * thin, thin, rng_e)
+        ens_m = [metrics(ctx, e) for e in ens]
+
+        # --- neutral map: minimise the vote-blind score -----------------------
+        rng_n = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "neutral"))
+        n_bursts = 400 * k + 1000
+        _, best_a, best_s, trace = short_bursts(ctx, init, lambda a: -ctx.neutral_score(a), n_bursts, 10, rng_n)
+        res = dict(task=task, neutral=canonical(best_a).astype(np.int16), ensemble=ens, nodes=ctx.nodes,
+                   secs=time.time() - t0, tol=tol, neutral_metrics=metrics(ctx, best_a), ens_metrics=ens_m)
+    p = task_path(task)
+    np.savez_compressed(str(p) + ".npz", neutral=res["neutral"], ensemble=res["ensemble"],
+                        nodes=np.array(res["nodes"], dtype=np.int32))
+    with open(str(p) + ".json", "w") as f:
+        json.dump(dict(task=list(task), secs=res["secs"], tol=res["tol"], neutral_metrics=res["neutral_metrics"],
+                       ens_metrics=res["ens_metrics"]), f)
+    return dict(task=task, secs=res["secs"], tol=res["tol"], neutral_metrics=res["neutral_metrics"])
+
+
+def all_tasks():
     tasks = []
     for scenario in SCENARIOS:
-        sk = seats(scenario)
         for rnd in ROUND_SEEDS:
-            for code, k in sk.items():
+            for code, k in seats(scenario).items():
                 tasks.append((scenario, rnd, code, int(k)))
-    tasks.sort(key=lambda t: -t[3])
-    results = {}
-    t0 = time.time()
-    with Pool(11) as pool:
-        for i, r in enumerate(pool.imap_unordered(run_task, tasks)):
-            results[r["task"]] = r
-            s, rnd, code, k = r["task"]
-            nm = r["neutral_metrics"]
-            print(f"[{i + 1}/{len(tasks)}] {s} r{rnd} {code:2s} k={k:3d} {r['secs']:6.0f}s "
-                  f"cut={nm['cut_km']:.0f} splits={nm['admin_splits']} maxdev={nm['max_abs_dev']:.3f} "
-                  f"(elapsed {time.time() - t0:.0f}s)", flush=True)
+    return tasks
 
-    # --- write outputs --------------------------------------------------------
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    TASKS.mkdir(exist_ok=True)
+    (OUT / "plans").mkdir(exist_ok=True)
+    tasks = [t for t in all_tasks() if not Path(str(task_path(t)) + ".json").exists()]
+    tasks.sort(key=lambda t: -t[3])
+    print(f"{len(tasks)} tasks to run", flush=True)
+    t0 = time.time()
+    errors = []
+    if tasks:
+        with Pool(int(os.environ.get("WORKERS", "4"))) as pool:
+            for i, r in enumerate(pool.imap_unordered(run_task, tasks)):
+                s, rnd, code, k = r["task"]
+                if "error" in r:
+                    errors.append(r)
+                    print(f"[{i + 1}/{len(tasks)}] {s} r{rnd} {code} FAILED\n{r['error']}", flush=True)
+                    continue
+                nm = r["neutral_metrics"]
+                print(f"[{i + 1}/{len(tasks)}] {s} r{rnd} {code:2s} k={k:3d} {r['secs']:6.0f}s tol={r['tol']:.2f} "
+                      f"cut={nm['cut_km']:.0f} splits={nm['admin_splits']} maxdev={nm['max_abs_dev']:.3f} "
+                      f"(elapsed {time.time() - t0:.0f}s)", flush=True)
+    if errors:
+        print(f"{len(errors)} task(s) failed; not writing combined outputs")
+        sys.exit(1)
+
+    # --- combine per-task files into the published outputs ---------------------
     rows_m, rows_e = [], []
     for scenario in SCENARIOS:
         for rnd in ROUND_SEEDS:
             plan_rows, ens_store = [], {}
-            for code in seats(scenario):
-                r = results[(scenario, rnd, code, int(seats(scenario)[code]))]
-                for uid, d in zip(r["nodes"], r["neutral"]):
-                    plan_rows.append((uid, code, int(d)))
-                ens_store[code] = r["ensemble"]
-                ens_store[f"{code}__uids"] = np.array(r["nodes"], dtype=np.int32)
-                rows_m.append(dict(scenario=scenario, round=rnd, code=code, seats=seats(scenario)[code],
-                                   **r["neutral_metrics"]))
-                em = pd.DataFrame(r["ens_metrics"])
-                rows_e.append(dict(scenario=scenario, round=rnd, code=code,
+            for code, k in seats(scenario).items():
+                p = task_path((scenario, rnd, code, int(k)))
+                z = np.load(str(p) + ".npz")
+                meta = json.load(open(str(p) + ".json"))
+                for uid, d in zip(z["nodes"], z["neutral"]):
+                    plan_rows.append((int(uid), code, int(d)))
+                ens_store[code] = z["ensemble"]
+                ens_store[f"{code}__uids"] = z["nodes"]
+                rows_m.append(dict(scenario=scenario, round=rnd, code=code, seats=int(k), tol=meta["tol"],
+                                   secs=round(meta["secs"], 1), **meta["neutral_metrics"]))
+                em = pd.DataFrame(meta["ens_metrics"])
+                rows_e.append(dict(scenario=scenario, round=rnd, code=code, tol=meta["tol"],
                                    cut_km_median=em.cut_km.median(), cut_km_max=em.cut_km.max(),
                                    splits_median=em.admin_splits.median(), splits_max=em.admin_splits.max(),
                                    maxdev_median=em.max_abs_dev.median()))
