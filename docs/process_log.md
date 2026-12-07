@@ -263,3 +263,18 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 * **12:40:10–12:40:27 — second deploy.** Succeeded: custom domain `delimitation.devvrathans.com` attached (Worker version `c66488de`).
 * **Checked live.** The page and data files return HTTP 200 and are served gzip-compressed. The site loads in a browser with the maps drawn and no console errors.
 * **Leftover.** The first attempt left an unreachable Worker named `delimitation` in the other account (no domain, no workers.dev URL). It can be deleted at the owner's choice.
+
+## Step 20 — Moved to classic Cloudflare Pages (12:42 → )
+
+* The owner asked for Cloudflare Pages instead of a Worker.
+* **12:42–12:43 — first attempt.** In Wrangler 4.171, `wrangler pages project create` no longer creates a classic Pages project by default. It re-deployed the existing Worker instead (version `446fbfce`, same files). Its notice said that this is now "the latest version of Cloudflare Pages, which is now part of Cloudflare Workers", and that `--force` deploys to the previous version of Pages.
+* **The owner chose classic Pages** when asked.
+* **Pages project.** `wrangler.jsonc` was switched to a Pages configuration (`pages_build_output_dir: ./site`). At 12:44:10 the project `delimitation` was created with `--force`; it was needed only once. At 12:44:26 the site was deployed (12 files) to `delimitation-bso.pages.dev`. The page and data files return HTTP 200 there.
+* **12:44:57 — Worker deleted.** The `delimitation` Worker was deleted to free the custom domain (run from an empty folder, after a dry run, because Wrangler refuses Worker commands in a folder with a Pages config). The custom domain returned 530 until it was attached to the Pages project.
+* **Custom domain.** Wrangler cannot attach custom domains to Pages projects, so the owner adds `delimitation.devvrathans.com` under the project's **Custom domains** tab in the dashboard. Cloudflare then creates the DNS record.
+* `package.json` now deploys with `wrangler pages deploy --branch main` (`npm run deploy`).
+
+## Step 21 — Thermal guard lowered (13:29)
+
+* At 13:28:50 the hottest sensor read **93.9 °C** while the run was already paused. The temperature had jumped from 64 °C to 89.6 °C within two seconds of resuming, with other apps (Chrome, the window server) also busy.
+* To keep more margin below 95 °C, the guard was restarted at 13:29:05 to pause at **80 °C** and resume at **68 °C**. The run continues more slowly. The owner then said they would watch the temperature themselves; the guard keeps running as a safety net.

@@ -67,5 +67,7 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 60 | 12:30:12 | — | — | Commit `60187b7` pushed (website) | git log |
 | 61 | 12:33 | 12:37:03 | ~4 min | Cloudflare setup (Wrangler config, dry run); first deploy uploaded the files, but the domain is in a different Cloudflare account | process log 19 |
 | 62 | 12:40:10 | 12:40:27 | 17 s | Owner switched the Wrangler login; deployed to **delimitation.devvrathans.com** and checked it live | process log 19 |
+| 63 | 12:41:07 | — | — | Commit `045df6f` pushed (Cloudflare hosting) | git log |
+| 64 | 12:42 | 12:44:57 | ~3 min | Moved to classic Cloudflare Pages: project created and deployed (delimitation-bso.pages.dev), old Worker deleted | process log 20 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

@@ -1,10 +1,10 @@
 {
   "name": "delimitation-site",
   "private": true,
-  "description": "Deploys the project website (site/) to Cloudflare Workers static assets.",
+  "description": "Deploys the project website (site/) to the Cloudflare Pages project 'delimitation'.",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy --branch main --commit-dirty=true"
   },
   "devDependencies": {
     "wrangler": "4.171.0"

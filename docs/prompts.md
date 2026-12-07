@@ -85,3 +85,7 @@ While the robustness checks were running:
 > Deploy it to delimitation.devvrathans.com instead. I will do the Wrangler login (it is a different Cloudflare account). Remove the GitHub Pages address.
 
 (What was done: [`process_log.md`](process_log.md), step 19.)
+
+> Can you deploy it on Pages instead?
+
+(Wrangler now routes new "Pages" projects to Workers. When asked, the owner chose a classic Pages project. See [`process_log.md`](process_log.md), step 20.)
