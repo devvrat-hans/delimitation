@@ -51,6 +51,6 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 44 | 06:16:04 | 06:20:08 | 4 min 4 s | West Bengal 2019 replication (remaining 5 of 6 tasks) | `logs/07_gerrymander_2019_WB_run2.log` |
 | 45 | 06:20:08 | 06:20:10 | 2 s | Combine + replication tables | `logs/chain.log` |
 | 46 | 06:20:47 | 06:21:44 | ~1 min | Report figures and tables (re-run once to fix labels) | `results/` |
-| 47 | 06:22 | ~06:35 | ~13 min | README, results pages, docs; final commit and push | git log |
+| 47 | 06:22:00 | 06:23:55 | ~2 min | README, results pages, docs; commit `7d22191` pushed | git log |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

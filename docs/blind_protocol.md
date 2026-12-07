@@ -22,6 +22,6 @@ The project owner required that the first (neutral) maps be drawn with **no acce
 | 0 | `17b668c` (02:10:57), `9721203` (02:43:45) | Runner fixes, logs, cooler configuration (still no votes) |
 | 1 | **`cc050f5` (03:54:46)** | Neutral maps (3 rounds × 2 scenarios) + neutral ensembles + `MANIFEST.sha256` |
 | 2 | `abbb668` (04:10:09), `e464819` (04:22:34) | First election-results downloads (from 03:57:15 onward), checks, scoring |
-| 3 | final commit | Gerrymanders, case studies, replication, report |
+| 3 | `7d22191` (06:23:55) | Gerrymanders, case studies, replication, report |
 
 All phase-1 hashes were re-verified after scoring (04:22, all 25 files OK).

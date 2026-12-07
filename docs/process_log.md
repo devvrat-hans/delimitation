@@ -180,7 +180,7 @@ All made **before any vote data was touched**:
   * the worst population deviation in any gerrymandered constituency was 9.8%;
   * 6 tasks (Lakshadweep, 824 seats) used the ±15% band.
 
-## Step 14 — Report (06:20:47 → 06:35)
+## Step 14 — Report (06:20:47 → 06:23:55)
 
 * `scripts/08_case_studies.py` (run at 04:22), `scripts/09_report.py` (06:20:47, re-run 06:21:44 after fixing a legend label and map titles), `scripts/10_replication_wb.py` (06:20:10).
 * Headline (824 seats, NDA; rounds 1/2/3): neutral 460/453/458; best case 561/566/564; worst case 334/333/328. At 543 seats: neutral 302/301/301; best case 374/375/376; worst case 218/213/216; actual 2024 map 293.
