@@ -252,4 +252,14 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
   * steps were skipped on fast scrolling;
   * labels were clipped or collided in two charts;
   * on mobile, the story cards covered the map.
-* **Publishing.** `.github/workflows/pages.yml` deploys `site/` to GitHub Pages. It is skipped while the repository is private, and Pages must be switched on once in the repository settings.
+* **Publishing.** A GitHub Pages workflow was added first, then replaced at the owner's request by Cloudflare hosting at delimitation.devvrathans.com (step 19).
+
+## Step 19 — Website hosted on Cloudflare (12:33 → 12:41)
+
+* The owner asked to host the site at delimitation.devvrathans.com instead of GitHub Pages, deployed with Wrangler, and to remove the GitHub Pages address. The Pages workflow and the README link were removed.
+* **Setup.** `package.json` pins Wrangler 4.171.0 as the only dependency (`npm run deploy`). `wrangler.jsonc` configures a static-assets Worker named `delimitation`: no Worker code, assets from `site/`, a custom domain `delimitation.devvrathans.com`, and no `*.workers.dev` or preview URLs. The configuration follows Cloudflare's docs for static assets and custom domains.
+* **Upload check.** A dry run read the 12 files in `site/` (page, stylesheet, script, 9 data files). Nothing else from the repository is uploaded.
+* **12:36:48 — first deploy.** The files uploaded, but the custom domain could not be attached ("Can't infer zone from route", code 10082). The domain uses Cloudflare nameservers, but `devvrathans.com` is not a zone in the Cloudflare account Wrangler was logged into. The owner logged Wrangler into the account that owns the domain.
+* **12:40:10–12:40:27 — second deploy.** Succeeded: custom domain `delimitation.devvrathans.com` attached (Worker version `c66488de`).
+* **Checked live.** The page and data files return HTTP 200 and are served gzip-compressed. The site loads in a browser with the maps drawn and no console errors.
+* **Leftover.** The first attempt left an unreachable Worker named `delimitation` in the other account (no domain, no workers.dev URL). It can be deleted at the owner's choice.

@@ -8,3 +8,7 @@ data/raw/
 data/processed/*.parquet
 outputs/phase1_blind/_tasks/
 outputs/phase3_gerrymander*/_tasks/
+
+# website deployment (Wrangler)
+node_modules/
+.wrangler/

@@ -12,7 +12,7 @@ For every state we drew:
 
 Everything was run in **three independent rounds**, with different random seeds, for **824 seats** (the bill) and **543 seats** (today's allocation).
 
-**Interactive website:** [`site/`](site/), with maps, the scroll-through story, a state explorer and every chart. It will be live at https://devvrat-hans.github.io/delimitation/ once the repository is public and GitHub Pages is switched on. To view it locally, run `python3 -m http.server 8765 --directory site` and open http://localhost:8765.
+**Interactive website: [delimitation.devvrathans.com](https://delimitation.devvrathans.com)**, with maps, the scroll-through story, a state explorer and every chart. The source is in [`site/`](site/), served from Cloudflare (`wrangler.jsonc`, deployed with `npm run deploy`). To view it locally, run `python3 -m http.server 8765 --directory site` and open http://localhost:8765.
 
 ## Conclusions at a glance
 
@@ -169,6 +169,7 @@ outputs/case_studies/    outlier tests of actual maps
 results/                 headline tables and figures
 docs/                    bill, methodology, limitations, blind protocol, process log, timeline, prompts
 site/                    the project website (static HTML/CSS/JS; data in site/data/)
+wrangler.jsonc           Cloudflare deployment of site/ to delimitation.devvrathans.com
 tools/                   thermal guard used to keep the laptop under 95 °C during runs
 logs/                    raw run logs
 ```

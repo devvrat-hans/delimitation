@@ -1,0 +1,12 @@
+{
+  "name": "delimitation-site",
+  "private": true,
+  "description": "Deploys the project website (site/) to Cloudflare Workers static assets.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}

@@ -81,3 +81,7 @@ While the robustness checks were running:
 > I also want you to create a proper website for this, with a front end where it can be displayed in the best possible way. I don't want the website loaded with a lot of text; it should have proper graphics. It should represent India properly. It should have a modern UI/UX and be really good. Add all the important text that should be there, and be as transparent as possible. Don't make it look like a typical research page stuffed only with text and no visuals. I'll give you a reference website that has done the representation part well (I don't know about their statistics): https://labs.s1d.me/the-eci-project. Don't copy the UI/UX of the entire website; take inspiration from how they represent things in different ways without stuffing everything with text.
 
 (Result: [`site/`](../site/); [`process_log.md`](process_log.md), step 18.)
+
+> Deploy it to delimitation.devvrathans.com instead. I will do the Wrangler login (it is a different Cloudflare account). Remove the GitHub Pages address.
+
+(What was done: [`process_log.md`](process_log.md), step 19.)

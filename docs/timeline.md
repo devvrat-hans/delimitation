@@ -64,5 +64,8 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 57 | 11:59:11 | 12:28:18 | 29 min 7 s | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
 | 58 | 12:10 | 12:31 | ~21 min | Project website: reference viewed, data export, site built and checked in the browser (owner's request) | process log 18 |
 | 59 | 12:28:18 | | | Robustness run, round 2, PC-level votes | `logs/11_robustness.log` |
+| 60 | 12:30:12 | — | — | Commit `60187b7` pushed (website) | git log |
+| 61 | 12:33 | 12:37:03 | ~4 min | Cloudflare setup (Wrangler config, dry run); first deploy uploaded the files, but the domain is in a different Cloudflare account | process log 19 |
+| 62 | 12:40:10 | 12:40:27 | 17 s | Owner switched the Wrangler login; deployed to **delimitation.devvrathans.com** and checked it live | process log 19 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.
