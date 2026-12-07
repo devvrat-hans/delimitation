@@ -31,8 +31,8 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 24 | 02:31 | 02:31 | — | Attempted a web search for where 2024 results are hosted; **blocked by the assistant's safety classifier** as premature under the blind protocol. Nothing was searched or downloaded. | this log |
 | 25 | 02:41 | 02:42 | 1 min | Benchmark: efficiency cores ~11 ms/step vs ~1 ms on performance cores | process log 7d |
 | 26 | 02:43:22 | 03:10:00 | 26 min 38 s | **Blind run 5** (3 low-priority workers, neutral budget 150·k + 500): 65 tasks done, stopped because cores still reached 95–103 °C | `logs/03_blind_phase_run5.log` |
-| 28 | 03:15 | 03:22:26 | ~7 min | SMC temperature reader + thermal guard (pause ≥ 90 °C, resume ≤ 80 °C) | `logs/thermal_guard.log` |
 | 27 | 03:10:13 | 03:46:37 | 36 min 24 s | **Blind run 6** (1 worker, `nice -n 15`): the remaining 151 tasks, completed | `logs/03_blind_phase_run6.log` |
+| 28 | 03:15 | 03:22:26 | ~7 min | SMC temperature reader + thermal guard (pause ≥ 90 °C, resume ≤ 80 °C) | `logs/thermal_guard.log` |
 | 29 | 03:53:31 | 03:54:29 | ~1 min | Phase-1 maps, summary, hash manifest (after a display fix for hairline gaps) | `outputs/phase1_blind/` |
 | 30 | 03:54:46 | — | — | **Commit `cc050f5` pushed: Phase 1 (blind)**, before any vote data was looked for or downloaded | git log |
 | 31 | 03:55 | 03:57 | ~2 min | Search for 2024 segment-level results; OpenCity sits behind a bot check (not bypassed); sub-agent started | process log 9 |
@@ -57,21 +57,23 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 50 | 11:22:53 | 11:31:22 | — | Unguarded test reached 86.2 °C; guard fixed (11:24:41), logs every reading ≥ 90 °C from 11:31:22 | `logs/thermal_guard.log` |
 | 51 | 11:30:41 | 11:59:11 | 28 min 30 s | Robustness run, round 1, PC-level votes (1 worker) | `logs/11_robustness.log` |
 | 52 | 11:39:48 | 11:39:57 | 9 s | Readings of 92.4–94.4 °C while this run was paused (heat from VS Code's file search) | `logs/thermal_guard.log` |
-| 53 | 11:59:11 | | | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
-| 54 | ~12:00 | 12:04:35 | ~5 min | National maps redrawn on India's full official outline (owner's request) | process log 16 |
-| 55 | 12:06:07 | — | — | Commit `29d8e26` pushed (maps on full outline; robustness code) | git log |
-| 56 | 12:07 | 12:09:27 | ~2.5 min | Conclusions page (`CONCLUSIONS.md`) and README summary (owner's request) | process log 17 |
-| 57 | 11:59:11 | 12:28:18 | 29 min 7 s | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
-| 58 | 12:10 | 12:31 | ~21 min | Project website: reference viewed, data export, site built and checked in the browser (owner's request) | process log 18 |
-| 59 | 12:28:18 | | | Robustness run, round 2, PC-level votes | `logs/11_robustness.log` |
-| 60 | 12:30:12 | — | — | Commit `60187b7` pushed (website) | git log |
-| 61 | 12:33 | 12:37:03 | ~4 min | Cloudflare setup (Wrangler config, dry run); first deploy uploaded the files, but the domain is in a different Cloudflare account | process log 19 |
-| 62 | 12:40:10 | 12:40:27 | 17 s | Owner switched the Wrangler login; deployed to **delimitation.devvrathans.com** and checked it live | process log 19 |
-| 63 | 12:41:07 | — | — | Commit `045df6f` pushed (Cloudflare hosting) | git log |
-| 64 | 12:42 | 12:44:57 | ~3 min | Moved to classic Cloudflare Pages: project created and deployed (delimitation-bso.pages.dev), old Worker deleted | process log 20 |
-| 65 | 13:29:05 | — | — | Thermal guard lowered to pause at 80 °C after a 93.9 °C reading | process log 21 |
-| 66 | 13:32 | 13:33 | ~1 min | Run restarted on 6 workers, then 2 (owner's request; guard stopped, owner watches temperature) | process log 22 |
-| 67 | 13:01:53 | 14:33:29 | 1 h 32 min | Rounds 2–3 of both robustness versions finished (except two Maharashtra tasks) | `logs/11_robustness.log` |
-| 68 | 14:33 | 15:08:41 | 35 min | Maharashtra round-3 ±5% tasks rerun with a fresh ±5% start | process log 22 |
+| 53 | ~12:00 | 12:04:35 | ~5 min | National maps redrawn on India's full official outline (owner's request) | process log 16 |
+| 54 | 12:06:07 | — | — | Commit `29d8e26` pushed (maps on full outline; robustness code) | git log |
+| 55 | 12:07 | 12:09:27 | ~2.5 min | Conclusions page (`CONCLUSIONS.md`) and README summary (owner's request) | process log 17 |
+| 56 | 11:59:11 | 12:28:18 | 29 min 7 s | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
+| 57 | 12:10 | 12:31 | ~21 min | Project website: reference viewed, data export, site built and checked in the browser (owner's request) | process log 18 |
+| 58 | 12:28:18 | 13:01:53 | 33 min 35 s | Robustness run, round 2, PC-level votes | `logs/11_robustness.log` |
+| 59 | 12:30:12 | — | — | Commit `60187b7` pushed (website) | git log |
+| 60 | 12:33 | 12:37:03 | ~4 min | Cloudflare setup (Wrangler config, dry run); first deploy uploaded the files, but the domain is in a different Cloudflare account | process log 19 |
+| 61 | 12:40:10 | 12:40:27 | 17 s | Owner switched the Wrangler login; deployed to **delimitation.devvrathans.com** and checked it live | process log 19 |
+| 62 | 12:41:07 | — | — | Commit `045df6f` pushed (Cloudflare hosting) | git log |
+| 63 | 12:42 | 12:44:57 | ~3 min | Moved to classic Cloudflare Pages: project created and deployed (delimitation-bso.pages.dev), old Worker deleted | process log 20 |
+| 64 | 13:29:05 | — | — | Thermal guard lowered to pause at 80 °C after a 93.9 °C reading | process log 21 |
+| 65 | 13:32 | 13:33 | ~1 min | Run restarted on 6 workers, then 2 (owner's request; guard stopped, owner watches temperature) | process log 22 |
+| 66 | 13:01:53 | 14:33:29 | 1 h 32 min | Round 2 ±5% band and round 3 of both robustness versions finished (except two Maharashtra tasks) | `logs/11_robustness.log` |
+| 67 | 14:33 | 15:08:41 | 35 min | Maharashtra round-3 ±5% tasks rerun with a fresh ±5% start | process log 22 |
+| 68 | — | — | — | Site redesign by the owner (outside this log) published with the step-22 deploy | process log 23 |
+| 69 | — | — | — | Custom domain delimitation.devvrathans.com attached by the owner; checked at 16:11 (HTTP 200) | process log 23 |
+| 70 | 16:00 | 16:15 | ~15 min | Proofreading of site, README, conclusions and docs; corrections committed | process log 23 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

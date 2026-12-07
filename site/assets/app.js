@@ -11,13 +11,79 @@ const VAR = { N: "var(--nda)", I: "var(--india)", O: "var(--others)" };
 const majority = (n) => Math.floor(n / 2) + 1;
 const twoThirds = (n) => Math.ceil((2 * n) / 3);
 
-// ---------- theme ----------
-$$("[data-set-theme]").forEach((b) =>
-  b.addEventListener("click", () => {
-    document.documentElement.dataset.theme = b.dataset.setTheme;
-    localStorage.setItem("theme", b.dataset.setTheme);
-  })
-);
+// ---------- theme (light unless the visitor picks dark; remembered) ----------
+function syncTheme() {
+  const t = document.documentElement.dataset.theme;
+  $$("[data-set-theme]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setTheme === t)));
+  const tg = $("[data-theme-toggle]");
+  if (tg) tg.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  const meta = $('meta[name="theme-color"]');
+  if (meta) meta.content = t === "dark" ? "#0e1118" : "#fdfbfb";
+}
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem("theme", t); } catch (e) {}
+  syncTheme();
+}
+$$("[data-set-theme]").forEach((b) => b.addEventListener("click", () => setTheme(b.dataset.setTheme)));
+$("[data-theme-toggle]")?.addEventListener("click", () =>
+  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+syncTheme();
+
+// ---------- header: background once scrolled, phone menu, current section ----------
+const header = $("[data-header]");
+const onHeaderScroll = () => header.toggleAttribute("data-scrolled", scrollY > 8);
+addEventListener("scroll", onHeaderScroll, { passive: true });
+onHeaderScroll();
+
+const menuBtn = $("[data-menu-btn]"), sheet = $("#menu");
+function setMenu(open) {
+  sheet.hidden = !open;
+  header.toggleAttribute("data-open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  document.body.style.overflow = open ? "hidden" : "";
+}
+menuBtn.addEventListener("click", () => setMenu(sheet.hidden));
+$$("#menu a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !sheet.hidden) { setMenu(false); menuBtn.focus(); }
+});
+matchMedia("(min-width: 1100px)").addEventListener("change", (m) => { if (m.matches) setMenu(false); });
+
+// sections without a nav link of their own light up the link they sit under
+const NAV_FOR = { hero: null, bill: null, story: "story", range: "range", house: "range", states: "states", video: "video", robust: "video", method: "method", open: "open", limits: "open" };
+const navLinks = $$(".nav a");
+const navObs = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const id = NAV_FOR[e.target.id || e.target.dataset.nav];
+    navLinks.forEach((a) => {
+      if (id && a.getAttribute("href") === `#${id}`) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+  });
+}, { rootMargin: "-45% 0px -50% 0px" });
+Object.keys(NAV_FOR).forEach((id) => {
+  const s = document.getElementById(id) || $(`[data-nav="${id}"]`);
+  if (s) navObs.observe(s);
+});
+
+// charts that scroll sideways on narrow screens join the tab order only while they overflow
+const chartBoxes = $$(".chart-x");
+const markScroll = () => chartBoxes.forEach((c) => {
+  const over = c.scrollWidth > c.clientWidth + 1;
+  if (over) {
+    c.tabIndex = 0;
+    c.setAttribute("role", "region");
+    c.setAttribute("aria-label", (c.querySelector("svg")?.getAttribute("aria-label") || "Chart") + " (scrolls sideways)");
+  } else {
+    c.removeAttribute("tabindex");
+    c.removeAttribute("role");
+    c.removeAttribute("aria-label");
+  }
+});
+new ResizeObserver(markScroll).observe(document.body);
 
 // ---------- tooltip (built with textContent: labels come from data files) ----------
 const tip = $("#tip");
@@ -107,6 +173,21 @@ function seatTip(evt, p) {
   });
 }
 
+// ---------- seat hover ----------
+// The hovered seat is redrawn on a layer above everything else. Styling it in place
+// leaves half its outline under the neighbours (and state lines) painted after it.
+function seatHover(svg, seats) {
+  const hl = svg.append("path").attr("class", "seat-hl").style("display", "none");
+  seats
+    .on("pointerenter", function (e, d) {
+      hl.attr("d", this.getAttribute("d")).style("display", null);
+      seatTip(e, d.properties);
+    })
+    .on("pointermove", moveTip)
+    .on("pointerleave", () => { hl.style("display", "none"); hideTip(); });
+  return hl;
+}
+
 // ---------- national map ----------
 function nationalMap(svgSel, W, H) {
   const svg = d3.select(svgSel).attr("viewBox", `0 0 ${W} ${H}`).attr("preserveAspectRatio", "xMidYMid meet");
@@ -116,22 +197,24 @@ function nationalMap(svgSel, W, H) {
   svg.append("path").attr("class", "state-lines").attr("d", path(stateMesh));
   svg.append("g").selectAll("path").data(nodataF).join("path").attr("class", "nodata").attr("d", path);
   svg.append("g").selectAll("path").data(outlineF).join("path").attr("class", "outline").attr("d", path);
+  const top = svg.append("g"); // hover highlights sit above the state lines and outline
   const layers = {};
   return {
     async add(key, visible = true) {
       const f = await seatFeatures(key);
       const g = seats.append("g").attr("class", "layer seat" + (visible ? "" : " off"));
-      g.selectAll("path").data(f).join("path")
+      const p = g.selectAll("path").data(f).join("path")
         .attr("d", path)
-        .style("fill", (d) => VAR[d.properties.w])
-        .on("pointerenter", (e, d) => seatTip(e, d.properties))
-        .on("pointermove", moveTip)
-        .on("pointerleave", hideTip);
+        .style("fill", (d) => VAR[d.properties.w]);
+      g.node()._hl = seatHover(top, p);
       layers[key] = g;
       return g;
     },
     show(key) {
-      Object.entries(layers).forEach(([k, g]) => g.classed("off", k !== key));
+      Object.entries(layers).forEach(([k, g]) => {
+        g.classed("off", k !== key);
+        if (k !== key) g.node()._hl.style("display", "none");
+      });
     },
   };
 }
@@ -222,7 +305,9 @@ const bar = (() => {
     const mk = marks.selectAll("g").data(m).join((en) => { const g = en.append("g"); g.append("line"); g.append("text"); return g; });
     mk.transition().duration(700).attr("transform", (d) => `translate(${x(d[0])},0)`);
     mk.select("line").attr("y1", y - 6).attr("y2", y + h + 6).style("stroke", "var(--ink)").style("stroke-width", 1.5);
-    mk.select("text").attr("y", y - 9).attr("text-anchor", "middle").attr("class", "chart-text").text((d) => d[1]);
+    // majority reads to the left of its marker, two-thirds to the right, so they never collide
+    mk.select("text").attr("y", y - 9).attr("x", (d, i) => (i ? 4 : -4)).attr("text-anchor", (d, i) => (i ? "start" : "end"))
+      .attr("class", "chart-text").text((d) => d[1]);
     const nda = c.get("N") || 0;
     const node = $("#story-nda");
     countUp(node, nda, { from: +node.textContent.replace(/,/g, "") || 0, dur: 700 });
@@ -299,7 +384,7 @@ function rangeChart(sc) {
   svg.append("text").attr("class", "label").attr("x", x(eMax) + 10).attr("y", T + histH * 0.45)
     .text(`${fmt(res.ensembles[sc].n)} neutral maps`);
   svg.append("text").attr("class", "label-2").attr("x", x(eMax) + 10).attr("y", T + histH * 0.45 + 16)
-    .text(`NDA ${eMin}–${eMax}`);
+    .text(`NDA ${eMin} to ${eMax}`);
   // dots: one row per plan, three rounds each
   const rows = [
     { name: "Worst for NDA", d: worst, c: VAR.I, y: T + histH + 34 },
@@ -329,7 +414,7 @@ function rangeChart(sc) {
   const n0 = neu.map((d) => d.NDA), b0 = best.map((d) => d.NDA), w0 = worst.map((d) => d.NDA);
   const up = b0.map((v, i) => v - n0[i]), dn = w0.map((v, i) => n0[i] - v);
   const tiles = [
-    [`${eMin}–${eMax}`, `NDA seats in all ${fmt(res.ensembles[sc].n)} random neutral maps (${total} seats)`],
+    [`${eMin} to ${eMax}`, `NDA seats in all ${fmt(res.ensembles[sc].n)} random neutral maps (${total} seats)`],
     [`+${d3.min(up)} to +${d3.max(up)}`, "seats for the NDA in the best case, compared with the neutral map"],
     [`−${d3.min(dn)} to −${d3.max(dn)}`, "seats for the NDA in the worst case, compared with the neutral map"],
   ];
@@ -365,8 +450,7 @@ const house = (() => {
   const svg = d3.select("#house-chart").attr("viewBox", `0 0 ${W} ${H}`);
   const dots = svg.append("g").selectAll("circle").data(pts).join("circle")
     .attr("cx", (d) => d.x).attr("cy", (d) => d.y).attr("r", 4.6);
-  const big = svg.append("text").attr("x", cx).attr("y", cy - 34).attr("text-anchor", "middle")
-    .style("font-size", "44px").style("font-weight", 750).style("fill", "var(--ink)");
+  const big = svg.append("text").attr("class", "hemi-num").attr("x", cx).attr("y", cy - 34).attr("text-anchor", "middle");
   svg.append("text").attr("x", cx).attr("y", cy - 8).attr("text-anchor", "middle").attr("class", "chart-text").text("NDA seats of 824 · majority 413");
   return async (key) => {
     const f = await seatFeatures(`${key}_s824`);
@@ -430,7 +514,7 @@ function stateList() {
   row.append("span").attr("class", "sw-num").text((d) => d.swing);
   row.on("pointerenter", (e, d) => showTip(e, (t) => {
     t.append(el("div", "t-head", `${STATE[d.code].name} · ${d.seats} seats`));
-    t.append(el("div", "t-val", `${d.worst_min}–${d.best_max} NDA seats`));
+    t.append(el("div", "t-val", `${d.worst_min} to ${d.best_max} NDA seats`));
     tipRow(t, "Worst case (rounds 1/2/3)", d.worst_rounds);
     tipRow(t, "Neutral map", d.neutral_rounds);
     tipRow(t, "Best case", d.best_rounds);
@@ -451,9 +535,9 @@ async function selectState(code) {
     const svg = d3.select(`#sm-${k}`).attr("viewBox", `0 0 ${W} ${H}`);
     svg.selectAll("*").remove();
     if (code === "JK" || code === "LA") svg.append("g").selectAll("path").data(nodataF).join("path").attr("class", "nodata").attr("d", path);
-    svg.append("g").attr("class", "seat").selectAll("path").data(sets[i]).join("path")
-      .attr("d", path).style("fill", (d) => VAR[d.properties.w])
-      .on("pointerenter", (e, d) => seatTip(e, d.properties)).on("pointermove", moveTip).on("pointerleave", hideTip);
+    const p = svg.append("g").attr("class", "seat").selectAll("path").data(sets[i]).join("path")
+      .attr("d", path).style("fill", (d) => VAR[d.properties.w]);
+    seatHover(svg, p);
     const n = sets[i].filter((f) => f.properties.w === "N").length;
     $(`#cnt-${k}`).textContent = `${n} NDA`;
   });
@@ -495,7 +579,7 @@ $$("[data-sc]").forEach((b) => b.addEventListener("click", () => {
         .style("fill", "var(--grid)")
         .on("pointerenter", (e) => showTip(e, (t) => {
           t.append(el("div", "t-head", "3,000 neutral maps (3 rounds)"));
-          t.append(el("div", "t-val", `BJP ${lo}–${hi}`));
+          t.append(el("div", "t-val", `BJP ${lo} to ${hi}`));
         })).on("pointermove", moveTip).on("pointerleave", hideTip);
     }
     svg.append("g").selectAll("circle").data(ours).join("circle")
@@ -542,17 +626,17 @@ $$("[data-sc]").forEach((b) => b.addEventListener("click", () => {
       t.append(el("div", "t-head", `${STATE[r.code].name} · actual map (${year[r.code] || "2008"}) · ${r.seats} seats`));
       t.append(el("div", "t-val", `NDA ${r.actual_map_nda} · neutral median ${r.ensemble_median}`));
       tipRow(t, "Neutral maps giving the NDA fewer", `${(100 * r.share_of_ensemble_below).toFixed(0)}%`);
-      tipRow(t, "equal", `${(100 * r.share_of_ensemble_equal).toFixed(0)}%`);
-      tipRow(t, "more", `${(100 * r.share_of_ensemble_above).toFixed(0)}%`);
+      tipRow(t, "Equal", `${(100 * r.share_of_ensemble_equal).toFixed(0)}%`);
+      tipRow(t, "More", `${(100 * r.share_of_ensemble_above).toFixed(0)}%`);
     })).on("pointermove", moveTip).on("pointerleave", hideTip);
 })();
 
 // ---------- robustness ----------
 (function robustChart() {
   const variants = [
-    ["main", "AC-segment votes, ±10% (main run)"],
-    ["pc", "PC-level votes only, ±10%"],
-    ["tol05", "AC-segment votes, ±5% band"],
+    ["main", "Assembly-segment votes, ±10% (main run)"],
+    ["pc", "Votes per Lok Sabha seat only, ±10%"],
+    ["tol05", "Assembly-segment votes, ±5% band"],
   ];
   const rb = res.robustness;
   const W = 1000, rowH = 78, T = 34, H = T + variants.length * rowH + 30, L = 270, R = 30;
@@ -588,5 +672,5 @@ $$("[data-sc]").forEach((b) => b.addEventListener("click", () => {
   });
   $("#robust-note").textContent = missing.length
     ? `Still running: ${missing.join("; ")}. Finished rounds appear here as soon as they complete.`
-    : "Each line is one independent round. Neutral reference for the ±5% version: the neutral map moved inside ±5% without vote data.";
+    : "Each line is one independent round. With coarser vote data the range shrinks from about 230 to about 145 seats; a ±5% band changes it little. Round 3 at ±5% is understated: Maharashtra's map could not be optimised in that round (see results/robustness_s824.md).";
 })();

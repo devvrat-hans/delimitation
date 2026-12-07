@@ -124,7 +124,7 @@ All made **before any vote data was touched**:
 
 * Observation (vote-blind): on Census 2011 population, today's constituencies are far less equal than the neutral maps. Their average deviation is about 10%, and one seat has more than twice its state's ideal population, because the current map was drawn on 2001 data.
 
-## Step 9 — Phase 1 committed, vote data enters (03:54:46 → )
+## Step 9 — Phase 1 committed, vote data enters (03:54:46 → 04:13)
 
 * **03:54:46 — commit `cc050f5` pushed**: all neutral plans, ensembles, metrics, maps and `MANIFEST.sha256`. Only after this push were election results looked for or downloaded.
 * 03:55 — searched for 2024 results by assembly segment. Findings:
@@ -142,7 +142,7 @@ All made **before any vote data was touched**:
 ## Step 10 — Assembly-segment results found and checked (04:14 → 04:21)
 
 * 04:16 — the sub-agent (19.5 min, 90 tool calls) found **ECI Statistical Report 34, "Details of Assembly Segment of PC"** (2024 and 2019): EVM votes per candidate per assembly segment. The official `.xls` is on eci.gov.in behind a click-through agreement pop-up, and data.gov.in republishes it under GODL-India. We used a **tidy CSV derived from that .xls** on GitHub (repository `Axelpuff/cs2380-final-project`, which also holds a byte-identical copy of the ECI .xls), fetched via jsDelivr at 04:17 (SHA-256 in `data/raw_manifest_phase2.sha256`).
-* 04:14–04:17 — while waiting, a PC-level-vote gerrymander run had started as a robustness variant. It was stopped once segment data arrived (1 task finished, kept) and will be resumed if time allows.
+* 04:14–04:17 — while waiting, a PC-level-vote gerrymander run had started as a robustness variant. It was stopped once segment data arrived (1 task finished, kept) and will be resumed if time allows. (It was resumed later, in step 15.)
 * **Checks** (`scripts/05a_parse_ac_results.py`):
   * Summed per PC and party, the segment EVM votes equal ECI Report 33's EVM votes **exactly for all 8,356 party-PC pairs (0 votes difference)**. This would have caught any swapped rows.
   * 4,134 segment records in 542 PCs. Surat is absent because it was uncontested. 11 virtual "special polling" segments (J&K migrant and Manipur displaced voters) have no territory, so their votes are spread over their PC.
@@ -155,7 +155,7 @@ All made **before any vote data was touched**:
 
 * `scripts/06_score_plans.py 2024`: every neutral map and all 6,000 ensemble maps scored with 2024 votes. The phase-1 files were read but not modified; their hashes still match `MANIFEST.sha256`.
 
-## Step 12 — Gerrymander runs (04:20:39 → )
+## Step 12 — Gerrymander runs (04:20:39 → 04:24)
 
 * `scripts/07_gerrymander.py 60 2024`: 432 tasks (2 scenarios × 3 rounds × 36 states × 2 directions), 60 bursts per seat with adaptive length. Each run starts from that round's neutral map; shape bounds come from the same round's ensemble. 2 workers.
 * `scripts/07_gerrymander.py 60 2019 WB`: West Bengal replication, 1 worker.
@@ -184,11 +184,11 @@ All made **before any vote data was touched**:
 
 * `scripts/08_case_studies.py` (run at 04:22), `scripts/09_report.py` (06:20:47, re-run 06:21:44 after fixing a legend label and map titles), `scripts/10_replication_wb.py` (06:20:10).
 * Headline (824 seats, NDA; rounds 1/2/3): neutral 460/453/458; best case 561/566/564; worst case 334/333/328. At 543 seats: neutral 302/301/301; best case 374/375/376; worst case 218/213/216; actual 2024 map 293.
-* PC-level vote variant: only the neutral-map scoring was done (neutral maps 458/461/459 at 824 seats). The PC-level gerrymander run (stopped at 04:17 with 1 of 432 tasks done) was not resumed, to save time and heat.
+* PC-level vote variant: only the neutral-map scoring was done (neutral maps 458/461/459 at 824 seats). The PC-level gerrymander run (stopped at 04:17 with 1 of 432 tasks done) was not resumed at that point, to save time and heat. It was run in full later (steps 15 and 22).
 * The README, results pages and documentation were written and the project committed and pushed.
 
 
-## Step 15 — Robustness checks (11:18:56 → in progress)
+## Step 15 — Robustness checks (11:18:56 → 15:09; finished in step 22)
 
 The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: the 824-seat gerrymanders repeated, for all three rounds, (A) with PC-level votes and (B) with a ±5% population band. Method: [methodology.md](methodology.md), §5b.
 
@@ -202,7 +202,7 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
   * The guard was fixed at 11:24:41 to also recognise relative-path launches from this folder, and from 11:31:22 it logs **every reading ≥ 90 °C**. On start it now also resumes any process a previous guard left paused.
 * **11:30:40 — run started** (`scripts/11_robustness.sh`, 1 worker, niced; rounds interleaved: round 1 A, round 1 B, round 2 A, …). One PC-level task finished at 04:17 (UP, round 1, worst case, same settings) was kept.
 * **11:39:48–11:39:57 — four readings between 92.4 and 94.4 °C** while this project's processes were already paused by the guard. The heat came from another app: VS Code's file search (ripgrep) was using ~7 CPU cores at that moment. The guard can pause only this project's processes. The readings stayed below the owner's 95 °C limit.
-* Round 1, PC-level votes: 11:30:41 → 11:59:11 (28 min 30 s). Round 1, ±5% band: from 11:59:11.
+* Round 1, PC-level votes: 11:30:41 → 11:59:11 (28 min 30 s). Round 1, ±5% band: 11:59:11 → 12:28:18. Round 2, PC-level votes: 12:28:18 → 13:01:53. The rest: step 22.
 
 ## Step 16 — Maps redrawn on India's full official outline (12:00 → 12:05)
 
@@ -264,7 +264,7 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 * **Checked live.** The page and data files return HTTP 200 and are served gzip-compressed. The site loads in a browser with the maps drawn and no console errors.
 * **Leftover.** The first attempt left an unreachable Worker named `delimitation` in the other account (no domain, no workers.dev URL). It can be deleted at the owner's choice.
 
-## Step 20 — Moved to classic Cloudflare Pages (12:42 → )
+## Step 20 — Moved to classic Cloudflare Pages (12:42 → 12:45)
 
 * The owner asked for Cloudflare Pages instead of a Worker.
 * **12:42–12:43 — first attempt.** In Wrangler 4.171, `wrangler pages project create` no longer creates a classic Pages project by default. It re-deployed the existing Worker instead (version `446fbfce`, same files). Its notice said that this is now "the latest version of Cloudflare Pages, which is now part of Cloudflare Workers", and that `--force` deploys to the previous version of Pages.
@@ -277,7 +277,7 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 ## Step 21 — Thermal guard lowered (13:29)
 
 * At 13:28:50 the hottest sensor read **93.9 °C** while the run was already paused. The temperature had jumped from 64 °C to 89.6 °C within two seconds of resuming, with other apps (Chrome, the window server) also busy.
-* To keep more margin below 95 °C, the guard was restarted at 13:29:05 to pause at **80 °C** and resume at **68 °C**. The run continues more slowly. The owner then said they would watch the temperature themselves; the guard keeps running as a safety net.
+* To keep more margin below 95 °C, the guard was restarted at 13:29:05 to pause at **80 °C** and resume at **68 °C**. The run continues more slowly. The owner then said they would watch the temperature themselves; the guard kept running as a safety net until 13:32 (step 22).
 
 ## Step 22 — Robustness runs finished (13:32 → 15:09)
 
@@ -291,3 +291,15 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
   * ±5% band: neutral reference 460/451/449, best 561/556/543, worst 350/342/352; range 211/214/191 (round 3 understated).
   * Main run, for comparison: range 227/233/236.
 * All 216 tasks of each version were combined with `scripts/07b_combine.py`; the table was written by `scripts/12_robustness_report.py`.
+
+## Step 23 — Site redesign live, custom domain, final proofreading (15:10 → 16:15)
+
+* **Redesign.** The website (`site/index.html`, `site/assets/style.css`, `site/assets/app.js`, new `site/assets/aback-mark.png`) was redesigned by the owner, outside this log. The data, the charts' figures and the findings did not change. Because `npm run deploy` uploads the whole `site/` folder, the step-22 deploy published the redesign.
+* **Custom domain.** The owner attached `delimitation.devvrathans.com` to the Pages project in the dashboard. It returns HTTP 200.
+* **Proofreading** (owner's request: "make sure everything is written correctly"). The site, README, conclusions and docs were re-read against the result files. Corrections:
+  * The README still said the gerrymanders had not been repeated with PC-level votes. It now gives the robustness results.
+  * "Shapes no less compact than ordinary neutral maps" was imprecise. The rule is: no less compact, and no more district splits, than the least compact of 1,000 neutral maps of the same state.
+  * Seat shares: the worst-to-best range across rounds is 39.8–68.7%, so the site heading now says 40% to 69% (it said 68%).
+  * Wording: the bill "would" enlarge the House (it awaits state ratification); 50% more seats applies to states and UTs; building blocks are of *roughly* equal population; "votes even inside each segment" now reads "votes assumed to be spread evenly within each assembly segment"; plain-language labels in the robustness chart.
+  * This log and the timeline: open time ranges filled in, a duplicated timeline row removed, rows put in order.
+

@@ -12,7 +12,7 @@ Read these before quoting any number from this project.
 
 * **Votes are uniform within each assembly segment.** Results are not public below the AC level in usable form. A real line-drawer with polling-booth data could split ACs along partisan lines, which our optimiser cannot exploit. This pushes our ranges towards **underestimating** what is possible.
 * **Population is a 2011 estimate per building block.** It comes from the WorldPop 2011 1 km grid, rescaled to official Census 2011 state totals, because census figures are not published for AC fragments. Small or island UTs needed large rescaling factors (Lakshadweep ×1.69, Chandigarh ×1.36, A&N ×1.22).
-* **Boundary files are community-maintained.** They come from DataMeet lineage, ECI results-portal extracts and india-geodata, and contain small misalignments (handled by gap filling and tolerant adjacency). 20 Gujarat and 4 MP city ACs have no separate polygon; their votes go to the covering polygon in the same Lok Sabha seat (see [process_log.md](process_log.md), step 10).
+* **Boundary files are community-maintained.** They come from DataMeet lineage, ECI results-portal extracts and india-geodata, and contain small misalignments (handled by gap filling and tolerant adjacency). 20 Gujarat and 4 MP city ACs have no separate polygon in the boundary file; their votes go to the covering polygon in the same Lok Sabha seat (see [process_log.md](process_log.md), step 10).
 * **Surat 2024** was uncontested, so its votes are imputed from neighbouring Navsari's vote shares.
 * **Special polling segments** (J&K migrants, Manipur displaced voters) and postal ballots are spread over their PC rather than placed exactly.
 

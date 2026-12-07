@@ -2,13 +2,13 @@
 
 **How many Lok Sabha seats can boundary-drawing alone move, if every vote stays exactly where it was cast in 2024?**
 
-The Constitution (132nd Amendment) Bill, 2026 raises the Lok Sabha from 543 to **824 seats**: every state gets 50% more, with state shares frozen until 2051. A Delimitation Commission will redraw every constituency inside each state on Census 2011 data ([what the bill says](docs/bill.md)). Since the bill fixes how many seats each state gets, the one remaining political variable is **where the lines go**. This project measures how much that variable matters.
+The Constitution (132nd Amendment) Bill, 2026 would raise the Lok Sabha from 543 to **824 seats**: every state and UT gets 50% more, with state shares frozen until 2051. A Delimitation Commission will redraw every constituency inside each state on Census 2011 data ([what the bill says](docs/bill.md)). Since the bill fixes how many seats each state gets, the one remaining political variable is **where the lines go**. This project measures how much that variable matters.
 
 For every state we drew:
 
 1. **Neutral maps, drawn blind.** Population and geography only: equal population (±10%), contiguous, compact, respecting district boundaries. These maps were committed and pushed to GitHub ([`cc050f5`](https://github.com/devvrat-hans/delimitation/commit/cc050f5), 03:54 IST, 7 Dec 2026) before any election result was downloaded ([blind protocol](docs/blind_protocol.md)).
-2. **The same 2024 votes on the neutral maps**, plus 1,000 random neutral maps per state, to show the normal variation.
-3. **A best-case gerrymander for the NDA** and 4. **a worst-case gerrymander for the NDA**, under the *same* rules: equal population, contiguity, and shapes no less compact than ordinary neutral maps.
+2. **The same 2024 votes on the neutral maps**, plus 1,000 random neutral maps per state in each round, to show the normal variation.
+3. **A best-case and a worst-case gerrymander for the NDA**, under the *same* rules: equal population, contiguity, and shapes no less compact (and with no more district splits) than the least compact of the 1,000 neutral maps.
 
 Everything was run in **three independent rounds**, with different random seeds, for **824 seats** (the bill) and **543 seats** (today's allocation).
 
@@ -63,12 +63,12 @@ Full tables: [`results/national_results.csv`](results/national_results.csv); per
 ### What the numbers say
 
 1. **Boundaries alone span a range of about 230 seats under the bill.** With identical 2024 votes, the NDA's tally runs from ~330 (short of the 413 majority) to ~565 (above the 550 needed for a two-thirds majority) out of 824. At 543 seats it runs from ~215 to ~375, also from no majority to above two-thirds (362).
-2. **Neutral maps barely vary.** 3,000 neutral maps put the NDA between 436 and 470, about ±17 seats around 454. The gerrymanders move it ~105 seats up or ~125 seats down from the neutral maps, six to seven times the neutral spread.
+2. **Neutral maps barely vary.** 3,000 neutral maps put the NDA between 436 and 470, about ±17 seats around 454. The gerrymanders move it ~105 seats up or ~125 seats down from the neutral map; the best-to-worst range is about 7 times the neutral spread (34 seats).
 3. **Seats versus votes.** The NDA polled 44.2% of votes (excluding NOTA). Neutral maps give it ~55% of seats, the usual first-past-the-post bonus for the largest bloc. The best case gives ~68% and the worst case ~40%.
 4. **BJP alone:** 373–381 of 824 on neutral maps (short of 413). It crosses a majority on its own only in the best-case gerrymanders (463–470). The worst case leaves it at 261–269.
 5. **Where the room is:** Uttar Pradesh (gap of 48 seats between the worst-case and best-case maps), Maharashtra (36), West Bengal (22), Karnataka (17) and Rajasthan (16) account for most of the national range. Gaps are small where one side dominates every area (e.g. Tamil Nadu, Kerala, Madhya Pradesh, Gujarat).
 6. **The rounds agree.** National totals from the three independent rounds are within 7 seats of each other, and state results nearly match (UP best case 78 / 79 / 79, worst case 32 / 33 / 31).
-7. **Robustness to the vote assumption.** Spreading votes evenly within each *Lok Sabha seat* instead of each assembly segment gives almost the same neutral results (824 seats: neutral maps 458 / 461 / 459, ensemble medians 454–456). The gerrymander runs were not repeated at that coarser level.
+7. **Robustness checks** (824 seats, three rounds each; [`results/robustness_s824.md`](results/robustness_s824.md)). Spreading votes evenly within each *Lok Sabha seat* instead of each assembly segment gives almost the same neutral results (458 / 461 / 459), but narrows the best-to-worst range to 150 / 142 / 147 seats (best 531 / 528 / 530, worst 381 / 386 / 383). A ±5% population band instead of ±10% gives 211 / 214 seats in rounds 1 and 2. Round 3 at ±5% (191) is understated, because Maharashtra's map could not be optimised in that round.
 8. **These ranges are conservative.** Votes are assumed uniform inside each assembly segment, the optimiser had a limited budget, and the shape limits were binding in ~40% of state runs. A line-drawer with polling-booth data and no compactness limit could go further ([limitations](docs/limitations.md)).
 
 ### Maps (round 1, 824 seats)
@@ -108,7 +108,7 @@ For each state we asked where the **actual** current map falls among 3,000 neutr
 
 * **Assam** (re-delimited 2023): the actual map gives the NDA **11 of 14** seats. 84% of neutral maps give fewer and 1% give more.
 * **Jammu & Kashmir** (re-delimited 2022): the actual map gives **2 of 5**. 90% of neutral maps give fewer and none give more.
-* But maps drawn in **2008**, before these vote patterns existed, also sit in tails: **West Bengal** (93% of neutral maps give the NDA fewer) and **Odisha** (87%). Others sit in the opposite tail: in **Bihar, Andhra Pradesh and Maharashtra** 95–100% of neutral maps give the NDA *more*.
+* But maps drawn in **2008**, before these vote patterns existed, also sit in the tails: **West Bengal** (93% of neutral maps give the NDA fewer) and **Odisha** (87%). Others sit in the opposite tail: in **Bihar, Andhra Pradesh and Maharashtra** 95–100% of neutral maps give the NDA *more*.
 * **Reading:** a tail position is consistent with deliberate design but is not proof of it. It also arises from geography and chance, and the real maps were drawn on older census data and to different rules. Nationally, the current map's 293 sits inside the neutral range (286–311), slightly below its median.
 * **Assam assembly constituencies:** on our 2011-population estimates for the post-2023 ACs, the largest has about 8× the population of the smallest, and only 28% are within ±10% of the average. The video cited 1 lakh to 3 lakh. Our estimates are raster-based and approximate, and the 2023 exercise used the 2001 census.
 
@@ -116,7 +116,7 @@ For each state we asked where the **actual** current map falls among 3,000 neutr
 
 ## How it works (short version)
 
-* **Building blocks:** 4,105 current assembly constituencies, each split into population-balanced pieces (13,331 in total) using the WorldPop 2011 grid rescaled to Census 2011 totals. That gives ~16 pieces per constituency at 824 seats.
+* **Building blocks:** 4,105 current assembly constituencies, each split into population-balanced pieces (13,331 in total) using the WorldPop 2011 grid rescaled to Census 2011 totals. That gives ~16 pieces per Lok Sabha seat at 824 seats.
 * **Votes:** ECI Statistical Report 34 (2024 EVM votes per candidate per assembly segment) plus postal votes from Report 33. It matches Report 33 exactly for every party in every PC. Rebuilding the actual 2024 map reproduces **all 543 winners** (NDA 293, INDIA 234, others 16, BJP 240).
 * **Alliances:** NDA and INDIA parties are pooled in a state only where they did not stand against each other (Kerala's UDF and LDF are kept apart). An NDA-won seat is credited to its largest NDA party, which gives the BJP count.
 * **Engine:** GerryChain ReCom (recombination). Neutral maps come from short-burst optimisation of a vote-blind score (boundary length + district splits + population deviation). Ensembles are unbiased ReCom walks. Gerrymanders use short-burst optimisation of NDA seats with adaptive burst length.
@@ -159,7 +159,7 @@ GerryChain 1.0's ReCom chains are not bit-for-bit reproducible even with fixed s
 ```
 CONCLUSIONS.md           all conclusions in bullet points, with sources and caveats
 src/delim/               engine: config, geometry, ReCom plans, votes, scoring, maps
-scripts/                 numbered pipeline (00 download ... 10 replication)
+scripts/                 numbered pipeline (00 download ... 13 website data)
 data/reference/          seats per state, census totals, alliance tables
 data/processed/          AC layer, building blocks, adjacency graphs, parsed segment votes
 outputs/phase1_blind/    neutral maps + ensembles (committed before any vote data)

@@ -89,3 +89,15 @@ While the robustness checks were running:
 > Can you deploy it on Pages instead?
 
 (Wrangler now routes new "Pages" projects to Workers. When asked, the owner chose a classic Pages project. See [`process_log.md`](process_log.md), step 20.)
+
+> Continue working; I will take care of the temperature.
+
+> Do it using half of the workers; I will take care of the temperature.
+
+> OK, then use only 2 workers; it's heating up a lot.
+
+(See [`process_log.md`](process_log.md), steps 21–22. Questions about progress and about the GitHub "About" text are not listed.)
+
+> The redesign and all that is live. Update GitHub and make sure that everything is written correctly. This is a serious project; I don't want wrong wording or anything like that.
+
+(See [`process_log.md`](process_log.md), step 23.)
