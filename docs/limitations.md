@@ -21,6 +21,8 @@ Read these before quoting any number from this project.
 ## Modelling choices that affect results
 
 * **Alliances are fixed at 2024.** Parties are pooled within a state only where they did not stand against each other. A different pooling rule (for example, treating every INDIA party as one bloc everywhere) would change some seat counts.
+* **Seat reservation is not modelled.** SC/ST reservation and the women's reservation (2023 Act) change who may stand in a seat, not how party votes add up, so they do not enter a fixed-vote model.
+* **Lok Sabha seats are not built from whole assembly constituencies.** A real commission does this, and may redraw the assembly constituencies too. Here current assembly constituencies are split into population-balanced building blocks, which gives finer control than whole ACs would.
 * **±10% population band.** A tighter band (e.g. ±5%) gives the optimiser less room. Lakshadweep at 824 seats needed ±15%, because ±10% is impossible with its island populations.
 * **Shape plausibility bounds.** Gerrymanders may not be less compact, or split more 2011 districts, than the least compact of 1,000 neutral maps. Without this rule the optimiser could go further, at the cost of visibly odd shapes.
 * **Building-block size.** About 16 blocks per constituency in the 824-seat scenario and about 24 at 543. Finer blocks would give the optimiser more freedom.

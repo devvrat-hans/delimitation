@@ -12,6 +12,21 @@ For every state we drew:
 
 Everything was run in **three independent rounds**, with different random seeds, for **824 seats** (the bill) and **543 seats** (today's allocation).
 
+## Conclusions at a glance
+
+Same 2024 votes throughout (NDA 44.2%, INDIA 41.8%, BJP 36.9%). Numbers are round 1 / round 2 / round 3. All conclusions, with sources and caveats: **[CONCLUSIONS.md](CONCLUSIONS.md)**.
+
+* **Boundaries alone can move about 230 of 824 seats.** The NDA gets 561 / 566 / 564 in the best case for it and 334 / 333 / 328 in the worst case. That runs from short of a majority (413) to above two-thirds (550).
+* **Neutral maps give a stable answer.** The neutral map gives the NDA 460 / 453 / 458. All 3,000 random neutral maps give 436–470: always a majority, never two-thirds. The gerrymanders reach about 7 times further than this neutral spread.
+* **Seats versus votes.** With 44.2% of votes, the NDA gets ~55% of seats on neutral maps, ~68% in the best case and ~40% in the worst case.
+* **The BJP alone** wins a majority only in the best-case gerrymanders (463 / 470 / 465). It gets 373–381 on neutral maps (355–391 across all of them) and 261–269 in the worst case.
+* **Most of the range comes from a few states:** Uttar Pradesh (48-seat gap between the worst and best case), Maharashtra (36), West Bengal (22), Karnataka (17), Rajasthan (16).
+* **At today's 543 seats the pattern is the same:** best case 374–376, worst case 213–218, neutral maps 286–311. The actual 2024 map's 293 is inside the neutral range, but 92% of neutral maps give the NDA more.
+* **The West Bengal simulation reported by PTI was reproduced:** BJP 34–36 seats (reported 36) and 16–17 (reported 17) out of 63, with 2019 votes.
+* **Real maps can look unusual without proving intent.** Assam's 2023 map and J&K's 2022 map favour the NDA more than 84% and 90% of neutral maps. But maps drawn in 2008 sit at the edges too, in both directions.
+* **Robustness:** coarser vote data gives almost the same neutral results (458 / 461 / 459). The gerrymander reruns with coarser votes and a ±5% population band are in progress.
+* **Not a forecast.** Votes and alliances are held fixed, and the best and worst cases are what our optimiser found, so the true range is probably wider. The study takes no position on the bill or any party ([limitations](docs/limitations.md)).
+
 ---
 
 ## Results (2024 votes held fixed)
@@ -138,6 +153,7 @@ GerryChain 1.0's ReCom chains are not bit-for-bit reproducible even with fixed s
 ## Repository layout
 
 ```
+CONCLUSIONS.md           all conclusions in bullet points, with sources and caveats
 src/delim/               engine: config, geometry, ReCom plans, votes, scoring, maps
 scripts/                 numbered pipeline (00 download ... 10 replication)
 data/reference/          seats per state, census totals, alliance tables

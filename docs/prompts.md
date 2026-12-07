@@ -73,3 +73,7 @@ While the robustness checks were running:
 > Can you see the top of this map of India? It has the full J&K. If you are using maps from official government websites, that is fine; otherwise, make sure these are correct maps of India as per the Indian government.
 
 (Sent with a reference map of India's states and union territories. What was done: [`process_log.md`](process_log.md), step 16.)
+
+> Also add one file for the conclusions, and also add the conclusions to the README, at the top, in the best place possible. I want to present all the conclusions of our study as transparently as possible, in bullet points, so that the person viewing doesn't have to read everything to understand them.
+
+(Result: [`CONCLUSIONS.md`](../CONCLUSIONS.md) and "Conclusions at a glance" near the top of the [README](../README.md).)

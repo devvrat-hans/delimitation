@@ -211,3 +211,10 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 * **Check against official figures.** The outline's extreme points are 37°04.7′ N, 8°04.7′ N (mainland), 6°45.4′ N (Indira Point), 68°11.2′ E and 97°24.9′ E. The Government of India's figures are 37°6′ N, 8°4′ N, 6°45′ N, 68°7′ E and 97°25′ E. This is a digitisation of official census maps, not a file downloaded from a government website (see [limitations](limitations.md)).
 * **Not drawn.** The boundary between the two union territories inside the hatched areas, which the source does not contain.
 * **Redrawn** (12:02:51–12:04:35): the 14 national maps (7 in `outputs/phase1_blind/maps/`, via the new `--maps-only` option of `scripts/04_phase1_maps.py`, and 7 in `results/figures/`). State maps (UP, West Bengal) and all tables came out byte-identical. The 7 phase-1 images therefore no longer match `MANIFEST.sha256`; the plans and data still do (see [blind_protocol.md](blind_protocol.md)).
+
+## Step 17 — Conclusions page (12:07 → 12:12)
+
+* At the owner's request, all conclusions were collected in bullet points in [`CONCLUSIONS.md`](../CONCLUSIONS.md), with a ten-bullet summary ("Conclusions at a glance") placed in the README right after the description of the experiments.
+* Every number was re-read from the result files (`results/national_results.csv`, `results/state_ranges_*.csv`, `results/replication_west_bengal.csv`, `results/case_studies.md`, `outputs/phase2_scored/ensemble_national_*`). The vote shares (NDA 44.2%, INDIA 41.8%, BJP 36.9% of valid votes excluding NOTA) were recomputed from ECI Report 33.
+* Some figures were newly derived for this page: the share of neutral maps with an NDA majority (100% at 824 seats) or two-thirds (0%), the BJP range across all neutral maps (355–391 at 824 seats; 231–261 at 543), and where the actual 2024 map sits (92.4% of neutral maps give the NDA more than 293, 4.5% fewer, 3.0% equal).
+* Two caveats were added to [limitations](limitations.md): seat reservation is not modelled, and Lok Sabha seats are not built from whole assembly constituencies.
