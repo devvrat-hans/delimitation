@@ -1,0 +1,1312 @@
+1 of 432 tasks to run; 60 bursts/seat
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[1/1] s824 r1 BR k= 60 dir=+1     39s NDA 48 -> 53 (elapsed 40s)
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s824_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s824_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r1_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r2_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_AP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_AR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_AS.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_BR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_GA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_GJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_HR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_HP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_KA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_KL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_MP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_MH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_MN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_ML.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_MZ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_NL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_OD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_PB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_RJ.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_SK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_TN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_TR.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_UP.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_CT.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_JH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_UK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_TG.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_AN.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_CH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_DH.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_DL.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_LD.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_PY.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_JK.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/best_s543_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander/_tasks/worst_s543_r3_LA.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done in 40 s

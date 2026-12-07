@@ -141,7 +141,7 @@ All made **before any vote data was touched**:
 
 ## Step 10 — Assembly-segment results found and checked (04:14 → 04:21)
 
-* 04:16 — the sub-agent (19.5 min, 90 tool calls) found **ECI Statistical Report 34, "Details of Assembly Segment of PC"** (2024 and 2019): EVM votes per candidate per assembly segment. The official `.xls` is on eci.gov.in behind a click-through agreement pop-up, and data.gov.in republishes it under GODL-India. We used the **byte-identical public GitHub copy** (repository `Axelpuff/cs2380-final-project`, tidy CSV), fetched via jsDelivr at 04:17 (SHA-256 in `data/raw_manifest_phase2.sha256`).
+* 04:16 — the sub-agent (19.5 min, 90 tool calls) found **ECI Statistical Report 34, "Details of Assembly Segment of PC"** (2024 and 2019): EVM votes per candidate per assembly segment. The official `.xls` is on eci.gov.in behind a click-through agreement pop-up, and data.gov.in republishes it under GODL-India. We used a **tidy CSV derived from that .xls** on GitHub (repository `Axelpuff/cs2380-final-project`, which also holds a byte-identical copy of the ECI .xls), fetched via jsDelivr at 04:17 (SHA-256 in `data/raw_manifest_phase2.sha256`).
 * 04:14–04:17 — while waiting, a PC-level-vote gerrymander run had started as a robustness variant. It was stopped once segment data arrived (1 task finished, kept) and will be resumed if time allows.
 * **Checks** (`scripts/05a_parse_ac_results.py`):
   * Summed per PC and party, the segment EVM votes equal ECI Report 33's EVM votes **exactly for all 8,356 party-PC pairs (0 votes difference)**. This would have caught any swapped rows.
@@ -161,4 +161,29 @@ All made **before any vote data was touched**:
 * `scripts/07_gerrymander.py 60 2019 WB`: West Bengal replication, 1 worker.
 * Thermal guard tightened at 04:21 to a 1 s interval, pause at 88 °C, resume at 75 °C. Observed peaks ~91 °C, because a hot spot climbs from ~60 to ~90 °C within a second of resuming. That is below the owner's 95 °C limit, at roughly 50% duty.
 
-*(log continues below as phases complete)*
+### Step 12a — Temperature overshoot and the final one-worker setup (04:23 → 04:27)
+
+* **04:23:34 — the hottest SMC sensor read 95.3 °C**, above the owner's 95 °C limit. Three busy processes (2 main + 1 West Bengal worker) were running. The guard paused everything at that reading. The sensor is a hot spot that climbs from ~60 °C to ~90 °C within a second whenever several cores run at full speed, so a polling guard alone cannot hold it below 95 °C with three processes.
+* Response:
+  * stopped the West Bengal run (finished task kept; to be resumed afterwards);
+  * guard tightened to 0.5 s polling, pause at 85 °C, resume at 72 °C;
+  * with 2 workers, peaks were still ~90 °C, so the main run restarted at 04:24:29 with **1 worker** (2 finished tasks kept).
+* With one worker the hottest reading peaks at 85–86 °C, and the guard pauses about 1 s in every 5–10 s. Throughput is similar to two workers paused half the time, with much lower peaks.
+
+## Step 13 — Gerrymanders complete (04:24:29 → 06:20:10)
+
+* Main run (1 worker): all 430 remaining tasks finished at **06:15:23** after 6,648 s of wall-clock time. The summed per-task optimiser time over all 432 tasks was 6,945 s.
+* **One task failed:** Bihar, 824 seats, round 1, best case. GerryChain could not split one district pair: "Could not find a possible cut after 100000 attempts". The optimiser was changed so that such a failure ends the current burst and restarts from the best plan so far. The task was re-run at 06:15:23–06:16:04 and succeeded. This change applies only to that task; the other 431 ran without hitting the failure.
+* West Bengal 2019 replication (6 tasks) finished at **06:20:08**. Combine and replication tables were written at 06:20:10.
+* Diagnostics (`outputs/phase3_gerrymander/diagnostics_2024.csv`):
+  * the compactness bound was binding (within 2%) in 36% of tasks, and the district-split bound in 42%;
+  * the worst population deviation in any gerrymandered constituency was 9.8%;
+  * 6 tasks (Lakshadweep, 824 seats) used the ±15% band.
+
+## Step 14 — Report (06:20:47 → 06:35)
+
+* `scripts/08_case_studies.py` (run at 04:22), `scripts/09_report.py` (06:20:47, re-run 06:21:44 after fixing a legend label and map titles), `scripts/10_replication_wb.py` (06:20:10).
+* Headline (824 seats, NDA; rounds 1/2/3): neutral 460/453/458; best case 561/566/564; worst case 334/333/328. At 543 seats: neutral 302/301/301; best case 374/375/376; worst case 218/213/216; actual 2024 map 293.
+* PC-level vote variant: only the neutral-map scoring was done (neutral maps 458/461/459 at 824 seats). The PC-level gerrymander run (stopped at 04:17 with 1 of 432 tasks done) was not resumed, to save time and heat.
+* The README, results pages and documentation were written and the project committed and pushed.
+

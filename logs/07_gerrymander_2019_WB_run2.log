@@ -1,0 +1,90 @@
+5 of 6 tasks to run; 60 bursts/seat
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[1/5] s824 r1 WB k= 63 dir=-1     42s NDA 24 -> 17 (elapsed 44s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[2/5] s824 r2 WB k= 63 dir=+1     39s NDA 26 -> 35 (elapsed 83s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[3/5] s824 r2 WB k= 63 dir=-1     60s NDA 26 -> 17 (elapsed 143s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[4/5] s824 r3 WB k= 63 dir=+1     46s NDA 25 -> 36 (elapsed 189s)
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1246: UserWarning: node_repeats is not beneficial with `find_balanced_edge_cuts_memoization`, which exhaustively searches each spanning tree. Set node_repeats=0 to redraw the tree after an unsuccessful search. Positive values are useful only with `find_balanced_edge_cuts_contraction` or a custom cut-edge finder.
+  num_cuts, node_ids = _internal_bipartition_tree(
+/Users/devvrathans/delimitation/.venv/lib/python3.12/site-packages/gerrychain/tree/bipartition_tree.py:1394: BipartitionWarning: 
+Failed to find a balanced cut after 1000 attempts.
+This can happen if there are relatively few ways to split a graph
+into 2 pieces with appropriate population balance (+/- epsilon)
+for example, if there is a choke-point in the middle of the 
+merged districts.
+
+If possible, consider enabling pair reselection within your
+MarkovChain proposal method to allow the algorithm to select
+a different pair of districts for recombination.
+  warnings.warn(
+[5/5] s824 r3 WB k= 63 dir=-1     54s NDA 25 -> 16 (elapsed 243s)
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/best_s824_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/worst_s824_r1_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/best_s824_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/worst_s824_r2_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/best_s824_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/devvrathans/delimitation/scripts/07_gerrymander.py:122: ResourceWarning: unclosed file <_io.TextIOWrapper name='/Users/devvrathans/delimitation/outputs/phase3_gerrymander_2019/_tasks/worst_s824_r3_WB.json' mode='r' encoding='UTF-8'>
+  meta = json.load(open(str(tpath(t)) + ".json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done in 243 s

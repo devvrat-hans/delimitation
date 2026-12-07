@@ -106,22 +106,29 @@ def optimise(ctx: VoteContext, init: Partition, direction: int, n_bursts: int, b
     best_s = ctx.objective(init, direction)
     trace = [best_s]
     budget = n_bursts * burst_len
-    used, stagnant, L = 0, 0, burst_len
+    used, stagnant, L, failures = 0, 0, burst_len, 0
     while used < budget:
         chain = MarkovChain(ctx.proposal(rng), ctx.constraints(init), always_accept, best,
                             total_steps=L + 1)
         first = True
         improved = False
-        for p in chain:
-            if first:
-                first = False
-                continue
-            s = ctx.objective(p, direction)
-            if s >= best_s:
-                a = ctx.arr(p)
-                if ctx.cut_km(a) <= max_cut_km and ctx.admin_splits(a) <= max_splits:
-                    improved = improved or s > best_s + 1e-12
-                    best, best_s = p, s
+        try:
+            for p in chain:
+                if first:
+                    first = False
+                    continue
+                s = ctx.objective(p, direction)
+                if s >= best_s:
+                    a = ctx.arr(p)
+                    if ctx.cut_km(a) <= max_cut_km and ctx.admin_splits(a) <= max_splits:
+                        improved = improved or s > best_s + 1e-12
+                        best, best_s = p, s
+        except RuntimeError:
+            # GerryChain could not split some district pair; end this burst and
+            # restart from the best plan (the next burst draws different pairs)
+            failures += 1
+            if failures > 200:
+                break
         used += L
         stagnant = 0 if improved else stagnant + 1
         L = min(10 * burst_len, burst_len * (1 + stagnant // max(ctx.k, 1)))

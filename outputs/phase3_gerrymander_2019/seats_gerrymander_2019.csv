@@ -1,0 +1,31 @@
+plan,scenario,round,code,comp,seats
+best,s824,1,WB,NDA,34
+best,s824,1,WB,INDIA:AITC,29
+best,s824,1,WB,CPIM,0
+best,s824,1,WB,INDIA:INC,0
+best,s824,1,WB,BJP (credited),34
+worst,s824,1,WB,NDA,17
+worst,s824,1,WB,INDIA:AITC,44
+worst,s824,1,WB,CPIM,0
+worst,s824,1,WB,INDIA:INC,2
+worst,s824,1,WB,BJP (credited),17
+best,s824,2,WB,NDA,35
+best,s824,2,WB,INDIA:AITC,28
+best,s824,2,WB,CPIM,0
+best,s824,2,WB,INDIA:INC,0
+best,s824,2,WB,BJP (credited),35
+worst,s824,2,WB,NDA,17
+worst,s824,2,WB,INDIA:AITC,44
+worst,s824,2,WB,CPIM,0
+worst,s824,2,WB,INDIA:INC,2
+worst,s824,2,WB,BJP (credited),17
+best,s824,3,WB,NDA,36
+best,s824,3,WB,INDIA:AITC,27
+best,s824,3,WB,CPIM,0
+best,s824,3,WB,INDIA:INC,0
+best,s824,3,WB,BJP (credited),36
+worst,s824,3,WB,NDA,16
+worst,s824,3,WB,INDIA:AITC,45
+worst,s824,3,WB,CPIM,0
+worst,s824,3,WB,INDIA:INC,2
+worst,s824,3,WB,BJP (credited),16

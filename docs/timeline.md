@@ -32,6 +32,25 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 25 | 02:41 | 02:42 | 1 min | Benchmark: efficiency cores ~11 ms/step vs ~1 ms on performance cores | process log 7d |
 | 26 | 02:43:22 | 03:10:00 | 26 min 38 s | **Blind run 5** (3 low-priority workers, neutral budget 150·k + 500): 65 tasks done, stopped because cores still reached 95–103 °C | `logs/03_blind_phase_run5.log` |
 | 28 | 03:15 | 03:22:26 | ~7 min | SMC temperature reader + thermal guard (pause ≥ 90 °C, resume ≤ 80 °C) | `logs/thermal_guard.log` |
-| 27 | 03:10:13 | *running* | | **Blind run 6** (1 worker, `nice -n 15`): the remaining 151 tasks | `logs/03_blind_phase_run6.log` |
+| 27 | 03:10:13 | 03:46:37 | 36 min 24 s | **Blind run 6** (1 worker, `nice -n 15`): the remaining 151 tasks, completed | `logs/03_blind_phase_run6.log` |
+| 29 | 03:53:31 | 03:54:29 | ~1 min | Phase-1 maps, summary, hash manifest (after a display fix for hairline gaps) | `outputs/phase1_blind/` |
+| 30 | 03:54:46 | — | — | **Commit `cc050f5` pushed: Phase 1 (blind)**, before any vote data was looked for or downloaded | git log |
+| 31 | 03:55 | 03:57 | ~2 min | Search for 2024 segment-level results; OpenCity sits behind a bot check (not bypassed); sub-agent started | process log 9 |
+| 32 | 03:57:15 | 03:57:15 | — | Official PC-level 2024 results downloaded (ECI Report 33, GODL) | `data/raw_manifest_phase2.sha256` |
+| 33 | 03:58 | 04:13 | ~15 min | Alliance tables, PC name matching, vote assembly; scoring validated (543/543 winners); optimiser speed fixes | process log 9 |
+| 34 | 04:10:09 | — | — | Commit `abbb668` pushed (phase-2 code) | git log |
+| 35 | 04:14:45 | 04:17:00 | ~2 min | PC-level-vote gerrymander run (robustness variant) started, then paused | `logs/07_gerrymander_2024pc.log` |
+| 36 | 04:16 | 04:17:10 | ~1 min | Sub-agent result (19.5 min search): ECI Report 34 found; 2024 + 2019 segment CSVs downloaded | process log 10 |
+| 37 | 04:17 | 04:20:20 | ~3 min | Parse + checks (exact match with Report 33 for 8,356 party×PC pairs); votes per building block; 543/543 winners reproduced | `outputs/phase2_scored/check_*` |
+| 38 | 04:20:20 | 04:20:30 | ~10 s | Neutral maps + 6,000 ensemble maps scored with 2024 votes | `outputs/phase2_scored/` |
+| 39 | 04:20:39 | 04:24:20 | ~4 min | Gerrymander run 1 (2 workers) + West Bengal 2019 run (1 worker); **95.3 °C reading at 04:23:34**; WB run stopped, guard tightened | `logs/thermal_guard.log` |
+| 40 | 04:22:34 | — | — | Commit `e464819` pushed (phase-2 data and checks) | git log |
+| 41 | 04:22:45 | 04:22:58 | 13 s | Case studies: outlier tests of the actual maps; Assam AC population spread | `outputs/case_studies/` |
+| 42 | 04:24:29 | 06:15:23 | 1 h 50 min 54 s | **Gerrymander run 2** (1 worker, guard at 85 °C): all 430 remaining tasks | `logs/07_gerrymander_2024_run2.log` |
+| 43 | 06:15:23 | 06:16:04 | 41 s | Re-run of the one failed task (Bihar, 824 seats, round 1, best case) | `logs/07_gerrymander_2024_run3_retry.log` |
+| 44 | 06:16:04 | 06:20:08 | 4 min 4 s | West Bengal 2019 replication (remaining 5 of 6 tasks) | `logs/07_gerrymander_2019_WB_run2.log` |
+| 45 | 06:20:08 | 06:20:10 | 2 s | Combine + replication tables | `logs/chain.log` |
+| 46 | 06:20:47 | 06:21:44 | ~1 min | Report figures and tables (re-run once to fix labels) | `results/` |
+| 47 | 06:22 | ~06:35 | ~13 min | README, results pages, docs; final commit and push | git log |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

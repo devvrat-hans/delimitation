@@ -1,0 +1,25 @@
+   election                     plan  round   BJP   TMC  other BJP_range TMC_range
+0      2019              neutral map      1  24.0  37.0    2.0       NaN       NaN
+1      2019  neutral ensemble median      1  24.0  37.0    1.0     21-28     33-42
+2      2019        best case for BJP      1  34.0  29.0    0.0       NaN       NaN
+3      2019       worst case for BJP      1  17.0  44.0    2.0       NaN       NaN
+4      2019              neutral map      2  26.0  35.0    2.0       NaN       NaN
+5      2019  neutral ensemble median      2  25.0  37.0    2.0     21-28     33-40
+6      2019        best case for BJP      2  35.0  28.0    0.0       NaN       NaN
+7      2019       worst case for BJP      2  17.0  44.0    2.0       NaN       NaN
+8      2019              neutral map      3  25.0  35.0    3.0       NaN       NaN
+9      2019  neutral ensemble median      3  25.0  36.0    2.0     22-29     32-40
+10     2019        best case for BJP      3  36.0  27.0    0.0       NaN       NaN
+11     2019       worst case for BJP      3  16.0  45.0    2.0       NaN       NaN
+12     2024              neutral map      1  17.0  44.0    2.0       NaN       NaN
+13     2024  neutral ensemble median      1  17.0  45.0    2.0     13-21     40-48
+14     2024        best case for BJP      1  27.0  35.0    1.0       NaN       NaN
+15     2024       worst case for BJP      1   8.0  53.0    2.0       NaN       NaN
+16     2024              neutral map      2  19.0  42.0    2.0       NaN       NaN
+17     2024  neutral ensemble median      2  17.0  44.0    2.0     14-22     39-48
+18     2024        best case for BJP      2  29.0  33.0    1.0       NaN       NaN
+19     2024       worst case for BJP      2   8.0  53.0    2.0       NaN       NaN
+20     2024              neutral map      3  18.0  43.0    2.0       NaN       NaN
+21     2024  neutral ensemble median      3  17.0  44.0    2.0     13-21     41-48
+22     2024        best case for BJP      3  29.0  33.0    1.0       NaN       NaN
+23     2024       worst case for BJP      3   7.0  54.0    2.0       NaN       NaN

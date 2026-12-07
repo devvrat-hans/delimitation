@@ -1,37 +1,153 @@
 # Same votes, different lines: simulating India's 2026 delimitation
 
-**How many Lok Sabha seats can boundary-drawing alone move, if every vote stays exactly where it was cast?**
+**How many Lok Sabha seats can boundary-drawing alone move, if every vote stays exactly where it was cast in 2024?**
 
-The Constitution (132nd Amendment) Bill, 2026 raises the Lok Sabha from 543 to 824 seats. Every state gets 50% more seats, and a Delimitation Commission will redraw all constituency boundaries on Census 2011 data. This repository simulates that redrawing:
+The Constitution (132nd Amendment) Bill, 2026 raises the Lok Sabha from 543 to **824 seats**: every state gets 50% more, with state shares frozen until 2051. A Delimitation Commission will redraw every constituency inside each state on Census 2011 data ([what the bill says](docs/bill.md)). Since the bill fixes how many seats each state gets, the one remaining political variable is **where the lines go**. This project measures how much that variable matters.
 
-1. **Neutral maps, drawn blind.** Constituencies are drawn from population and geography only. No election data existed anywhere in this repository or the analysis environment until these maps were committed and pushed.
-2. **The same 2024 votes on the neutral maps.** How many seats would each alliance win?
-3. **Best-case gerrymander for the NDA.** Every map obeys the same rules: contiguous constituencies within ±10% of equal population, and shapes no less compact than ordinary neutral maps.
-4. **Worst-case gerrymander for the NDA**, under the same rules.
+For every state we drew:
 
-Each experiment is run in **three independent rounds**, for both **824 seats** (the bill) and **543 seats** (today's allocation).
+1. **Neutral maps, drawn blind.** Population and geography only: equal population (±10%), contiguous, compact, respecting district boundaries. These maps were committed and pushed to GitHub ([`cc050f5`](https://github.com/devvrat-hans/delimitation/commit/cc050f5), 03:54 IST, 7 Dec 2026) before any election result was downloaded ([blind protocol](docs/blind_protocol.md)).
+2. **The same 2024 votes on the neutral maps**, plus 1,000 random neutral maps per state, to show the normal variation.
+3. **A best-case gerrymander for the NDA** and 4. **a worst-case gerrymander for the NDA**, under the *same* rules: equal population, contiguity, and shapes no less compact than ordinary neutral maps.
 
-> 🚧 Work in progress: results are being added phase by phase. See the [process log](docs/process_log.md).
+Everything was run in **three independent rounds**, with different random seeds, for **824 seats** (the bill) and **543 seats** (today's allocation).
+
+---
+
+## Results (2024 votes held fixed)
+
+### Under the bill: 824 seats (majority = 413)
+
+![824-seat results](results/figures/headline_s824.png)
+
+| NDA seats (BJP seats in brackets) | Round 1 | Round 2 | Round 3 |
+|---|---:|---:|---:|
+| Neutral map | **460** (381) | **453** (373) | **458** (376) |
+| 1,000 random neutral maps: median [min–max] | 454 [436–470] | 456 [441–468] | 456 [443–468] |
+| **Best case for NDA** (gerrymander) | **561** (463) | **566** (470) | **564** (465) |
+| **Worst case for NDA** (gerrymander) | **334** (269) | **333** (268) | **328** (261) |
+
+INDIA-bloc seats in the same maps: neutral 348 / 354 / 349; best case for NDA 255 / 248 / 252; worst case for NDA 458 / 461 / 463.
+
+### Today's allocation: 543 seats (majority = 272)
+
+![543-seat results](results/figures/headline_s543.png)
+
+| NDA seats (BJP seats in brackets) | Round 1 | Round 2 | Round 3 |
+|---|---:|---:|---:|
+| Actual 2024 map (real result) | 293 (240) | | |
+| Neutral map | **302** (247) | **301** (250) | **301** (246) |
+| 1,000 random neutral maps: median [min–max] | 299 [289–311] | 300 [289–309] | 298 [286–310] |
+| **Best case for NDA** | **374** (317) | **375** (311) | **376** (313) |
+| **Worst case for NDA** | **218** (174) | **213** (171) | **216** (173) |
+
+Full tables: [`results/national_results.csv`](results/national_results.csv); per state: [`results/state_ranges_s824.csv`](results/state_ranges_s824.csv) and [`results/state_ranges_s543.csv`](results/state_ranges_s543.csv).
+
+### What the numbers say
+
+1. **Boundaries alone span a range of about 230 seats under the bill.** With identical 2024 votes, the NDA's tally runs from ~330 (short of the 413 majority) to ~565 (above the 550 needed for a two-thirds majority) out of 824. At 543 seats it runs from ~215 to ~375, also from no majority to above two-thirds (362).
+2. **Neutral maps barely vary.** 3,000 neutral maps put the NDA between 436 and 470, about ±17 seats around 454. The gerrymanders move it ~105 seats up or ~125 seats down from the neutral maps, six to seven times the neutral spread.
+3. **Seats versus votes.** The NDA polled 44.2% of votes (excluding NOTA). Neutral maps give it ~55% of seats, the usual first-past-the-post bonus for the largest bloc. The best case gives ~68% and the worst case ~40%.
+4. **BJP alone:** 373–381 of 824 on neutral maps (short of 413). It crosses a majority on its own only in the best-case gerrymanders (463–470). The worst case leaves it at 261–269.
+5. **Where the room is:** Uttar Pradesh (gap of 48 seats between the worst-case and best-case maps), Maharashtra (36), West Bengal (22), Karnataka (17) and Rajasthan (16) account for most of the national range. Gaps are small where one side dominates every area (e.g. Tamil Nadu, Kerala, Madhya Pradesh, Gujarat).
+6. **The rounds agree.** National totals from the three independent rounds are within 7 seats of each other, and state results nearly match (UP best case 78 / 79 / 79, worst case 32 / 33 / 31).
+7. **Robustness to the vote assumption.** Spreading votes evenly within each *Lok Sabha seat* instead of each assembly segment gives almost the same neutral results (824 seats: neutral maps 458 / 461 / 459, ensemble medians 454–456). The gerrymander runs were not repeated at that coarser level.
+8. **These ranges are conservative.** Votes are assumed uniform inside each assembly segment, the optimiser had a limited budget, and the shape limits were binding in ~40% of state runs. A line-drawer with polling-booth data and no compactness limit could go further ([limitations](docs/limitations.md)).
+
+### Maps (round 1, 824 seats)
+
+| Neutral map | Best case for NDA | Worst case for NDA |
+|---|---|---|
+| ![](results/figures/map_neutral_s824_r1.png) | ![](results/figures/map_best_s824_r1.png) | ![](results/figures/map_worst_s824_r1.png) |
+| ![](results/figures/map_UP_neutral_s824_r1.png) | ![](results/figures/map_UP_best_s824_r1.png) | ![](results/figures/map_UP_worst_s824_r1.png) |
+| ![](results/figures/map_WB_neutral_s824_r1.png) | ![](results/figures/map_WB_best_s824_r1.png) | ![](results/figures/map_WB_worst_s824_r1.png) |
+
+All plans are in `outputs/` as `uid → constituency` tables. `data/processed/units.gpkg` holds the building-block geometry.
+
+---
+
+## Experiments suggested by the video
+
+The project was inspired by [this video](https://www.youtube.com/watch?v=XSFXrGVOaZI) with Yogendra Yadav ([notes](docs/video_notes.md)).
+
+### Replication: West Bengal, 63 seats, 2019 votes
+
+PTI (29 Nov 2026) reported a simulation presented by Yogendra Yadav, prepared with Prateik Mahajan (Yale) and a Harvard team. We ran the same design with our own blind maps, a ±10% population band and 2019 assembly-segment votes ([`results/replication_west_bengal.csv`](results/replication_west_bengal.csv)):
+
+| BJP / TMC seats out of 63 | Reported (PTI) | This project: round 1 | round 2 | round 3 |
+|---|---|---|---|---|
+| Even-handed / neutral map | 28 / 33 | 24 / 37 | 26 / 35 | 25 / 35 |
+| 1,000 neutral maps (BJP range) | — | 21–28 | 21–28 | 22–29 |
+| Lines favouring BJP | 36 / 27 | 34 / 29 | 35 / 28 | 36 / 27 |
+| Lines against BJP | 17 / 46 | 17 / 44 | 17 / 44 | 16 / 45 |
+
+Our extremes **closely reproduce the reported 36 and 17**. Our neutral maps give the BJP slightly fewer seats than the reported even-handed 28, which sits at the top of our neutral range. With 2024 votes, West Bengal ranges from 7–8 seats (worst case) to 27–29 (best case) for the BJP, with neutral maps at 17–19.
+
+### Case study: are real delimitations outliers?
+
+For each state we asked where the **actual** current map falls among 3,000 neutral maps with the same seat count and the same 2024 votes ([table](results/case_studies.md)):
+
+* **Assam** (re-delimited 2023): the actual map gives the NDA **11 of 14** seats. 84% of neutral maps give fewer and 1% give more.
+* **Jammu & Kashmir** (re-delimited 2022): the actual map gives **2 of 5**. 90% of neutral maps give fewer and none give more.
+* But maps drawn in **2008**, before these vote patterns existed, also sit in tails: **West Bengal** (93% of neutral maps give the NDA fewer) and **Odisha** (87%). Others sit in the opposite tail: in **Bihar, Andhra Pradesh and Maharashtra** 95–100% of neutral maps give the NDA *more*.
+* **Reading:** a tail position is consistent with deliberate design but is not proof of it. It also arises from geography and chance, and the real maps were drawn on older census data and to different rules. Nationally, the current map's 293 sits inside the neutral range (286–311), slightly below its median.
+* **Assam assembly constituencies:** on our 2011-population estimates for the post-2023 ACs, the largest has about 8× the population of the smallest, and only 28% are within ±10% of the average. The video cited 1 lakh to 3 lakh. Our estimates are raster-based and approximate, and the 2023 exercise used the 2001 census.
+
+---
+
+## How it works (short version)
+
+* **Building blocks:** 4,105 current assembly constituencies, each split into population-balanced pieces (13,331 in total) using the WorldPop 2011 grid rescaled to Census 2011 totals. That gives ~16 pieces per constituency at 824 seats.
+* **Votes:** ECI Statistical Report 34 (2024 EVM votes per candidate per assembly segment) plus postal votes from Report 33. It matches Report 33 exactly for every party in every PC. Rebuilding the actual 2024 map reproduces **all 543 winners** (NDA 293, INDIA 234, others 16, BJP 240).
+* **Alliances:** NDA and INDIA parties are pooled in a state only where they did not stand against each other (Kerala's UDF and LDF are kept apart). An NDA-won seat is credited to its largest NDA party, which gives the BJP count.
+* **Engine:** GerryChain ReCom (recombination). Neutral maps come from short-burst optimisation of a vote-blind score (boundary length + district splits + population deviation). Ensembles are unbiased ReCom walks. Gerrymanders use short-burst optimisation of NDA seats with adaptive burst length.
+* **Rules for every map:** contiguous; within ±10% of the state's ideal population (±15% only for Lakshadweep at 824 seats, where ±10% is impossible). Gerrymanders must also be no less compact, and split no more 2011 districts, than the least compact of the 1,000 neutral maps.
+
+Details: [methodology](docs/methodology.md) · [limitations](docs/limitations.md) · [data sources and licences](docs/data_sources.md).
+
+## Transparency
+
+* **Blind protocol:** neutral maps were committed and pushed before any vote data was downloaded; their hashes are in [`outputs/phase1_blind/MANIFEST.sha256`](outputs/phase1_blind/MANIFEST.sha256). See [blind_protocol.md](docs/blind_protocol.md).
+* **Every step, with timestamps,** including crashes, overheating, abandoned approaches and fixes: [process log](docs/process_log.md) and [timeline](docs/timeline.md). Raw run logs are in [`logs/`](logs/).
+* **The prompts given to the AI assistant:** [prompts.md](docs/prompts.md).
+* **Neutrality:** the same rules, optimiser and budget were applied in both directions (best and worst case for the NDA). The project takes no position on the bill.
+* **AI assistance:** the analysis code and documents were produced with the AI coding assistant Claude Opus 5.5 (Anthropic), working from the prompts above.
+
+## Reproduce
+
+```bash
+uv venv --python 3.12 .venv && source .venv/bin/activate && uv pip install -r requirements.txt
+bash scripts/00_download_data.sh            # geometry + population (verifies SHA-256)
+python scripts/01_build_ac_layer.py         # current AC layer with 2011 population
+python scripts/02_build_units.py            # building blocks + adjacency graphs
+WORKERS=1 python scripts/03_blind_phase.py  # neutral maps + ensembles (blind)
+python scripts/04_phase1_maps.py            # maps + manifest
+# --- phase 2: results (download URLs and hashes in docs/data_sources.md, data/raw_manifest_phase2.sha256)
+python scripts/05a_parse_ac_results.py 2024 && python scripts/05_build_votes.py ac 2024
+python scripts/06_score_plans.py 2024
+WORKERS=1 python scripts/07_gerrymander.py 60 2024
+python scripts/08_case_studies.py && python scripts/09_report.py
+python scripts/05a_parse_ac_results.py 2019 && python scripts/05_build_votes.py ac 2019
+WORKERS=1 python scripts/07_gerrymander.py 60 2019 WB && python scripts/10_replication_wb.py
+```
+
+GerryChain 1.0's ReCom chains are not bit-for-bit reproducible even with fixed seeds, so a re-run gives statistically similar maps, not identical ones. The exact maps used are published.
 
 ## Repository layout
 
 ```
-config / src/delim/       shared parameters and the redistricting engine (GerryChain ReCom)
-scripts/                  numbered pipeline steps (00 download → 01 AC layer → 02 building blocks → 03 blind phase → ...)
-data/reference/           small hand-checked tables (census totals, seats per state)
-data/processed/           derived layers: AC polygons, building blocks, adjacency graphs
-outputs/phase1_blind/     neutral maps + neutral ensembles (committed before any vote data)
-docs/                     bill summary, methodology, blind protocol, process log, prompts, data sources
+src/delim/               engine: config, geometry, ReCom plans, votes, scoring, maps
+scripts/                 numbered pipeline (00 download ... 10 replication)
+data/reference/          seats per state, census totals, alliance tables
+data/processed/          AC layer, building blocks, adjacency graphs, parsed segment votes
+outputs/phase1_blind/    neutral maps + ensembles (committed before any vote data)
+outputs/phase2_scored/   seats for neutral maps and ensembles; data checks
+outputs/phase3_gerrymander*/  best/worst-case plans and diagnostics
+outputs/case_studies/    outlier tests of actual maps
+results/                 headline tables and figures
+docs/                    bill, methodology, limitations, blind protocol, process log, timeline, prompts
+tools/                   thermal guard used to keep the laptop under 95 °C during runs
+logs/                    raw run logs
 ```
 
-## Documentation
-
-* [What the bill says](docs/bill.md)
-* [The video that inspired this, and which of its claims we test](docs/video_notes.md)
-* [Process log: every step, in order](docs/process_log.md)
-* [Data sources and licences](docs/data_sources.md)
-* [The prompts given to the AI assistant](docs/prompts.md)
-
-## Transparency note
-
-The analysis code and documents were produced with the AI coding assistant Claude Opus 5.5 (Anthropic), working from the prompts in [docs/prompts.md](docs/prompts.md) and reviewed by the repository owner. The project takes no political position. The same rules and the same optimiser are applied in both directions (best and worst case for the NDA), and all code, parameters, random seeds and intermediate outputs are published so anyone can re-run or challenge them.
+Code: MIT. Derived data and figures: CC BY-SA 4.0 (see [data sources](docs/data_sources.md)).

@@ -48,7 +48,12 @@ Seats are never moved between states. Every experiment is done state by state an
   `score = boundary_km / L0 + 1 × district_splits + 100 × mean |population deviation|`
 
   Here L0 is the typical width of one constituency, √(state area / seats). In words: one unnecessary district split costs as much as one constituency-width of extra boundary, and every 1% of average population deviation costs as much as one split. Budget: 150k + 500 bursts of 10 ReCom steps per state (reduced from 400k + 1,000 to limit heat; see process log 7d).
-* **Gerrymanders** (phase 3): the same short-burst optimiser, starting from that round's neutral map. It maximises (or minimises) NDA seats, with a smooth tie-breaker rewarding narrowing (or widening) margins in close races.
+* **Gerrymanders** (phase 3): short-burst ReCom optimisation, starting from that round's neutral map. It maximises (or minimises) the number of seats the NDA wins.
+  * **Objective:** NDA seats first. A smooth tie-breaker, Σ sigmoid(margin / 2%) / (k+1), rewards pushing close races towards the desired side without ever trading away a seat.
+  * **Adaptive bursts:** bursts start at 10 steps and grow by 10 for every k bursts without improvement (max 100). This escapes local optima; on UP the plain version plateaued at 74 NDA seats and the adaptive one reached 77.
+  * **Budget:** 60 × k bursts' worth of steps per state and direction (k = seats).
+  * **Constraints:** the same ±10% and contiguity rules, plus the shape-plausibility bounds (§4). A candidate plan that would break a bound is simply not accepted.
+  * **Robustness:** if GerryChain fails to split a district pair (rare), that burst ends and the next one restarts from the best plan so far.
 
 ## 6. Independence: three rounds
 

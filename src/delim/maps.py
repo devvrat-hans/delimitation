@@ -95,6 +95,6 @@ def plot_winners(d: gpd.GeoDataFrame, bloc_col: str, title: str, out: Path, subt
     colors = d[bloc_col].map(BLOC_COLORS).fillna("#dddddd").to_numpy()
     legend = []
     for b, c in BLOC_COLORS.items():
-        n = counts.get(b) if counts else int((d[bloc_col] == b).sum())
+        n = counts.get(b, 0) if counts else int((d[bloc_col] == b).sum())
         legend.append((f"{b} ({n})", c))
     plot_plan(d, colors, title, out, subtitle=subtitle, legend=legend, codes=codes, figsize=figsize)

@@ -19,8 +19,8 @@ from smc_temps import cpu_temps  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 VENV_PY = str(ROOT / ".venv" / "bin" / "python")
-PAUSE_AT = float(os.environ.get("PAUSE_AT", 88))
-RESUME_AT = float(os.environ.get("RESUME_AT", 75))
+PAUSE_AT = float(os.environ.get("PAUSE_AT", 85))
+RESUME_AT = float(os.environ.get("RESUME_AT", 72))
 LOG = ROOT / "logs" / "thermal_guard.log"
 
 
@@ -79,7 +79,7 @@ def main():
         if time.time() - last_log >= 60:
             log(f"max={hot:.1f} C  paused={paused}")
             last_log = time.time()
-        time.sleep(1)
+        time.sleep(0.5)
 
 
 if __name__ == "__main__":

@@ -145,6 +145,9 @@ def winners_map(sc, plan_csv, title, out, codes=None):
     for code, k in seats(sc).items():
         if codes and code not in codes:
             continue
+        if not (plan.code == code).any():
+            print("  (missing plan for", code, ")")
+            continue
         ctx = vote_context(code, int(k))
         a = plan_array(ctx, plan[plan.code == code])
         s = ctx.seats(a)
@@ -177,10 +180,11 @@ def main():
     cp = pd.DataFrame({"uid": u.uid, "code": u.code, "district": u.pc_no})
     cp.to_csv(RES / "_current_plan.csv", index=False)
     winners_map("s543", RES / "_current_plan.csv", "Actual 2024 result on the current map (543 seats)", FIG / "map_actual_2024.png")
-    for tag, src in [("neutral", P1 / "plans" / "neutral_s824_r1.csv"), ("best", P3 / "plans" / "best_s824_r1.csv"),
-                     ("worst", P3 / "plans" / "worst_s824_r1.csv")]:
-        winners_map("s824", src, f"Uttar Pradesh, 120 seats: {tag} (round 1)", FIG / f"map_UP_{tag}_s824_r1.png", codes=["UP"])
-        winners_map("s824", src, f"West Bengal, 63 seats: {tag} (round 1)", FIG / f"map_WB_{tag}_s824_r1.png", codes=["WB"])
+    for tag, src in [("neutral map", P1 / "plans" / "neutral_s824_r1.csv"), ("best case for NDA", P3 / "plans" / "best_s824_r1.csv"),
+                     ("worst case for NDA", P3 / "plans" / "worst_s824_r1.csv")]:
+        short = tag.split()[0]
+        winners_map("s824", src, f"Uttar Pradesh, 120 seats: {tag} (round 1)", FIG / f"map_UP_{short}_s824_r1.png", codes=["UP"])
+        winners_map("s824", src, f"West Bengal, 63 seats: {tag} (round 1)", FIG / f"map_WB_{short}_s824_r1.png", codes=["WB"])
     (RES / "_current_plan.csv").unlink()
 
 
