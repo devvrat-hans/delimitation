@@ -118,8 +118,10 @@ def main():
                      f"{r['best_NDA']} ({r['best_BJP']}) | {r['worst_NDA']} ({r['worst_BJP']}) | {r['spread_NDA']} |")
     (RES / "robustness_s824.md").write_text(
         "NDA seats out of 824, same 2024 votes (BJP seats in brackets). Majority 413; two-thirds 550.\n"
-        "For the ±5% version the neutral column is the round's neutral map moved inside ±5% by a vote-blind "
-        "ReCom walk.\n\n" + "\n".join(lines) + "\n")
+        "For the ±5% version the neutral column is the round's neutral map moved inside ±5% by vote-blind "
+        "ReCom splits (`StateContext.rebalance`). One exception: Maharashtra's round-3 neutral map could not be "
+        "brought inside ±5%, so its start is a fresh random ±5% map improved by the phase-1 neutral optimiser "
+        "(vote-blind; see [methodology](../docs/methodology.md) §5b).\n\n" + "\n".join(lines) + "\n")
 
     # figure: one row per version, three rounds as dots
     fig, ax = plt.subplots(figsize=(10, 3.6))

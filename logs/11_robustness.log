@@ -2484,3 +2484,20 @@ combined 214 tasks; missing 2
 2 of 2 tasks to run; 60 bursts/seat
 [1/2] s824 r3 MH k= 72 dir=+1   2078s NDA 31 -> 31 (elapsed 2079s)
 [2/2] s824 r3 MH k= 72 dir=-1   2097s NDA 31 -> 31 (elapsed 2098s)
+=== 2026-12-07 16:41:56 rerun of round 3 +/-5% Maharashtra: fresh plan + neutral optimiser start (2 workers)
+2 of 2 tasks to run; 60 bursts/seat
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+  num_cuts, node_ids = _internal_bipartition_tree(
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+  num_cuts, node_ids = _internal_bipartition_tree(
+  num_cuts, node_ids = _internal_bipartition_tree(
+  num_cuts, node_ids = _internal_bipartition_tree(
+[1/2] s824 r3 MH k= 72 dir=+1   2184s NDA 36 -> 46 (elapsed 2185s)
+[2/2] s824 r3 MH k= 72 dir=-1   2188s NDA 31 -> 15 (elapsed 2189s)
+subset run finished; combine with scripts/07b_combine.py 2024
+=== 2026-12-07 17:18:54 rerun of round 3 +/-5% Maharashtra: one shared start (fresh plan + neutral optimiser) for both directions (2 workers); previous runs moved to _superseded/
+2 of 2 tasks to run; 60 bursts/seat
+  assign = recursive_tree_part(self.graph, range(self.k), self.ideal, "pop", eps,
+[1/2] s824 r3 MH k= 72 dir=+1   2213s NDA 36 -> 46 (elapsed 2214s)
+[2/2] s824 r3 MH k= 72 dir=-1   2214s NDA 36 -> 16 (elapsed 2215s)
+subset run finished; combine with scripts/07b_combine.py 2024

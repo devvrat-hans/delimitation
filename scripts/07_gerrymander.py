@@ -15,10 +15,13 @@ Robustness options (environment variables):
   ROUNDS=1,2    only these rounds
   TOL=0.05      tighter population band: each neutral start is first brought
                 inside +/-TOL by a vote-blind ReCom walk (StateContext.rebalance),
-                then optimised under +/-TOL. States whose phase-1 band had to be
-                widened keep that band. Output goes to <outdir>_tol05/.
+                then optimised under +/-TOL. If that fails, the start is a fresh
+                random +/-TOL plan improved by the phase-1 neutral optimiser
+                (vote-blind, same score and budget). States whose phase-1 band had
+                to be widened keep that band. Output goes to <outdir>_tol05/.
 With SCEN or ROUNDS set, combine afterwards with scripts/07b_combine.py.
 """
+import fcntl
 import hashlib
 import json
 import os
@@ -35,7 +38,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from delim.config import OUTPUTS, ROUND_SEEDS, SCENARIOS, seats  # noqa: E402
 from delim.gerry import optimise  # noqa: E402
-from delim.plans import canonical  # noqa: E402
+from delim.plans import canonical, short_bursts  # noqa: E402
 from delim.scoring import plan_array, vote_context  # noqa: E402
 
 P1 = OUTPUTS / "phase1_blind"
@@ -84,11 +87,24 @@ def _run_task(task):
         try:
             a0 = ctx.rebalance(a0, TOL, rb)
         except RuntimeError:
-            # fallback (still vote-blind): a fresh random plan drawn within +/-TOL
-            p0, _ = ctx.robust_initial_partition(
-                lambda t, i: seed_for(ROUND_SEEDS[rnd], scenario, code, "fresh", t, i), tols=(TOL,))
-            a0 = ctx.arr(p0)
-            how = "fresh random plan (rebalancing failed)"
+            # fallback (still vote-blind): a fresh random plan drawn within +/-TOL,
+            # then the phase-1 neutral optimiser (same score, same budget) under +/-TOL,
+            # so the start is a neutral map in the same sense as every other start
+            # computed once and shared by both directions (GerryChain is not bit-for-bit
+            # reproducible, so recomputing it per task would give two different starts)
+            cache = TASKS / f"start_{scenario}_r{rnd}_{code}.npz"
+            with open(str(cache) + ".lock", "w") as lk:
+                fcntl.flock(lk, fcntl.LOCK_EX)
+                if cache.exists():
+                    a0 = np.load(cache)["plan"]
+                else:
+                    p0, _ = ctx.robust_initial_partition(
+                        lambda t, i: seed_for(ROUND_SEEDS[rnd], scenario, code, "fresh", t, i), tols=(TOL,))
+                    ctx.tol = TOL
+                    _, a0, _, _ = short_bursts(ctx, p0, lambda a: -ctx.neutral_score(a), 150 * k + 500, 10,
+                                               random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "neutral", TOL)))
+                    np.savez_compressed(cache, plan=np.asarray(a0))
+            how = "fresh random plan + neutral optimiser (rebalancing failed)"
         ctx.tol = TOL
         tol = TOL
         meta["rebalanced"] = dict(start=how, max_abs_dev=float(np.abs(ctx.pop_dev(a0)).max()),

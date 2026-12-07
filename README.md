@@ -14,6 +14,8 @@ Everything was run in **three independent rounds**, with different random seeds,
 
 **Interactive website: [delimitation.devvrathans.com](https://delimitation.devvrathans.com)**, with maps, the scroll-through story, a state explorer and every chart. The source is in [`site/`](site/), hosted on Cloudflare Pages (project `delimitation`, configured in `wrangler.jsonc`, deployed with `npm run deploy`). To view it locally, run `python3 -m http.server 8765 --directory site` and open http://localhost:8765.
 
+**Summary video** (55 s, 1080p): its source is in [`video/`](video/). Every frame is drawn from the website's data files, and the renderer checks that the maps' seat counts match the published results. Render it with `cd video && npm install && npm run render`.
+
 ## Conclusions at a glance
 
 Same 2024 votes throughout (NDA 44.2%, INDIA 41.8%, BJP 36.9%). Numbers are round 1 / round 2 / round 3. All conclusions, with sources and caveats: **[CONCLUSIONS.md](CONCLUSIONS.md)**.
@@ -26,8 +28,24 @@ Same 2024 votes throughout (NDA 44.2%, INDIA 41.8%, BJP 36.9%). Numbers are roun
 * **At today's 543 seats the pattern is the same:** best case 374–376, worst case 213–218, neutral maps 286–311. The actual 2024 map's 293 is inside the neutral range, but 92% of neutral maps give the NDA more.
 * **The West Bengal simulation reported by PTI was reproduced:** BJP 34–36 seats (reported 36) and 16–17 (reported 17) out of 63, with 2019 votes.
 * **Real maps can look unusual without proving intent.** Assam's 2023 map and J&K's 2022 map favour the NDA more than 84% and 90% of neutral maps. But maps drawn in 2008 sit at the edges too, in both directions.
-* **Robustness:** with votes known only per Lok Sabha seat, the range shrinks from ~230 to ~145 seats (best 528–531, worst 381–386), still from short of a majority to well above it. A tighter ±5% population band barely changes it (211–214 seats in rounds 1–2). The neutral results hardly move. Details: [`results/robustness_s824.md`](results/robustness_s824.md).
+* **Robustness:** with votes known only per Lok Sabha seat, the range shrinks from ~230 to ~145 seats (best 528–531, worst 381–386), still from short of a majority to well above it. A tighter ±5% population band barely changes it (211–221 seats). The neutral results hardly move. Details: [`results/robustness_s824.md`](results/robustness_s824.md).
 * **Not a forecast.** Votes and alliances are held fixed, and the best and worst cases are what our optimiser found, so the true range is probably wider. The study takes no position on the bill or any party ([limitations](docs/limitations.md)).
+
+## Assumptions behind every number
+
+* **Votes are held fixed.** Every 2024 Lok Sabha vote stays where it was cast. Voters, turnout, candidates and alliances do not react to new boundaries. This is arithmetic, not a forecast.
+* **Alliances are as in 2024.** NDA and INDIA parties are pooled in a state only where they did not stand against each other; Kerala's UDF and LDF are kept apart. A party or independent under 3% of a state's vote that won no seat there cannot win a constituency. Vote shares (valid votes, excluding NOTA): NDA 44.2%, INDIA bloc 41.8%, BJP 36.9%.
+* **Votes are spread evenly within each assembly segment**, in proportion to 2011 population, because results below the segment level are not published in usable form. When a new seat takes only part of a segment, its votes are estimated, not known. Postal votes and special polling segments (J&K migrants, Manipur displaced voters) are spread over their Lok Sabha seat. Surat, uncontested in 2024, gets imputed votes based on neighbouring Navsari. *Tested:* with votes known only per Lok Sabha seat, the best-to-worst range shrinks from about 230 to about 145 seats.
+* **Population is Census 2011,** the census the bill uses. Per building block it is estimated from the WorldPop 2011 grid, rescaled to the official census total of each state.
+* **Seats per state are fixed** by the bill (each state's seats × 1.5, odd counts rounded up; 824 in total) or by today's allocation (543). Boundaries are redrawn only inside each state.
+* **Every map follows the same rules:** each constituency within ±10% of its state's ideal population (±15% for Lakshadweep at 824 seats, where ±10% is impossible) and in one connected piece. The gerrymanders must also be no less compact, and split no more 2011 districts, than the least compact of 1,000 neutral maps of the same state. The bill gives no numeric population tolerance; ±10% is our choice. *Tested:* a ±5% band changes the range little.
+* **Seats are built from pieces of today's assembly constituencies** (13,331 pieces, about 16 per seat at 824 seats). A real commission builds Lok Sabha seats from whole assembly constituencies, which it may also redraw.
+* **"Neutral" means vote-blind:** neutral maps minimise boundary length, district splits and population deviation, with weights fixed before any vote data was seen. Other weights would give other, equally neutral, maps, which is why 3,000 random neutral maps are also reported.
+* **Best and worst cases are what our optimiser found** within a fixed computing budget, not proven extremes. Both directions use the same rules, optimiser, budget and starting maps.
+* **Winners are decided by first past the post** on alliance totals. The BJP count credits each NDA-won seat to the NDA party with the most votes in it.
+* **Not modelled:** seat reservation (SC/ST, and women under the 2023 Act), which changes who may stand rather than how votes add up; and the parts of J&K and Ladakh with no 2011 census data or electoral rolls, where no seats are simulated.
+
+Details and further caveats: [limitations](docs/limitations.md).
 
 ---
 
@@ -68,7 +86,7 @@ Full tables: [`results/national_results.csv`](results/national_results.csv); per
 4. **BJP alone:** 373–381 of 824 on neutral maps (short of 413). It crosses a majority on its own only in the best-case gerrymanders (463–470). The worst case leaves it at 261–269.
 5. **Where the room is:** Uttar Pradesh (gap of 48 seats between the worst-case and best-case maps), Maharashtra (36), West Bengal (22), Karnataka (17) and Rajasthan (16) account for most of the national range. Gaps are small where one side dominates every area (e.g. Tamil Nadu, Kerala, Madhya Pradesh, Gujarat).
 6. **The rounds agree.** National totals from the three independent rounds are within 7 seats of each other, and state results nearly match (UP best case 78 / 79 / 79, worst case 32 / 33 / 31).
-7. **Robustness checks** (824 seats, three rounds each; [`results/robustness_s824.md`](results/robustness_s824.md)). Spreading votes evenly within each *Lok Sabha seat* instead of each assembly segment gives almost the same neutral results (458 / 461 / 459), but narrows the best-to-worst range to 150 / 142 / 147 seats (best 531 / 528 / 530, worst 381 / 386 / 383). A ±5% population band instead of ±10% gives 211 / 214 seats in rounds 1 and 2. Round 3 at ±5% (191) is understated, because Maharashtra's map could not be optimised in that round.
+7. **Robustness checks** (824 seats, three rounds each; [`results/robustness_s824.md`](results/robustness_s824.md)). Spreading votes evenly within each *Lok Sabha seat* instead of each assembly segment gives almost the same neutral results (458 / 461 / 459), but narrows the best-to-worst range to 150 / 142 / 147 seats (best 531 / 528 / 530, worst 381 / 386 / 383). A ±5% population band instead of ±10% gives 211 / 214 / 221 seats (best 561 / 556 / 558, worst 350 / 342 / 337).
 8. **These ranges are conservative.** Votes are assumed uniform inside each assembly segment, the optimiser had a limited budget, and the shape limits were binding in ~40% of state runs. A line-drawer with polling-booth data and no compactness limit could go further ([limitations](docs/limitations.md)).
 
 ### Maps (round 1, 824 seats)
@@ -91,7 +109,7 @@ The project was inspired by [this video](https://www.youtube.com/watch?v=XSFXrGV
 
 ### Replication: West Bengal, 63 seats, 2019 votes
 
-PTI (29 Nov 2026) reported a simulation presented by Yogendra Yadav, prepared with Prateik Mahajan (Yale) and a Harvard team. We ran the same design with our own blind maps, a ±10% population band and 2019 assembly-segment votes ([`results/replication_west_bengal.csv`](results/replication_west_bengal.csv)):
+[PTI (29 Nov 2026)](https://theprint.in/india/delimitation-could-alter-poll-outcomes-without-vote-shift-enable-gerrymandering-yogendra-yadav/3112605/) reported a simulation presented by Yogendra Yadav, prepared with Prateik Mahajan (Yale) and a Harvard team. Their code and maps are not public, so this compares results, not methods. We ran the same design with our own blind maps, a ±10% population band and 2019 assembly-segment votes ([`results/replication_west_bengal.csv`](results/replication_west_bengal.csv)):
 
 | BJP / TMC seats out of 63 | Reported (PTI) | This project: round 1 | round 2 | round 3 |
 |---|---|---|---|---|
@@ -169,9 +187,14 @@ outputs/case_studies/    outlier tests of actual maps
 results/                 headline tables and figures
 docs/                    bill, methodology, limitations, blind protocol, process log, timeline, prompts
 site/                    the project website (static HTML/CSS/JS; data in site/data/)
+video/                   source of the summary video (drawn from site/data/, rendered with headless Chrome + ffmpeg)
 wrangler.jsonc           Cloudflare Pages configuration for site/ (delimitation.devvrathans.com)
 tools/                   thermal guard used to keep the laptop under 95 °C during runs
 logs/                    raw run logs
 ```
+
+## How to cite
+
+Devvrat Hans (2026), *Same votes, different lines: simulating India's 2026 delimitation*. https://github.com/devvrat-hans/delimitation (see [`CITATION.cff`](CITATION.cff)). Please cite the commit you used, and quote numbers with their caveats ([limitations](docs/limitations.md)).
 
 Code: MIT. Derived data and figures: CC BY-SA 4.0 (see [data sources](docs/data_sources.md)).

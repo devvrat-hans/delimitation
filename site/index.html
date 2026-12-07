@@ -8,6 +8,19 @@
 <meta property="og:title" content="Same votes, different lines">
 <meta property="og:description" content="Boundaries alone move the NDA's tally by about 230 of 824 seats, with identical 2024 votes. A transparent simulation of India's 2026 delimitation.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://delimitation.devvrathans.com/">
+<meta property="og:site_name" content="Same votes, different lines">
+<meta property="og:image" content="https://delimitation.devvrathans.com/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two simulated maps of India's 824 Lok Sabha seats with the same 2024 votes: the NDA wins 334 seats in the worst case and 561 in the best case.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Same votes, different lines">
+<meta name="twitter:description" content="With every 2024 vote held fixed, boundaries alone move the NDA from 334 to 561 of 824 Lok Sabha seats. A transparent simulation of India's 2026 delimitation.">
+<meta name="twitter:image" content="https://delimitation.devvrathans.com/assets/og.png">
+<meta name="twitter:image:alt" content="Two simulated maps of India's 824 Lok Sabha seats with the same 2024 votes: the NDA wins 334 seats in the worst case and 561 in the best case.">
+<link rel="canonical" href="https://delimitation.devvrathans.com/">
 <meta name="author" content="Devvrat Hans">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fdfbfb">
@@ -323,7 +336,7 @@
         <figcaption class="card-head"><span class="card-title">West Bengal, 63 seats, 2019 votes: BJP seats</span></figcaption>
         <div class="chart-x"><svg id="wb-chart" role="img" aria-label="BJP seats in West Bengal: reported simulation versus this project's three rounds"></svg></div>
         <div class="legend"><span class="key"><i class="diamond"></i>Reported (PTI, 29 Nov 2026)</span><span class="key"><i class="dot ink"></i>This project, rounds 1 to 3</span></div>
-        <p class="card-note">The reported extremes, <b>36</b> and <b>17</b>, are reproduced (ours: 34 to 36 and 16 to 17). The reported even-handed map, 28, sits at the top of our neutral range.</p>
+        <p class="card-note">The reported simulation was presented by Yogendra Yadav and prepared with Prateik Mahajan (Yale) and a Harvard team (<a href="https://theprint.in/india/delimitation-could-alter-poll-outcomes-without-vote-shift-enable-gerrymandering-yogendra-yadav/3112605/">PTI via ThePrint, 29 Nov 2026</a>). We ran the same design (63 seats, ±10%, 2019 votes) with our own maps; their code is not public. The reported extremes, <b>36</b> and <b>17</b>, are reproduced (ours: 34 to 36 and 16 to 17). The reported even-handed map, 28, sits at the top of our neutral range.</p>
       </figure>
       <figure class="card">
         <figcaption class="card-head"><span class="card-title">Are real maps outliers? Where each state's actual map sits among 3,000 neutral maps (2024 votes, year the map was drawn)</span></figcaption>
@@ -437,6 +450,33 @@
   </div>
 </section>
 
+<!-- ASSUMPTIONS -->
+<section class="section section-tight" id="assumptions">
+  <div class="container">
+    <div class="intro">
+      <div>
+        <p class="pill">Assumptions</p>
+        <h2 class="h2">What every number assumes</h2>
+      </div>
+      <div class="intro-side">
+        <a class="link-arrow" href="https://github.com/devvrat-hans/delimitation/blob/main/CONCLUSIONS.md#what-every-number-assumes"><span class="t">Every assumption, in full</span><span class="arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+    <div class="limits">
+      <div class="card limit"><span class="overline">01</span><h3 class="h5">Votes held fixed</h3><p>Every 2024 vote stays where it was cast. Voters, turnout, candidates and alliances do not react. Arithmetic, not a forecast.</p></div>
+      <div class="card limit"><span class="overline">02</span><h3 class="h5">Alliances as in 2024</h3><p>Partners are pooled only where they did not contest each other. Valid votes: NDA 44.2%, INDIA 41.8%.</p></div>
+      <div class="card limit"><span class="overline">03</span><h3 class="h5">Even within a segment</h3><p>Votes are spread by population inside each assembly segment, because finer results are not public. With even coarser data the range is still about 145 seats.</p></div>
+      <div class="card limit"><span class="overline">04</span><h3 class="h5">Census 2011</h3><p>The census the bill uses, estimated for each piece from a 1 km population grid scaled to official state totals.</p></div>
+      <div class="card limit"><span class="overline">05</span><h3 class="h5">Seats per state fixed</h3><p>Every state and UT gets 50% more seats, as in the bill. Lines move only inside a state.</p></div>
+      <div class="card limit"><span class="overline">06</span><h3 class="h5">Same rules for every map</h3><p>±10% population, one connected piece, and shapes no worse than the least compact neutral map. The bill sets no tolerance; ±5% changes little.</p></div>
+      <div class="card limit"><span class="overline">07</span><h3 class="h5">Pieces, not whole segments</h3><p>Seats are built from 13,331 pieces of today's assembly constituencies. A commission uses whole ones, and may redraw them. This extra freedom may overstate the range.</p></div>
+      <div class="card limit"><span class="overline">08</span><h3 class="h5">Optimiser, not proof</h3><p>Best and worst cases are what the search found within a fixed budget, run identically in both directions.</p></div>
+      <div class="card limit"><span class="overline">09</span><h3 class="h5">First past the post</h3><p>Each seat goes to the alliance with the most votes. BJP seats credit each NDA win to the NDA party with the most votes in it.</p></div>
+      <div class="card limit"><span class="overline">10</span><h3 class="h5">Not modelled</h3><p>Seat reservation (SC/ST, women), and the parts of J&K and Ladakh with no census data, where no seats are simulated.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- LIMITS -->
 <section class="section section-tight" id="limits">
   <div class="container">
@@ -495,6 +535,7 @@
           <li><a href="#states">States</a></li>
           <li><a href="#video">Video experiments</a></li>
           <li><a href="#method">Method</a></li>
+          <li><a href="#assumptions">Assumptions</a></li>
           <li><a href="#limits">Limitations</a></li>
         </ul>
       </div>

@@ -560,12 +560,12 @@ $$("[data-sc]").forEach((b) => b.addEventListener("click", () => {
     { name: "Neutral map", plan: "neutral map", rep: 28, band: true },
     { name: "Lines against BJP", plan: "worst case for BJP", rep: 17 },
   ];
-  const W = 560, rowH = 64, T = 34, H = T + rows.length * rowH + 34, L = 170, R = 16;
+  const W = 560, rowH = 64, T = 34, H = T + rows.length * rowH + 50, L = 170, R = 16;
   const x = d3.scaleLinear().domain([0, 63]).range([L, W - R]);
   const svg = d3.select("#wb-chart").attr("viewBox", `0 0 ${W} ${H}`);
-  svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - 30})`)
+  svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - 46})`)
     .call(d3.axisBottom(x).tickValues([0, 10, 20, 32, 40, 50, 63]).tickSizeOuter(0));
-  svg.append("line").attr("class", "ref").attr("x1", x(32)).attr("x2", x(32)).attr("y1", T - 12).attr("y2", H - 30);
+  svg.append("line").attr("class", "ref").attr("x1", x(32)).attr("x2", x(32)).attr("y1", T - 12).attr("y2", H - 46);
   svg.append("text").attr("class", "label-2").attr("x", x(32) + 5).attr("y", T - 16).text("majority 32");
   rows.forEach((r, i) => {
     const y = T + i * rowH + 24;
@@ -672,5 +672,5 @@ $$("[data-sc]").forEach((b) => b.addEventListener("click", () => {
   });
   $("#robust-note").textContent = missing.length
     ? `Still running: ${missing.join("; ")}. Finished rounds appear here as soon as they complete.`
-    : "Each line is one independent round. With coarser vote data the range shrinks from about 230 to about 145 seats; a ±5% band changes it little. Round 3 at ±5% is understated: Maharashtra's map could not be optimised in that round (see results/robustness_s824.md).";
+    : "Each line is one independent round. With coarser vote data the range shrinks from about 230 to about 145 seats; a ±5% band changes it little (211 to 221 seats).";
 })();

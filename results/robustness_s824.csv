@@ -7,4 +7,4 @@ pc,"PC-level votes only, ±10% band",2,neutral map,461,382,441.0,467.0,528,433,3
 pc,"PC-level votes only, ±10% band",3,neutral map,459,379,443.0,466.0,530,440,383,311,147
 tol05,"AC-segment votes, ±5% band",1,neutral map moved into ±5%,460,380,,,561,466,350,281,211
 tol05,"AC-segment votes, ±5% band",2,neutral map moved into ±5%,451,372,,,556,461,342,274,214
-tol05,"AC-segment votes, ±5% band",3,neutral map moved into ±5%,449,367,,,543,453,352,283,191
+tol05,"AC-segment votes, ±5% band",3,neutral map moved into ±5%,454,369,,,558,462,337,272,221

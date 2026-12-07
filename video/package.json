@@ -1,0 +1,14 @@
+{
+  "name": "delimitation-video",
+  "private": true,
+  "type": "module",
+  "description": "Motion-graphics summary video, rendered frame by frame from the project's data",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "devDependencies": {
+    "d3": "^7.9.2",
+    "puppeteer-core": "^24.43.1",
+    "topojson-client": "^3.1.0"
+  }
+}

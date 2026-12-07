@@ -75,5 +75,11 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 68 | — | — | — | Site redesign by the owner (outside this log) published with the step-22 deploy | process log 23 |
 | 69 | — | — | — | Custom domain delimitation.devvrathans.com attached by the owner; checked at 16:11 (HTTP 200) | process log 23 |
 | 70 | 16:00 | 16:15 | ~15 min | Proofreading of site, README, conclusions and docs; corrections committed | process log 23 |
+| 71 | 16:20 | 16:40 | ~20 min | Maharashtra ±5% fixes tested: longer rebalancing (fails); fresh map + neutral optimiser (within all bounds) | process log 24 |
+| 72 | 16:35 | 16:38 | ~3 min | Summary video rendered (55.5 s, 60 fps) | `video/` |
+| 73 | 16:41:56 | 17:18 | 37 min | Maharashtra round-3 ±5% rerun; directions got different starts, set aside | `logs/11_robustness.log` |
+| 74 | 17:18:54 | 17:55:49 | 37 min | Final Maharashtra rerun with one shared start: best 46, worst 16; national round-3 ±5% range 221 | `logs/11_robustness.log` |
+| 75 | 17:20 | 17:50 | ~30 min | Labels re-centred, original soundtrack added, share card, assumptions section, West Bengal credit | process log 24 |
+| 76 | 17:56 | 18:05 | ~9 min | Results recombined; docs and site updated; deployed, committed and pushed | process log 24 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

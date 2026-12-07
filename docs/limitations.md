@@ -31,7 +31,11 @@ Read these before quoting any number from this project.
 
 ## Not done
 
-* Robustness to building-block size was not tested. Coarser votes and a ±5% band were tested (see the [README](../README.md) and [`results/robustness_s824.md`](../results/robustness_s824.md)), only at 824 seats.
+* **Whole assembly constituencies as building blocks** were not tested. A real commission builds Lok Sabha seats from whole assembly constituencies, so our smaller pieces give the line-drawer more freedom than a commission has, and the range may be **overstated** for that reason (while uniform votes within segments push the other way). This is the most important open check.
+* **Other building-block sizes** were not tested.
+* **Other alliance-pooling rules** (for example, every INDIA party as one bloc everywhere) were not tested.
+* **No independent recount script** exists yet: the published plans can be rescored with the project's own code (`scripts/06_score_plans.py`), but not with separate, minimal code.
+* Coarser votes and a ±5% band **were** tested, at 824 seats only (see the [README](../README.md) and [`results/robustness_s824.md`](../results/robustness_s824.md)).
 
 ## Reproducibility
 

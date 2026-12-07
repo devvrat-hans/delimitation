@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this simulation, its data or its maps, please cite it as below."
+title: "Same votes, different lines: simulating India's 2026 delimitation"
+abstract: >-
+  A transparent simulation of how much constituency boundaries alone can change
+  Lok Sabha seat outcomes under the Constitution (132nd Amendment) Bill, 2026
+  (543 to 824 seats), with 2024 votes held fixed. Blind neutral maps, best- and
+  worst-case gerrymanders for the NDA under the same rules, three independent
+  rounds, and robustness checks.
+authors:
+  - family-names: Hans
+    given-names: Devvrat
+date-released: 2026-12-07
+url: "https://delimitation.devvrathans.com"
+repository-code: "https://github.com/devvrat-hans/delimitation"
+license: MIT
+keywords:
+  - delimitation
+  - redistricting
+  - gerrymandering
+  - India
+  - Lok Sabha
+  - GerryChain

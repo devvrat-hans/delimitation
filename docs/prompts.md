@@ -101,3 +101,7 @@ While the robustness checks were running:
 > The redesign and all that is live. Update GitHub and make sure that everything is written correctly. This is a serious project; I don't want wrong wording or anything like that.
 
 (See [`process_log.md`](process_log.md), step 23.)
+
+> Fix everything which you feel needs to be fixed; make sure that the experiment is properly written, documented and attempted. This could become serious later on, so I don't want it to have any gaps. Once you are sure it is ready to publish, prepare a really good, modern, fast-paced motion-graphics video that clearly states the outcomes of the study, and give me a tweet to post with it.
+
+Follow-ups in the same session: save the video to Downloads; add good background music; centre the text inside the boxed labels; a warm-up tweet and the main tweet in lowercase, with the conclusions as ">" bullets and a Title Case heading using "Delimitation" and "Gerrymandering"; add an og:image to the website; "are you sure that we will be able to defend it logically if people cross-question it?"; mention all assumptions in the repo and on the website; credit the West Bengal simulation on the website and in the repo. (See [`process_log.md`](process_log.md), step 24.)
