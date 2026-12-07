@@ -43,7 +43,7 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 36 | 04:16 | 04:17:10 | ~1 min | Sub-agent result (19.5 min search): ECI Report 34 found; 2024 + 2019 segment CSVs downloaded | process log 10 |
 | 37 | 04:17 | 04:20:20 | ~3 min | Parse + checks (exact match with Report 33 for 8,356 party×PC pairs); votes per building block; 543/543 winners reproduced | `outputs/phase2_scored/check_*` |
 | 38 | 04:20:20 | 04:20:30 | ~10 s | Neutral maps + 6,000 ensemble maps scored with 2024 votes | `outputs/phase2_scored/` |
-| 39 | 04:20:39 | 04:24:20 | ~4 min | Gerrymander run 1 (2 workers) + West Bengal 2019 run (1 worker); **95.3 °C reading at 04:23:34**; WB run stopped, guard tightened | `logs/thermal_guard.log` |
+| 39 | 04:20:39 | 04:24:20 | ~4 min | Gerrymander run 1 (2 workers) + West Bengal 2019 run (1 worker); **6 readings ≥ 95 °C between 04:23:15 and 04:23:53 (peak 95.8 °C)**; WB run stopped, guard tightened | `logs/thermal_guard.log` |
 | 40 | 04:22:34 | — | — | Commit `e464819` pushed (phase-2 data and checks) | git log |
 | 41 | 04:22:45 | 04:22:58 | 13 s | Case studies: outlier tests of the actual maps; Assam AC population spread | `outputs/case_studies/` |
 | 42 | 04:24:29 | 06:15:23 | 1 h 50 min 54 s | **Gerrymander run 2** (1 worker, guard at 85 °C): all 430 remaining tasks | `logs/07_gerrymander_2024_run2.log` |

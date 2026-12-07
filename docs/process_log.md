@@ -163,12 +163,12 @@ All made **before any vote data was touched**:
 
 ### Step 12a — Temperature overshoot and the final one-worker setup (04:23 → 04:27)
 
-* **04:23:34 — the hottest SMC sensor read 95.3 °C**, above the owner's 95 °C limit. Three busy processes (2 main + 1 West Bengal worker) were running. The guard paused everything at that reading. The sensor is a hot spot that climbs from ~60 °C to ~90 °C within a second whenever several cores run at full speed, so a polling guard alone cannot hold it below 95 °C with three processes.
+* **04:23:15–04:23:53 — the guard logged 6 readings at or above 95 °C (peak 95.8 °C)**, above the owner's 95 °C limit. Three busy processes (2 main + 1 West Bengal worker) were running. The guard paused everything at that reading. The sensor is a hot spot that climbs from ~60 °C to ~90 °C within a second whenever several cores run at full speed, so a polling guard alone cannot hold it below 95 °C with three processes.
 * Response:
   * stopped the West Bengal run (finished task kept; to be resumed afterwards);
   * guard tightened to 0.5 s polling, pause at 85 °C, resume at 72 °C;
   * with 2 workers, peaks were still ~90 °C, so the main run restarted at 04:24:29 with **1 worker** (2 finished tasks kept).
-* With one worker the hottest reading peaks at 85–86 °C, and the guard pauses about 1 s in every 5–10 s. Throughput is similar to two workers paused half the time, with much lower peaks.
+* With one worker the hottest reading peaks at 85–86 °C, and the guard pauses about 1 s in every 5–10 s. From 04:24:30 to the end of the run the highest logged reading was 91.4 °C (2567 readings). Over the whole night: 2,761 readings logged, 1,290 pauses, and 6 readings ≥ 95 °C, all within 04:23:15–04:23:53. Throughput is similar to two workers paused half the time, with much lower peaks.
 
 ## Step 13 — Gerrymanders complete (04:24:29 → 06:20:10)
 
