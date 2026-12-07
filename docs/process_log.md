@@ -278,3 +278,16 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 
 * At 13:28:50 the hottest sensor read **93.9 °C** while the run was already paused. The temperature had jumped from 64 °C to 89.6 °C within two seconds of resuming, with other apps (Chrome, the window server) also busy.
 * To keep more margin below 95 °C, the guard was restarted at 13:29:05 to pause at **80 °C** and resume at **68 °C**. The run continues more slowly. The owner then said they would watch the temperature themselves; the guard keeps running as a safety net.
+
+## Step 22 — Robustness runs finished (13:32 → 15:09)
+
+* **13:32 — more workers.** At the owner's request the remaining runs were restarted on 6 workers, with the thermal guard stopped. The owner said they would watch the temperature. At 13:33 it went back to 2 workers because the laptop heated up too much. Finished tasks were kept at each restart.
+* **Maharashtra, round 3, ±5% band.** Both tasks failed: the neutral map could not be brought inside ±5% within the step limit ("MH: could not reach +/-5%").
+  * A vote-blind fallback was added: start from a fresh random ±5% map.
+  * The two tasks were rerun from 14:33 to 15:08.
+  * The fresh map is less compact than the shape limits allow (131 district splits against a bound of 93), so the optimiser could not accept any change. Maharashtra stayed at 31 NDA seats in both directions. Round 3 at ±5% is therefore understated; this is flagged everywhere it is reported.
+* **Results** (824 seats, NDA; rounds 1/2/3):
+  * PC-level votes: neutral 458/461/459, best 531/528/530, worst 381/386/383; range 150/142/147.
+  * ±5% band: neutral reference 460/451/449, best 561/556/543, worst 350/342/352; range 211/214/191 (round 3 understated).
+  * Main run, for comparison: range 227/233/236.
+* All 216 tasks of each version were combined with `scripts/07b_combine.py`; the table was written by `scripts/12_robustness_report.py`.

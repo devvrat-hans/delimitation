@@ -1,0 +1,10 @@
+variant,label,round,neutral_reference,neutral_NDA,neutral_BJP,ensemble_NDA_min,ensemble_NDA_max,best_NDA,best_BJP,worst_NDA,worst_BJP,spread_NDA
+main,"AC-segment votes, ±10% band (main run)",1,neutral map,460,381,436.0,470.0,561,463,334,269,227
+main,"AC-segment votes, ±10% band (main run)",2,neutral map,453,373,441.0,468.0,566,470,333,268,233
+main,"AC-segment votes, ±10% band (main run)",3,neutral map,458,376,443.0,468.0,564,465,328,261,236
+pc,"PC-level votes only, ±10% band",1,neutral map,458,380,447.0,467.0,531,441,381,308,150
+pc,"PC-level votes only, ±10% band",2,neutral map,461,382,441.0,467.0,528,433,386,307,142
+pc,"PC-level votes only, ±10% band",3,neutral map,459,379,443.0,466.0,530,440,383,311,147
+tol05,"AC-segment votes, ±5% band",1,neutral map moved into ±5%,460,380,,,561,466,350,281,211
+tol05,"AC-segment votes, ±5% band",2,neutral map moved into ±5%,451,372,,,556,461,342,274,214
+tol05,"AC-segment votes, ±5% band",3,neutral map moved into ±5%,449,367,,,543,453,352,283,191

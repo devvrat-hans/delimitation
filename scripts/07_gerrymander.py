@@ -80,9 +80,18 @@ def _run_task(task):
         # vote-blind: depends only on the plan, populations and a seed
         ctx.reselect = True
         rb = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "rebalance", TOL))
-        a0 = ctx.rebalance(a0, TOL, rb)
+        how = "neutral map rebalanced"
+        try:
+            a0 = ctx.rebalance(a0, TOL, rb)
+        except RuntimeError:
+            # fallback (still vote-blind): a fresh random plan drawn within +/-TOL
+            p0, _ = ctx.robust_initial_partition(
+                lambda t, i: seed_for(ROUND_SEEDS[rnd], scenario, code, "fresh", t, i), tols=(TOL,))
+            a0 = ctx.arr(p0)
+            how = "fresh random plan (rebalancing failed)"
+        ctx.tol = TOL
         tol = TOL
-        meta["rebalanced"] = dict(max_abs_dev=float(np.abs(ctx.pop_dev(a0)).max()),
+        meta["rebalanced"] = dict(start=how, max_abs_dev=float(np.abs(ctx.pop_dev(a0)).max()),
                                   cut_km=ctx.cut_km(a0), splits=ctx.admin_splits(a0))
     start = ctx.seats(a0)
     meta.update(tol=tol, start=start)

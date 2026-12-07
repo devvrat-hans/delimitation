@@ -58,8 +58,11 @@ Sources: [`results/replication_west_bengal.csv`](results/replication_west_bengal
 
 ## 5. Robustness checks
 
-* **Coarser vote data** (votes known only per Lok Sabha seat, spread by population): the neutral maps give the NDA 458 / 461 / 459 at 824 seats, against 460 / 453 / 458 with assembly-segment votes. The gerrymanders with this coarser data are being rerun now; the results will be added here.
-* **Tighter population band** (±5% instead of ±10%): the gerrymanders are being rerun; the results will be added here.
+All at 824 seats, three rounds each. Full table: [`results/robustness_s824.md`](results/robustness_s824.md).
+
+* **The range shrinks with coarser vote data but stays wide.** With votes known only per Lok Sabha seat (spread by population), the neutral maps barely change: 458 / 461 / 459, against 460 / 453 / 458. But the best case falls to 531 / 528 / 530 and the worst case rises to 381 / 386 / 383. The range shrinks from about 230 to 150 / 142 / 147 seats. It still runs from short of a majority (413) to well above it, but no longer reaches two-thirds (550). Finer vote data gives a line-drawer more room, so polling-booth data would likely widen the range beyond the main run.
+* **A tighter population band changes little.** With every constituency within ±5% instead of ±10%, the range is 211 / 214 seats in rounds 1 and 2 (best 561 / 556, worst 350 / 342). That is close to the main run's 227–236.
+* **Round 3 at ±5% is understated.** The round-3 ±5% figure is 191 (best 543, worst 352). In that round Maharashtra's neutral map could not be brought inside ±5%, so it started from a fresh random ±5% map. That map is less compact than the shape limits allow, so the optimiser could not change it, and Maharashtra (a 36-seat swing in the main run) stayed at 31 NDA seats in both directions.
 
 ## 6. What this study does not show
 

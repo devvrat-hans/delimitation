@@ -26,7 +26,7 @@ Same 2024 votes throughout (NDA 44.2%, INDIA 41.8%, BJP 36.9%). Numbers are roun
 * **At today's 543 seats the pattern is the same:** best case 374–376, worst case 213–218, neutral maps 286–311. The actual 2024 map's 293 is inside the neutral range, but 92% of neutral maps give the NDA more.
 * **The West Bengal simulation reported by PTI was reproduced:** BJP 34–36 seats (reported 36) and 16–17 (reported 17) out of 63, with 2019 votes.
 * **Real maps can look unusual without proving intent.** Assam's 2023 map and J&K's 2022 map favour the NDA more than 84% and 90% of neutral maps. But maps drawn in 2008 sit at the edges too, in both directions.
-* **Robustness:** coarser vote data gives almost the same neutral results (458 / 461 / 459). The gerrymander reruns with coarser votes and a ±5% population band are in progress.
+* **Robustness:** with votes known only per Lok Sabha seat, the range shrinks from ~230 to ~145 seats (best 528–531, worst 381–386), still from short of a majority to well above it. A tighter ±5% population band barely changes it (211–214 seats in rounds 1–2). The neutral results hardly move. Details: [`results/robustness_s824.md`](results/robustness_s824.md).
 * **Not a forecast.** Votes and alliances are held fixed, and the best and worst cases are what our optimiser found, so the true range is probably wider. The study takes no position on the bill or any party ([limitations](docs/limitations.md)).
 
 ---

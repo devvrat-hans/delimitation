@@ -69,5 +69,9 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 62 | 12:40:10 | 12:40:27 | 17 s | Owner switched the Wrangler login; deployed to **delimitation.devvrathans.com** and checked it live | process log 19 |
 | 63 | 12:41:07 | — | — | Commit `045df6f` pushed (Cloudflare hosting) | git log |
 | 64 | 12:42 | 12:44:57 | ~3 min | Moved to classic Cloudflare Pages: project created and deployed (delimitation-bso.pages.dev), old Worker deleted | process log 20 |
+| 65 | 13:29:05 | — | — | Thermal guard lowered to pause at 80 °C after a 93.9 °C reading | process log 21 |
+| 66 | 13:32 | 13:33 | ~1 min | Run restarted on 6 workers, then 2 (owner's request; guard stopped, owner watches temperature) | process log 22 |
+| 67 | 13:01:53 | 14:33:29 | 1 h 32 min | Rounds 2–3 of both robustness versions finished (except two Maharashtra tasks) | `logs/11_robustness.log` |
+| 68 | 14:33 | 15:08:41 | 35 min | Maharashtra round-3 ±5% tasks rerun with a fresh ±5% start | process log 22 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

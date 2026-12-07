@@ -11,9 +11,9 @@ PY="$(pwd)/.venv/bin/python"
 B=${BURSTS:-60}
 for r in 1 2 3; do
   echo "=== $(date '+%F %T') round $r: PC-level votes"
-  SCEN=s824 ROUNDS=$r WORKERS=1 nice -n 10 "$PY" -W ignore "$(pwd)/scripts/07_gerrymander.py" "$B" 2024pc
+  SCEN=s824 ROUNDS=$r WORKERS=${WORKERS:-1} nice -n 10 "$PY" -W ignore "$(pwd)/scripts/07_gerrymander.py" "$B" 2024pc
   echo "=== $(date '+%F %T') round $r: +/-5% population band"
-  SCEN=s824 ROUNDS=$r TOL=0.05 WORKERS=1 nice -n 10 "$PY" -W ignore "$(pwd)/scripts/07_gerrymander.py" "$B" 2024
+  SCEN=s824 ROUNDS=$r TOL=0.05 WORKERS=${WORKERS:-1} nice -n 10 "$PY" -W ignore "$(pwd)/scripts/07_gerrymander.py" "$B" 2024
 done
 echo "=== $(date '+%F %T') combine"
 SCEN=s824 "$PY" "$(pwd)/scripts/07b_combine.py" 2024pc

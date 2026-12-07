@@ -31,7 +31,7 @@ Read these before quoting any number from this project.
 
 ## Not done
 
-* The gerrymander runs were not repeated with PC-level votes (votes spread evenly within each Lok Sabha seat), nor with alternative population bands or building-block sizes. These would be natural robustness checks. Only the neutral-map scoring was repeated with PC-level votes, and it gave nearly identical totals.
+* Robustness to building-block size was not tested. Coarser votes and a ±5% band were tested (see the [README](../README.md) and [`results/robustness_s824.md`](../results/robustness_s824.md)), only at 824 seats.
 
 ## Reproducibility
 

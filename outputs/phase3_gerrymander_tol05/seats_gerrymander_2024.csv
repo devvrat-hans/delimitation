@@ -1,0 +1,919 @@
+plan,scenario,round,code,comp,seats
+best,s824,1,AP,NDA,38
+best,s824,1,AP,YSRCP,0
+best,s824,1,AP,INDIA:INC+CPI(M)+CPI,0
+best,s824,1,AP,BJP (credited),7
+worst,s824,1,AP,NDA,31
+worst,s824,1,AP,YSRCP,7
+worst,s824,1,AP,INDIA:INC+CPI(M)+CPI,0
+worst,s824,1,AP,BJP (credited),6
+best,s824,1,AR,NDA,3
+best,s824,1,AR,INDIA,0
+best,s824,1,AR,IND:TECHI RANA,0
+best,s824,1,AR,GNASURKP,0
+best,s824,1,AR,IND:TAMAT GAMOH,0
+best,s824,1,AR,BJP (credited),3
+worst,s824,1,AR,NDA,2
+worst,s824,1,AR,INDIA,1
+worst,s824,1,AR,IND:TECHI RANA,0
+worst,s824,1,AR,GNASURKP,0
+worst,s824,1,AR,IND:TAMAT GAMOH,0
+worst,s824,1,AR,BJP (credited),2
+best,s824,1,AS,NDA,19
+best,s824,1,AS,INDIA:INC+ASMJTYP,2
+best,s824,1,AS,BOPF,0
+best,s824,1,AS,AIUDF,0
+best,s824,1,AS,BJP (credited),16
+worst,s824,1,AS,NDA,10
+worst,s824,1,AS,INDIA:INC+ASMJTYP,11
+worst,s824,1,AS,BOPF,0
+worst,s824,1,AS,AIUDF,0
+worst,s824,1,AS,BJP (credited),9
+best,s824,1,BR,NDA,54
+best,s824,1,BR,INDIA:RJD+INC+CPI(ML)(L),6
+best,s824,1,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,0
+best,s824,1,BR,BJP (credited),20
+worst,s824,1,BR,NDA,42
+worst,s824,1,BR,INDIA:RJD+INC+CPI(ML)(L),17
+worst,s824,1,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,1
+worst,s824,1,BR,BJP (credited),12
+best,s824,1,GA,NDA,3
+best,s824,1,GA,INDIA,0
+best,s824,1,GA,RVLTGONP,0
+best,s824,1,GA,BJP (credited),3
+worst,s824,1,GA,NDA,2
+worst,s824,1,GA,INDIA,1
+worst,s824,1,GA,RVLTGONP,0
+worst,s824,1,GA,BJP (credited),2
+best,s824,1,GJ,NDA,39
+best,s824,1,GJ,INDIA:INC+AAAP,0
+best,s824,1,GJ,BJP (credited),39
+worst,s824,1,GJ,NDA,33
+worst,s824,1,GJ,INDIA:INC+AAAP,6
+worst,s824,1,GJ,BJP (credited),33
+best,s824,1,HR,NDA,11
+best,s824,1,HR,INDIA:INC+AAAP,4
+best,s824,1,HR,BJP (credited),11
+worst,s824,1,HR,NDA,4
+worst,s824,1,HR,INDIA:INC+AAAP,11
+worst,s824,1,HR,BJP (credited),4
+best,s824,1,HP,NDA,6
+best,s824,1,HP,INDIA,0
+best,s824,1,HP,BJP (credited),6
+worst,s824,1,HP,NDA,5
+worst,s824,1,HP,INDIA,1
+worst,s824,1,HP,BJP (credited),5
+best,s824,1,KA,NDA,37
+best,s824,1,KA,INDIA:INC,5
+best,s824,1,KA,BJP (credited),34
+worst,s824,1,KA,NDA,21
+worst,s824,1,KA,INDIA:INC,21
+worst,s824,1,KA,BJP (credited),18
+best,s824,1,KL,NDA,3
+best,s824,1,KL,UDF,26
+best,s824,1,KL,LDF,1
+best,s824,1,KL,BJP (credited),3
+worst,s824,1,KL,NDA,0
+worst,s824,1,KL,UDF,28
+worst,s824,1,KL,LDF,2
+worst,s824,1,KL,BJP (credited),0
+best,s824,1,MP,NDA,44
+best,s824,1,MP,INDIA:INC+AIFB,0
+best,s824,1,MP,BSP,0
+best,s824,1,MP,BJP (credited),44
+worst,s824,1,MP,NDA,42
+worst,s824,1,MP,INDIA:INC+AIFB,2
+worst,s824,1,MP,BSP,0
+worst,s824,1,MP,BJP (credited),42
+best,s824,1,MH,NDA,48
+best,s824,1,MH,INDIA:INC+SHSUBT+NCPSP,24
+best,s824,1,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,0
+best,s824,1,MH,BJP (credited),32
+worst,s824,1,MH,NDA,16
+worst,s824,1,MH,INDIA:INC+SHSUBT+NCPSP,55
+worst,s824,1,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,1
+worst,s824,1,MH,BJP (credited),11
+best,s824,1,MN,NDA,2
+best,s824,1,MN,INDIA,1
+best,s824,1,MN,RPPRINAT,0
+best,s824,1,MN,IND:S KHO JOHN,0
+best,s824,1,MN,BJP (credited),1
+worst,s824,1,MN,NDA,0
+worst,s824,1,MN,INDIA,3
+worst,s824,1,MN,RPPRINAT,0
+worst,s824,1,MN,IND:S KHO JOHN,0
+worst,s824,1,MN,BJP (credited),0
+best,s824,1,ML,NDA,0
+best,s824,1,ML,INDIA:INC,2
+best,s824,1,ML,VOTPP,1
+best,s824,1,ML,BJP (credited),0
+worst,s824,1,ML,NDA,0
+worst,s824,1,ML,INDIA:INC,1
+worst,s824,1,ML,VOTPP,2
+worst,s824,1,ML,BJP (credited),0
+best,s824,1,MZ,NDA,0
+best,s824,1,MZ,ZPM,2
+best,s824,1,MZ,MNF,0
+best,s824,1,MZ,INDIA,0
+best,s824,1,MZ,BJP (credited),0
+worst,s824,1,MZ,NDA,0
+worst,s824,1,MZ,ZPM,2
+worst,s824,1,MZ,MNF,0
+worst,s824,1,MZ,INDIA,0
+worst,s824,1,MZ,BJP (credited),0
+best,s824,1,NL,NDA,1
+best,s824,1,NL,INDIA,1
+best,s824,1,NL,BJP (credited),0
+worst,s824,1,NL,NDA,0
+worst,s824,1,NL,INDIA,2
+worst,s824,1,NL,BJP (credited),0
+best,s824,1,OD,NDA,31
+best,s824,1,OD,BJD,0
+best,s824,1,OD,INDIA:INC+JMM,1
+best,s824,1,OD,BJP (credited),31
+worst,s824,1,OD,NDA,24
+worst,s824,1,OD,BJD,5
+worst,s824,1,OD,INDIA:INC+JMM,3
+worst,s824,1,OD,BJP (credited),24
+best,s824,1,PB,NDA,5
+best,s824,1,PB,INDIA:INC,7
+best,s824,1,PB,INDIA:AAAP,6
+best,s824,1,PB,SAD,1
+best,s824,1,PB,SAD(M),0
+best,s824,1,PB,IND:AMRITPAL SINGH,1
+best,s824,1,PB,IND:SARABJEET SINGH KHALSA,0
+best,s824,1,PB,BJP (credited),5
+worst,s824,1,PB,NDA,0
+worst,s824,1,PB,INDIA:INC,11
+worst,s824,1,PB,INDIA:AAAP,5
+worst,s824,1,PB,SAD,2
+worst,s824,1,PB,SAD(M),0
+worst,s824,1,PB,IND:AMRITPAL SINGH,1
+worst,s824,1,PB,IND:SARABJEET SINGH KHALSA,1
+worst,s824,1,PB,BJP (credited),0
+best,s824,1,RJ,NDA,28
+best,s824,1,RJ,INDIA:INC+CPI(M)+RLTP,9
+best,s824,1,RJ,INDIA:BHRTADVSIP,1
+best,s824,1,RJ,BJP (credited),28
+worst,s824,1,RJ,NDA,15
+worst,s824,1,RJ,INDIA:INC+CPI(M)+RLTP,21
+worst,s824,1,RJ,INDIA:BHRTADVSIP,2
+worst,s824,1,RJ,BJP (credited),15
+best,s824,1,SK,NDA,2
+best,s824,1,SK,CAPS,0
+best,s824,1,SK,SDF,0
+best,s824,1,SK,IND:LATEN TSHERING SHERPA,0
+best,s824,1,SK,NDA-sep:BJP,0
+best,s824,1,SK,BJP (credited),0
+worst,s824,1,SK,NDA,2
+worst,s824,1,SK,CAPS,0
+worst,s824,1,SK,SDF,0
+worst,s824,1,SK,IND:LATEN TSHERING SHERPA,0
+worst,s824,1,SK,NDA-sep:BJP,0
+worst,s824,1,SK,BJP (credited),0
+best,s824,1,TN,NDA,1
+best,s824,1,TN,INDIA,57
+best,s824,1,TN,ADMK+,1
+best,s824,1,TN,NTK,0
+best,s824,1,TN,BJP (credited),0
+worst,s824,1,TN,NDA,0
+worst,s824,1,TN,INDIA,58
+worst,s824,1,TN,ADMK+,1
+worst,s824,1,TN,NTK,0
+worst,s824,1,TN,BJP (credited),0
+best,s824,1,TR,NDA,3
+best,s824,1,TR,INDIA,0
+best,s824,1,TR,BJP (credited),3
+worst,s824,1,TR,NDA,3
+worst,s824,1,TR,INDIA,0
+worst,s824,1,TR,BJP (credited),3
+best,s824,1,UP,NDA,77
+best,s824,1,UP,INDIA:SP+INC+AITC,43
+best,s824,1,UP,BSP,0
+best,s824,1,UP,ASPKR,0
+best,s824,1,UP,BJP (credited),74
+worst,s824,1,UP,NDA,38
+worst,s824,1,UP,INDIA:SP+INC+AITC,81
+worst,s824,1,UP,BSP,0
+worst,s824,1,UP,ASPKR,1
+worst,s824,1,UP,BJP (credited),36
+best,s824,1,WB,NDA,26
+best,s824,1,WB,INDIA:AITC,36
+best,s824,1,WB,INDIA:CPI(M)+INC+RSP,1
+best,s824,1,WB,BJP (credited),26
+worst,s824,1,WB,NDA,9
+worst,s824,1,WB,INDIA:AITC,52
+worst,s824,1,WB,INDIA:CPI(M)+INC+RSP,2
+worst,s824,1,WB,BJP (credited),9
+best,s824,1,CT,NDA,17
+best,s824,1,CT,INDIA:INC,0
+best,s824,1,CT,BJP (credited),17
+worst,s824,1,CT,NDA,12
+worst,s824,1,CT,INDIA:INC,5
+worst,s824,1,CT,BJP (credited),12
+best,s824,1,JH,NDA,18
+best,s824,1,JH,INDIA:INC+JMM+RJD,3
+best,s824,1,JH,BJP (credited),18
+worst,s824,1,JH,NDA,12
+worst,s824,1,JH,INDIA:INC+JMM+RJD,9
+worst,s824,1,JH,BJP (credited),11
+best,s824,1,UK,NDA,8
+best,s824,1,UK,INDIA,0
+best,s824,1,UK,IND:BOBY PANWAR,0
+best,s824,1,UK,BJP (credited),8
+worst,s824,1,UK,NDA,7
+worst,s824,1,UK,INDIA,1
+worst,s824,1,UK,IND:BOBY PANWAR,0
+worst,s824,1,UK,BJP (credited),7
+best,s824,1,TG,NDA,18
+best,s824,1,TG,INDIA:INC,8
+best,s824,1,TG,BHRS,0
+best,s824,1,TG,AIMIM,0
+best,s824,1,TG,BJP (credited),18
+worst,s824,1,TG,NDA,6
+worst,s824,1,TG,INDIA:INC,18
+worst,s824,1,TG,BHRS,1
+worst,s824,1,TG,AIMIM,1
+worst,s824,1,TG,BJP (credited),6
+best,s824,1,AN,NDA,2
+best,s824,1,AN,INDIA:INC,0
+best,s824,1,AN,ANDC,0
+best,s824,1,AN,BJP (credited),2
+worst,s824,1,AN,NDA,2
+worst,s824,1,AN,INDIA:INC,0
+worst,s824,1,AN,ANDC,0
+worst,s824,1,AN,BJP (credited),2
+best,s824,1,CH,NDA,0
+best,s824,1,CH,INDIA,2
+best,s824,1,CH,BJP (credited),0
+worst,s824,1,CH,NDA,0
+worst,s824,1,CH,INDIA,2
+worst,s824,1,CH,BJP (credited),0
+best,s824,1,DH,NDA,3
+best,s824,1,DH,INDIA:INC,0
+best,s824,1,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+best,s824,1,DH,INDIA:BHRTADVSIP,0
+best,s824,1,DH,BJP (credited),3
+worst,s824,1,DH,NDA,3
+worst,s824,1,DH,INDIA:INC,0
+worst,s824,1,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+worst,s824,1,DH,INDIA:BHRTADVSIP,0
+worst,s824,1,DH,BJP (credited),3
+best,s824,1,DL,NDA,11
+best,s824,1,DL,INDIA:AAAP+INC,0
+best,s824,1,DL,BJP (credited),11
+worst,s824,1,DL,NDA,8
+worst,s824,1,DL,INDIA:AAAP+INC,3
+worst,s824,1,DL,BJP (credited),8
+best,s824,1,LD,NDA,0
+best,s824,1,LD,INDIA:INC,2
+best,s824,1,LD,INDIA:NCPSP,0
+best,s824,1,LD,BJP (credited),0
+worst,s824,1,LD,NDA,0
+worst,s824,1,LD,INDIA:INC,2
+worst,s824,1,LD,INDIA:NCPSP,0
+worst,s824,1,LD,BJP (credited),0
+best,s824,1,PY,NDA,0
+best,s824,1,PY,INDIA,2
+best,s824,1,PY,NTK,0
+best,s824,1,PY,ADMK+,0
+best,s824,1,PY,BJP (credited),0
+worst,s824,1,PY,NDA,0
+worst,s824,1,PY,INDIA,2
+worst,s824,1,PY,NTK,0
+worst,s824,1,PY,ADMK+,0
+worst,s824,1,PY,BJP (credited),0
+best,s824,1,JK,NDA,3
+best,s824,1,JK,INDIA:JKN+INC,4
+best,s824,1,JK,IND:ABDUL RASHID SHEIKH,1
+best,s824,1,JK,JKPDP,0
+best,s824,1,JK,JAKAP,0
+best,s824,1,JK,JPC,0
+best,s824,1,JK,BJP (credited),3
+worst,s824,1,JK,NDA,1
+worst,s824,1,JK,INDIA:JKN+INC,6
+worst,s824,1,JK,IND:ABDUL RASHID SHEIKH,1
+worst,s824,1,JK,JKPDP,0
+worst,s824,1,JK,JAKAP,0
+worst,s824,1,JK,JPC,0
+worst,s824,1,JK,BJP (credited),1
+best,s824,1,LA,NDA,0
+best,s824,1,LA,IND:MOHMAD HANEEFA,2
+best,s824,1,LA,INDIA,0
+best,s824,1,LA,BJP (credited),0
+worst,s824,1,LA,NDA,0
+worst,s824,1,LA,IND:MOHMAD HANEEFA,2
+worst,s824,1,LA,INDIA,0
+worst,s824,1,LA,BJP (credited),0
+best,s824,2,AP,NDA,37
+best,s824,2,AP,YSRCP,1
+best,s824,2,AP,INDIA:INC+CPI(M)+CPI,0
+best,s824,2,AP,BJP (credited),5
+worst,s824,2,AP,NDA,31
+worst,s824,2,AP,YSRCP,7
+worst,s824,2,AP,INDIA:INC+CPI(M)+CPI,0
+worst,s824,2,AP,BJP (credited),5
+best,s824,2,AR,NDA,3
+best,s824,2,AR,INDIA,0
+best,s824,2,AR,IND:TECHI RANA,0
+best,s824,2,AR,GNASURKP,0
+best,s824,2,AR,IND:TAMAT GAMOH,0
+best,s824,2,AR,BJP (credited),3
+worst,s824,2,AR,NDA,2
+worst,s824,2,AR,INDIA,1
+worst,s824,2,AR,IND:TECHI RANA,0
+worst,s824,2,AR,GNASURKP,0
+worst,s824,2,AR,IND:TAMAT GAMOH,0
+worst,s824,2,AR,BJP (credited),2
+best,s824,2,AS,NDA,18
+best,s824,2,AS,INDIA:INC+ASMJTYP,3
+best,s824,2,AS,BOPF,0
+best,s824,2,AS,AIUDF,0
+best,s824,2,AS,BJP (credited),15
+worst,s824,2,AS,NDA,10
+worst,s824,2,AS,INDIA:INC+ASMJTYP,11
+worst,s824,2,AS,BOPF,0
+worst,s824,2,AS,AIUDF,0
+worst,s824,2,AS,BJP (credited),9
+best,s824,2,BR,NDA,54
+best,s824,2,BR,INDIA:RJD+INC+CPI(ML)(L),6
+best,s824,2,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,0
+best,s824,2,BR,BJP (credited),21
+worst,s824,2,BR,NDA,42
+worst,s824,2,BR,INDIA:RJD+INC+CPI(ML)(L),17
+worst,s824,2,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,1
+worst,s824,2,BR,BJP (credited),15
+best,s824,2,GA,NDA,3
+best,s824,2,GA,INDIA,0
+best,s824,2,GA,RVLTGONP,0
+best,s824,2,GA,BJP (credited),3
+worst,s824,2,GA,NDA,2
+worst,s824,2,GA,INDIA,1
+worst,s824,2,GA,RVLTGONP,0
+worst,s824,2,GA,BJP (credited),2
+best,s824,2,GJ,NDA,39
+best,s824,2,GJ,INDIA:INC+AAAP,0
+best,s824,2,GJ,BJP (credited),39
+worst,s824,2,GJ,NDA,34
+worst,s824,2,GJ,INDIA:INC+AAAP,5
+worst,s824,2,GJ,BJP (credited),34
+best,s824,2,HR,NDA,11
+best,s824,2,HR,INDIA:INC+AAAP,4
+best,s824,2,HR,BJP (credited),11
+worst,s824,2,HR,NDA,4
+worst,s824,2,HR,INDIA:INC+AAAP,11
+worst,s824,2,HR,BJP (credited),4
+best,s824,2,HP,NDA,6
+best,s824,2,HP,INDIA,0
+best,s824,2,HP,BJP (credited),6
+worst,s824,2,HP,NDA,5
+worst,s824,2,HP,INDIA,1
+worst,s824,2,HP,BJP (credited),5
+best,s824,2,KA,NDA,37
+best,s824,2,KA,INDIA:INC,5
+best,s824,2,KA,BJP (credited),34
+worst,s824,2,KA,NDA,21
+worst,s824,2,KA,INDIA:INC,21
+worst,s824,2,KA,BJP (credited),19
+best,s824,2,KL,NDA,3
+best,s824,2,KL,UDF,24
+best,s824,2,KL,LDF,3
+best,s824,2,KL,BJP (credited),3
+worst,s824,2,KL,NDA,0
+worst,s824,2,KL,UDF,28
+worst,s824,2,KL,LDF,2
+worst,s824,2,KL,BJP (credited),0
+best,s824,2,MP,NDA,44
+best,s824,2,MP,INDIA:INC+AIFB,0
+best,s824,2,MP,BSP,0
+best,s824,2,MP,BJP (credited),44
+worst,s824,2,MP,NDA,41
+worst,s824,2,MP,INDIA:INC+AIFB,3
+worst,s824,2,MP,BSP,0
+worst,s824,2,MP,BJP (credited),41
+best,s824,2,MH,NDA,46
+best,s824,2,MH,INDIA:INC+SHSUBT+NCPSP,26
+best,s824,2,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,0
+best,s824,2,MH,BJP (credited),30
+worst,s824,2,MH,NDA,15
+worst,s824,2,MH,INDIA:INC+SHSUBT+NCPSP,56
+worst,s824,2,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,1
+worst,s824,2,MH,BJP (credited),8
+best,s824,2,MN,NDA,2
+best,s824,2,MN,INDIA,1
+best,s824,2,MN,RPPRINAT,0
+best,s824,2,MN,IND:S KHO JOHN,0
+best,s824,2,MN,BJP (credited),1
+worst,s824,2,MN,NDA,0
+worst,s824,2,MN,INDIA,3
+worst,s824,2,MN,RPPRINAT,0
+worst,s824,2,MN,IND:S KHO JOHN,0
+worst,s824,2,MN,BJP (credited),0
+best,s824,2,ML,NDA,0
+best,s824,2,ML,INDIA:INC,2
+best,s824,2,ML,VOTPP,1
+best,s824,2,ML,BJP (credited),0
+worst,s824,2,ML,NDA,0
+worst,s824,2,ML,INDIA:INC,1
+worst,s824,2,ML,VOTPP,2
+worst,s824,2,ML,BJP (credited),0
+best,s824,2,MZ,NDA,0
+best,s824,2,MZ,ZPM,2
+best,s824,2,MZ,MNF,0
+best,s824,2,MZ,INDIA,0
+best,s824,2,MZ,BJP (credited),0
+worst,s824,2,MZ,NDA,0
+worst,s824,2,MZ,ZPM,2
+worst,s824,2,MZ,MNF,0
+worst,s824,2,MZ,INDIA,0
+worst,s824,2,MZ,BJP (credited),0
+best,s824,2,NL,NDA,1
+best,s824,2,NL,INDIA,1
+best,s824,2,NL,BJP (credited),0
+worst,s824,2,NL,NDA,0
+worst,s824,2,NL,INDIA,2
+worst,s824,2,NL,BJP (credited),0
+best,s824,2,OD,NDA,31
+best,s824,2,OD,BJD,0
+best,s824,2,OD,INDIA:INC+JMM,1
+best,s824,2,OD,BJP (credited),31
+worst,s824,2,OD,NDA,23
+worst,s824,2,OD,BJD,6
+worst,s824,2,OD,INDIA:INC+JMM,3
+worst,s824,2,OD,BJP (credited),23
+best,s824,2,PB,NDA,5
+best,s824,2,PB,INDIA:INC,6
+best,s824,2,PB,INDIA:AAAP,8
+best,s824,2,PB,SAD,1
+best,s824,2,PB,SAD(M),0
+best,s824,2,PB,IND:AMRITPAL SINGH,0
+best,s824,2,PB,IND:SARABJEET SINGH KHALSA,0
+best,s824,2,PB,BJP (credited),5
+worst,s824,2,PB,NDA,0
+worst,s824,2,PB,INDIA:INC,10
+worst,s824,2,PB,INDIA:AAAP,8
+worst,s824,2,PB,SAD,1
+worst,s824,2,PB,SAD(M),0
+worst,s824,2,PB,IND:AMRITPAL SINGH,1
+worst,s824,2,PB,IND:SARABJEET SINGH KHALSA,0
+worst,s824,2,PB,BJP (credited),0
+best,s824,2,RJ,NDA,29
+best,s824,2,RJ,INDIA:INC+CPI(M)+RLTP,9
+best,s824,2,RJ,INDIA:BHRTADVSIP,0
+best,s824,2,RJ,BJP (credited),29
+worst,s824,2,RJ,NDA,14
+worst,s824,2,RJ,INDIA:INC+CPI(M)+RLTP,22
+worst,s824,2,RJ,INDIA:BHRTADVSIP,2
+worst,s824,2,RJ,BJP (credited),14
+best,s824,2,SK,NDA,2
+best,s824,2,SK,CAPS,0
+best,s824,2,SK,SDF,0
+best,s824,2,SK,IND:LATEN TSHERING SHERPA,0
+best,s824,2,SK,NDA-sep:BJP,0
+best,s824,2,SK,BJP (credited),0
+worst,s824,2,SK,NDA,2
+worst,s824,2,SK,CAPS,0
+worst,s824,2,SK,SDF,0
+worst,s824,2,SK,IND:LATEN TSHERING SHERPA,0
+worst,s824,2,SK,NDA-sep:BJP,0
+worst,s824,2,SK,BJP (credited),0
+best,s824,2,TN,NDA,1
+best,s824,2,TN,INDIA,57
+best,s824,2,TN,ADMK+,1
+best,s824,2,TN,NTK,0
+best,s824,2,TN,BJP (credited),0
+worst,s824,2,TN,NDA,0
+worst,s824,2,TN,INDIA,58
+worst,s824,2,TN,ADMK+,1
+worst,s824,2,TN,NTK,0
+worst,s824,2,TN,BJP (credited),0
+best,s824,2,TR,NDA,3
+best,s824,2,TR,INDIA,0
+best,s824,2,TR,BJP (credited),3
+worst,s824,2,TR,NDA,3
+worst,s824,2,TR,INDIA,0
+worst,s824,2,TR,BJP (credited),3
+best,s824,2,UP,NDA,75
+best,s824,2,UP,INDIA:SP+INC+AITC,45
+best,s824,2,UP,BSP,0
+best,s824,2,UP,ASPKR,0
+best,s824,2,UP,BJP (credited),72
+worst,s824,2,UP,NDA,34
+worst,s824,2,UP,INDIA:SP+INC+AITC,85
+worst,s824,2,UP,BSP,0
+worst,s824,2,UP,ASPKR,1
+worst,s824,2,UP,BJP (credited),32
+best,s824,2,WB,NDA,27
+best,s824,2,WB,INDIA:AITC,35
+best,s824,2,WB,INDIA:CPI(M)+INC+RSP,1
+best,s824,2,WB,BJP (credited),27
+worst,s824,2,WB,NDA,9
+worst,s824,2,WB,INDIA:AITC,52
+worst,s824,2,WB,INDIA:CPI(M)+INC+RSP,2
+worst,s824,2,WB,BJP (credited),9
+best,s824,2,CT,NDA,17
+best,s824,2,CT,INDIA:INC,0
+best,s824,2,CT,BJP (credited),17
+worst,s824,2,CT,NDA,11
+worst,s824,2,CT,INDIA:INC,6
+worst,s824,2,CT,BJP (credited),11
+best,s824,2,JH,NDA,18
+best,s824,2,JH,INDIA:INC+JMM+RJD,3
+best,s824,2,JH,BJP (credited),18
+worst,s824,2,JH,NDA,12
+worst,s824,2,JH,INDIA:INC+JMM+RJD,9
+worst,s824,2,JH,BJP (credited),11
+best,s824,2,UK,NDA,8
+best,s824,2,UK,INDIA,0
+best,s824,2,UK,IND:BOBY PANWAR,0
+best,s824,2,UK,BJP (credited),8
+worst,s824,2,UK,NDA,7
+worst,s824,2,UK,INDIA,1
+worst,s824,2,UK,IND:BOBY PANWAR,0
+worst,s824,2,UK,BJP (credited),7
+best,s824,2,TG,NDA,17
+best,s824,2,TG,INDIA:INC,9
+best,s824,2,TG,BHRS,0
+best,s824,2,TG,AIMIM,0
+best,s824,2,TG,BJP (credited),17
+worst,s824,2,TG,NDA,7
+worst,s824,2,TG,INDIA:INC,17
+worst,s824,2,TG,BHRS,1
+worst,s824,2,TG,AIMIM,1
+worst,s824,2,TG,BJP (credited),7
+best,s824,2,AN,NDA,2
+best,s824,2,AN,INDIA:INC,0
+best,s824,2,AN,ANDC,0
+best,s824,2,AN,BJP (credited),2
+worst,s824,2,AN,NDA,2
+worst,s824,2,AN,INDIA:INC,0
+worst,s824,2,AN,ANDC,0
+worst,s824,2,AN,BJP (credited),2
+best,s824,2,CH,NDA,0
+best,s824,2,CH,INDIA,2
+best,s824,2,CH,BJP (credited),0
+worst,s824,2,CH,NDA,0
+worst,s824,2,CH,INDIA,2
+worst,s824,2,CH,BJP (credited),0
+best,s824,2,DH,NDA,3
+best,s824,2,DH,INDIA:INC,0
+best,s824,2,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+best,s824,2,DH,INDIA:BHRTADVSIP,0
+best,s824,2,DH,BJP (credited),3
+worst,s824,2,DH,NDA,3
+worst,s824,2,DH,INDIA:INC,0
+worst,s824,2,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+worst,s824,2,DH,INDIA:BHRTADVSIP,0
+worst,s824,2,DH,BJP (credited),3
+best,s824,2,DL,NDA,11
+best,s824,2,DL,INDIA:AAAP+INC,0
+best,s824,2,DL,BJP (credited),11
+worst,s824,2,DL,NDA,7
+worst,s824,2,DL,INDIA:AAAP+INC,4
+worst,s824,2,DL,BJP (credited),7
+best,s824,2,LD,NDA,0
+best,s824,2,LD,INDIA:INC,2
+best,s824,2,LD,INDIA:NCPSP,0
+best,s824,2,LD,BJP (credited),0
+worst,s824,2,LD,NDA,0
+worst,s824,2,LD,INDIA:INC,2
+worst,s824,2,LD,INDIA:NCPSP,0
+worst,s824,2,LD,BJP (credited),0
+best,s824,2,PY,NDA,0
+best,s824,2,PY,INDIA,2
+best,s824,2,PY,NTK,0
+best,s824,2,PY,ADMK+,0
+best,s824,2,PY,BJP (credited),0
+worst,s824,2,PY,NDA,0
+worst,s824,2,PY,INDIA,2
+worst,s824,2,PY,NTK,0
+worst,s824,2,PY,ADMK+,0
+worst,s824,2,PY,BJP (credited),0
+best,s824,2,JK,NDA,3
+best,s824,2,JK,INDIA:JKN+INC,4
+best,s824,2,JK,IND:ABDUL RASHID SHEIKH,1
+best,s824,2,JK,JKPDP,0
+best,s824,2,JK,JAKAP,0
+best,s824,2,JK,JPC,0
+best,s824,2,JK,BJP (credited),3
+worst,s824,2,JK,NDA,1
+worst,s824,2,JK,INDIA:JKN+INC,6
+worst,s824,2,JK,IND:ABDUL RASHID SHEIKH,1
+worst,s824,2,JK,JKPDP,0
+worst,s824,2,JK,JAKAP,0
+worst,s824,2,JK,JPC,0
+worst,s824,2,JK,BJP (credited),1
+best,s824,2,LA,NDA,0
+best,s824,2,LA,IND:MOHMAD HANEEFA,2
+best,s824,2,LA,INDIA,0
+best,s824,2,LA,BJP (credited),0
+worst,s824,2,LA,NDA,0
+worst,s824,2,LA,IND:MOHMAD HANEEFA,2
+worst,s824,2,LA,INDIA,0
+worst,s824,2,LA,BJP (credited),0
+best,s824,3,AP,NDA,38
+best,s824,3,AP,YSRCP,0
+best,s824,3,AP,INDIA:INC+CPI(M)+CPI,0
+best,s824,3,AP,BJP (credited),7
+worst,s824,3,AP,NDA,30
+worst,s824,3,AP,YSRCP,8
+worst,s824,3,AP,INDIA:INC+CPI(M)+CPI,0
+worst,s824,3,AP,BJP (credited),4
+best,s824,3,AR,NDA,3
+best,s824,3,AR,INDIA,0
+best,s824,3,AR,IND:TECHI RANA,0
+best,s824,3,AR,GNASURKP,0
+best,s824,3,AR,IND:TAMAT GAMOH,0
+best,s824,3,AR,BJP (credited),3
+worst,s824,3,AR,NDA,2
+worst,s824,3,AR,INDIA,1
+worst,s824,3,AR,IND:TECHI RANA,0
+worst,s824,3,AR,GNASURKP,0
+worst,s824,3,AR,IND:TAMAT GAMOH,0
+worst,s824,3,AR,BJP (credited),2
+best,s824,3,AS,NDA,18
+best,s824,3,AS,INDIA:INC+ASMJTYP,3
+best,s824,3,AS,BOPF,0
+best,s824,3,AS,AIUDF,0
+best,s824,3,AS,BJP (credited),15
+worst,s824,3,AS,NDA,10
+worst,s824,3,AS,INDIA:INC+ASMJTYP,11
+worst,s824,3,AS,BOPF,0
+worst,s824,3,AS,AIUDF,0
+worst,s824,3,AS,BJP (credited),9
+best,s824,3,BR,NDA,54
+best,s824,3,BR,INDIA:RJD+INC+CPI(ML)(L),6
+best,s824,3,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,0
+best,s824,3,BR,BJP (credited),21
+worst,s824,3,BR,NDA,40
+worst,s824,3,BR,INDIA:RJD+INC+CPI(ML)(L),19
+worst,s824,3,BR,IND:RAJESH RANJAN ALIAS PAPPU YADAV,1
+worst,s824,3,BR,BJP (credited),15
+best,s824,3,GA,NDA,3
+best,s824,3,GA,INDIA,0
+best,s824,3,GA,RVLTGONP,0
+best,s824,3,GA,BJP (credited),3
+worst,s824,3,GA,NDA,2
+worst,s824,3,GA,INDIA,1
+worst,s824,3,GA,RVLTGONP,0
+worst,s824,3,GA,BJP (credited),2
+best,s824,3,GJ,NDA,39
+best,s824,3,GJ,INDIA:INC+AAAP,0
+best,s824,3,GJ,BJP (credited),39
+worst,s824,3,GJ,NDA,33
+worst,s824,3,GJ,INDIA:INC+AAAP,6
+worst,s824,3,GJ,BJP (credited),33
+best,s824,3,HR,NDA,11
+best,s824,3,HR,INDIA:INC+AAAP,4
+best,s824,3,HR,BJP (credited),11
+worst,s824,3,HR,NDA,4
+worst,s824,3,HR,INDIA:INC+AAAP,11
+worst,s824,3,HR,BJP (credited),4
+best,s824,3,HP,NDA,6
+best,s824,3,HP,INDIA,0
+best,s824,3,HP,BJP (credited),6
+worst,s824,3,HP,NDA,5
+worst,s824,3,HP,INDIA,1
+worst,s824,3,HP,BJP (credited),5
+best,s824,3,KA,NDA,36
+best,s824,3,KA,INDIA:INC,6
+best,s824,3,KA,BJP (credited),32
+worst,s824,3,KA,NDA,20
+worst,s824,3,KA,INDIA:INC,22
+worst,s824,3,KA,BJP (credited),18
+best,s824,3,KL,NDA,3
+best,s824,3,KL,UDF,26
+best,s824,3,KL,LDF,1
+best,s824,3,KL,BJP (credited),3
+worst,s824,3,KL,NDA,0
+worst,s824,3,KL,UDF,29
+worst,s824,3,KL,LDF,1
+worst,s824,3,KL,BJP (credited),0
+best,s824,3,MP,NDA,44
+best,s824,3,MP,INDIA:INC+AIFB,0
+best,s824,3,MP,BSP,0
+best,s824,3,MP,BJP (credited),44
+worst,s824,3,MP,NDA,41
+worst,s824,3,MP,INDIA:INC+AIFB,3
+worst,s824,3,MP,BSP,0
+worst,s824,3,MP,BJP (credited),41
+best,s824,3,MH,NDA,31
+best,s824,3,MH,INDIA:INC+SHSUBT+NCPSP,41
+best,s824,3,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,0
+best,s824,3,MH,BJP (credited),20
+worst,s824,3,MH,NDA,31
+worst,s824,3,MH,INDIA:INC+SHSUBT+NCPSP,41
+worst,s824,3,MH,IND:VISHAL (DADA) PRAKASHBAPU PATIL,0
+worst,s824,3,MH,BJP (credited),20
+best,s824,3,MN,NDA,2
+best,s824,3,MN,INDIA,1
+best,s824,3,MN,RPPRINAT,0
+best,s824,3,MN,IND:S KHO JOHN,0
+best,s824,3,MN,BJP (credited),1
+worst,s824,3,MN,NDA,0
+worst,s824,3,MN,INDIA,3
+worst,s824,3,MN,RPPRINAT,0
+worst,s824,3,MN,IND:S KHO JOHN,0
+worst,s824,3,MN,BJP (credited),0
+best,s824,3,ML,NDA,0
+best,s824,3,ML,INDIA:INC,2
+best,s824,3,ML,VOTPP,1
+best,s824,3,ML,BJP (credited),0
+worst,s824,3,ML,NDA,0
+worst,s824,3,ML,INDIA:INC,1
+worst,s824,3,ML,VOTPP,2
+worst,s824,3,ML,BJP (credited),0
+best,s824,3,MZ,NDA,0
+best,s824,3,MZ,ZPM,2
+best,s824,3,MZ,MNF,0
+best,s824,3,MZ,INDIA,0
+best,s824,3,MZ,BJP (credited),0
+worst,s824,3,MZ,NDA,0
+worst,s824,3,MZ,ZPM,2
+worst,s824,3,MZ,MNF,0
+worst,s824,3,MZ,INDIA,0
+worst,s824,3,MZ,BJP (credited),0
+best,s824,3,NL,NDA,1
+best,s824,3,NL,INDIA,1
+best,s824,3,NL,BJP (credited),0
+worst,s824,3,NL,NDA,0
+worst,s824,3,NL,INDIA,2
+worst,s824,3,NL,BJP (credited),0
+best,s824,3,OD,NDA,31
+best,s824,3,OD,BJD,0
+best,s824,3,OD,INDIA:INC+JMM,1
+best,s824,3,OD,BJP (credited),31
+worst,s824,3,OD,NDA,22
+worst,s824,3,OD,BJD,7
+worst,s824,3,OD,INDIA:INC+JMM,3
+worst,s824,3,OD,BJP (credited),22
+best,s824,3,PB,NDA,5
+best,s824,3,PB,INDIA:INC,8
+best,s824,3,PB,INDIA:AAAP,6
+best,s824,3,PB,SAD,1
+best,s824,3,PB,SAD(M),0
+best,s824,3,PB,IND:AMRITPAL SINGH,0
+best,s824,3,PB,IND:SARABJEET SINGH KHALSA,0
+best,s824,3,PB,BJP (credited),5
+worst,s824,3,PB,NDA,0
+worst,s824,3,PB,INDIA:INC,10
+worst,s824,3,PB,INDIA:AAAP,5
+worst,s824,3,PB,SAD,2
+worst,s824,3,PB,SAD(M),0
+worst,s824,3,PB,IND:AMRITPAL SINGH,2
+worst,s824,3,PB,IND:SARABJEET SINGH KHALSA,1
+worst,s824,3,PB,BJP (credited),0
+best,s824,3,RJ,NDA,30
+best,s824,3,RJ,INDIA:INC+CPI(M)+RLTP,8
+best,s824,3,RJ,INDIA:BHRTADVSIP,0
+best,s824,3,RJ,BJP (credited),30
+worst,s824,3,RJ,NDA,13
+worst,s824,3,RJ,INDIA:INC+CPI(M)+RLTP,23
+worst,s824,3,RJ,INDIA:BHRTADVSIP,2
+worst,s824,3,RJ,BJP (credited),13
+best,s824,3,SK,NDA,2
+best,s824,3,SK,CAPS,0
+best,s824,3,SK,SDF,0
+best,s824,3,SK,IND:LATEN TSHERING SHERPA,0
+best,s824,3,SK,NDA-sep:BJP,0
+best,s824,3,SK,BJP (credited),0
+worst,s824,3,SK,NDA,2
+worst,s824,3,SK,CAPS,0
+worst,s824,3,SK,SDF,0
+worst,s824,3,SK,IND:LATEN TSHERING SHERPA,0
+worst,s824,3,SK,NDA-sep:BJP,0
+worst,s824,3,SK,BJP (credited),0
+best,s824,3,TN,NDA,1
+best,s824,3,TN,INDIA,57
+best,s824,3,TN,ADMK+,1
+best,s824,3,TN,NTK,0
+best,s824,3,TN,BJP (credited),0
+worst,s824,3,TN,NDA,0
+worst,s824,3,TN,INDIA,58
+worst,s824,3,TN,ADMK+,1
+worst,s824,3,TN,NTK,0
+worst,s824,3,TN,BJP (credited),0
+best,s824,3,TR,NDA,3
+best,s824,3,TR,INDIA,0
+best,s824,3,TR,BJP (credited),3
+worst,s824,3,TR,NDA,3
+worst,s824,3,TR,INDIA,0
+worst,s824,3,TR,BJP (credited),3
+best,s824,3,UP,NDA,77
+best,s824,3,UP,INDIA:SP+INC+AITC,43
+best,s824,3,UP,BSP,0
+best,s824,3,UP,ASPKR,0
+best,s824,3,UP,BJP (credited),74
+worst,s824,3,UP,NDA,33
+worst,s824,3,UP,INDIA:SP+INC+AITC,86
+worst,s824,3,UP,BSP,0
+worst,s824,3,UP,ASPKR,1
+worst,s824,3,UP,BJP (credited),32
+best,s824,3,WB,NDA,27
+best,s824,3,WB,INDIA:AITC,35
+best,s824,3,WB,INDIA:CPI(M)+INC+RSP,1
+best,s824,3,WB,BJP (credited),27
+worst,s824,3,WB,NDA,9
+worst,s824,3,WB,INDIA:AITC,52
+worst,s824,3,WB,INDIA:CPI(M)+INC+RSP,2
+worst,s824,3,WB,BJP (credited),9
+best,s824,3,CT,NDA,17
+best,s824,3,CT,INDIA:INC,0
+best,s824,3,CT,BJP (credited),17
+worst,s824,3,CT,NDA,13
+worst,s824,3,CT,INDIA:INC,4
+worst,s824,3,CT,BJP (credited),13
+best,s824,3,JH,NDA,17
+best,s824,3,JH,INDIA:INC+JMM+RJD,4
+best,s824,3,JH,BJP (credited),17
+worst,s824,3,JH,NDA,11
+worst,s824,3,JH,INDIA:INC+JMM+RJD,10
+worst,s824,3,JH,BJP (credited),10
+best,s824,3,UK,NDA,8
+best,s824,3,UK,INDIA,0
+best,s824,3,UK,IND:BOBY PANWAR,0
+best,s824,3,UK,BJP (credited),8
+worst,s824,3,UK,NDA,7
+worst,s824,3,UK,INDIA,1
+worst,s824,3,UK,IND:BOBY PANWAR,0
+worst,s824,3,UK,BJP (credited),7
+best,s824,3,TG,NDA,17
+best,s824,3,TG,INDIA:INC,9
+best,s824,3,TG,BHRS,0
+best,s824,3,TG,AIMIM,0
+best,s824,3,TG,BJP (credited),17
+worst,s824,3,TG,NDA,7
+worst,s824,3,TG,INDIA:INC,17
+worst,s824,3,TG,BHRS,1
+worst,s824,3,TG,AIMIM,1
+worst,s824,3,TG,BJP (credited),7
+best,s824,3,AN,NDA,2
+best,s824,3,AN,INDIA:INC,0
+best,s824,3,AN,ANDC,0
+best,s824,3,AN,BJP (credited),2
+worst,s824,3,AN,NDA,2
+worst,s824,3,AN,INDIA:INC,0
+worst,s824,3,AN,ANDC,0
+worst,s824,3,AN,BJP (credited),2
+best,s824,3,CH,NDA,0
+best,s824,3,CH,INDIA,2
+best,s824,3,CH,BJP (credited),0
+worst,s824,3,CH,NDA,0
+worst,s824,3,CH,INDIA,2
+worst,s824,3,CH,BJP (credited),0
+best,s824,3,DH,NDA,3
+best,s824,3,DH,INDIA:INC,0
+best,s824,3,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+best,s824,3,DH,INDIA:BHRTADVSIP,0
+best,s824,3,DH,BJP (credited),3
+worst,s824,3,DH,NDA,3
+worst,s824,3,DH,INDIA:INC,0
+worst,s824,3,DH,IND:PATEL UMESHBHAI BABUBHAI,0
+worst,s824,3,DH,INDIA:BHRTADVSIP,0
+worst,s824,3,DH,BJP (credited),3
+best,s824,3,DL,NDA,11
+best,s824,3,DL,INDIA:AAAP+INC,0
+best,s824,3,DL,BJP (credited),11
+worst,s824,3,DL,NDA,8
+worst,s824,3,DL,INDIA:AAAP+INC,3
+worst,s824,3,DL,BJP (credited),8
+best,s824,3,LD,NDA,0
+best,s824,3,LD,INDIA:INC,2
+best,s824,3,LD,INDIA:NCPSP,0
+best,s824,3,LD,BJP (credited),0
+worst,s824,3,LD,NDA,0
+worst,s824,3,LD,INDIA:INC,2
+worst,s824,3,LD,INDIA:NCPSP,0
+worst,s824,3,LD,BJP (credited),0
+best,s824,3,PY,NDA,0
+best,s824,3,PY,INDIA,2
+best,s824,3,PY,NTK,0
+best,s824,3,PY,ADMK+,0
+best,s824,3,PY,BJP (credited),0
+worst,s824,3,PY,NDA,0
+worst,s824,3,PY,INDIA,2
+worst,s824,3,PY,NTK,0
+worst,s824,3,PY,ADMK+,0
+worst,s824,3,PY,BJP (credited),0
+best,s824,3,JK,NDA,3
+best,s824,3,JK,INDIA:JKN+INC,4
+best,s824,3,JK,IND:ABDUL RASHID SHEIKH,1
+best,s824,3,JK,JKPDP,0
+best,s824,3,JK,JAKAP,0
+best,s824,3,JK,JPC,0
+best,s824,3,JK,BJP (credited),3
+worst,s824,3,JK,NDA,1
+worst,s824,3,JK,INDIA:JKN+INC,6
+worst,s824,3,JK,IND:ABDUL RASHID SHEIKH,1
+worst,s824,3,JK,JKPDP,0
+worst,s824,3,JK,JAKAP,0
+worst,s824,3,JK,JPC,0
+worst,s824,3,JK,BJP (credited),1
+best,s824,3,LA,NDA,0
+best,s824,3,LA,IND:MOHMAD HANEEFA,2
+best,s824,3,LA,INDIA,0
+best,s824,3,LA,BJP (credited),0
+worst,s824,3,LA,NDA,0
+worst,s824,3,LA,IND:MOHMAD HANEEFA,2
+worst,s824,3,LA,INDIA,0
+worst,s824,3,LA,BJP (credited),0
