@@ -55,6 +55,19 @@ Seats are never moved between states. Every experiment is done state by state an
   * **Constraints:** the same ±10% and contiguity rules, plus the shape-plausibility bounds (§4). A candidate plan that would break a bound is simply not accepted.
   * **Robustness:** if GerryChain fails to split a district pair (rare), that burst ends and the next one restarts from the best plan so far.
 
+## 5b. Robustness checks (824 seats)
+
+The 824-seat gerrymanders were repeated for all three rounds with one change at a time (`scripts/11_robustness.sh`, summarised by `scripts/12_robustness_report.py`):
+
+1. **PC-level votes.** Each building block gets its Lok Sabha constituency's votes in proportion to its population, instead of its assembly segment's votes. This is coarser information (a median of seven segments per PC): the optimiser cannot see vote differences inside a PC.
+2. **±5% population band** instead of ±10%, with AC-segment votes.
+   * Each round's neutral map is first brought inside ±5% by a vote-blind procedure (`StateContext.rebalance` in `src/delim/plans.py`). A constituency outside ±5% is redrawn together with one neighbour by a ReCom tree split within ±4.75%, so both come out in band. If no neighbour pair can be split, a neighbour is first redrawn with one of its own neighbours. Constituencies already in band and away from the problem are kept.
+   * The optimiser then runs exactly as in the main run, but under ±5%. When GerryChain cannot split a district pair at ±5%, it tries another pair (GerryChain's `allow_pair_reselection`) instead of failing.
+   * The shape bounds are the same as in the main run (from the ±10% ensembles). Lakshadweep keeps its ±15% band.
+   * No ±5% neutral ensemble was drawn. The neutral reference for this version is the rebalanced neutral map.
+
+Everything else is unchanged: the same 60 bursts per seat, adaptive burst length, starting maps and shape bounds. Seeds follow the same scheme, with the variant name added.
+
 ## 6. Independence: three rounds
 
 Each round uses a different master seed (`ROUND_SEEDS` in `src/delim/config.py`). Each (scenario, state, purpose) gets its own seed derived from it. Round results are reported **separately**, as requested, so their agreement or disagreement is visible.

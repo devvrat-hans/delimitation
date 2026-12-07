@@ -10,7 +10,7 @@ SHA-256 hashes of every raw input, as downloaded, are in [`data/raw_manifest.sha
 | Assembly constituencies, DataMeet (`India_AC.shp`) | Cross-checks | [DataMeet maps](https://github.com/datameet/maps), CC BY 2.5 India |
 | Assam ACs, post-2023 delimitation | Assam AC polygons | Extracted from the ECI 2026 results portal by [saisantoshv3/assemnbly_gis_files](https://github.com/saisantoshv3/assemnbly_gis_files). Government source, no licence declared. |
 | 2024-reference Lok Sabha PCs; Assam 2023 PCs; Sikkim 2024 ACs; Ladakh PC | Gap filling, AC→PC lookup for Assam, UT pseudo-ACs, Sikkim ACs | [yashveeeeeeer/india-geodata](https://github.com/yashveeeeeeer/india-geodata) release `electoral-boundaries-2026-11`. DataMeet PC base is CC BY-SA 2.5 India; supplements are Unlicense. |
-| Census 2011 district boundaries (`2011_Dist.shp`) | "Respect administrative units" criterion | [DataMeet maps](https://github.com/datameet/maps), CC BY 2.5 India |
+| Census 2011 district boundaries (`2011_Dist.shp`) | "Respect administrative units" criterion; outer boundary of India on national maps (it shows all of J&K and Ladakh) | [DataMeet maps](https://github.com/datameet/maps), CC BY 2.5 India |
 | WorldPop 2011 population, 1 km (`ind_ppp_2011_1km_Aggregated.tif`) | Population of every polygon and building block | [WorldPop](https://www.worldpop.org/) (Univ. of Southampton), CC BY 4.0 |
 | Census of India 2011 state/UT totals | Rescaling the grid to official totals | Census of India 2011 (via the Wikipedia table "List of states and union territories of India by population") |
 | Seats per state, 2024 and under the 132nd Amendment Bill | Scenario definitions | PRS Legislative Research, Table 1 (see [bill.md](bill.md)) |

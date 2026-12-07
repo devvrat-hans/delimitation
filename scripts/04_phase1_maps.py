@@ -3,6 +3,10 @@
 Also measures the *current* 2024 Lok Sabha map with the same vote-blind
 metrics, for comparison (population deviation under Census 2011, boundary
 length, district splits).
+
+`python scripts/04_phase1_maps.py --maps-only` redraws only the map images
+(used on 7 Dec 2026 to redraw them on India's full official outline; the
+plans, metrics and MANIFEST.sha256 are left untouched).
 """
 import hashlib
 import sys
@@ -24,7 +28,29 @@ def current_plan() -> pd.DataFrame:
     return pd.DataFrame({"uid": u.uid, "code": u.code, "district": u.pc_no})
 
 
+def draw_maps(cp: pd.DataFrame):
+    mdir = OUT / "maps"
+    for sc in SCENARIOS:
+        for rnd in ROUND_SEEDS:
+            plan = pd.read_csv(OUT / "plans" / f"neutral_{sc}_r{rnd}.csv")
+            d = dissolve_plan(plan)
+            cols = color_districts(d)
+            n = int(seats(sc).__len__() and sum(seats(sc).values()))
+            plot_plan(d, cols, f"Neutral map — {n} seats, round {rnd}",
+                      mdir / f"neutral_{sc}_r{rnd}.png",
+                      subtitle="Drawn from 2011 population and geography only (no vote data). ±10% population band, contiguous.")
+            if rnd == 1:
+                plot_plan(d, cols, f"Neutral map — Uttar Pradesh, {seats(sc)['UP']} seats (round 1)",
+                          mdir / f"neutral_{sc}_r1_UP.png", codes=["UP"], figsize=(11, 9))
+    d = dissolve_plan(cp)
+    plot_plan(d, color_districts(d), "Current Lok Sabha map (2008 delimitation; Assam 2023, J&K 2022)",
+              mdir / "current_2024_map.png", subtitle="543 seats, as rebuilt from this project's building blocks.")
+
+
 def main():
+    if "--maps-only" in sys.argv:
+        draw_maps(current_plan())
+        return
     m = pd.read_csv(OUT / "neutral_plan_metrics.csv")
     rows = []
     for (sc, rnd), g in m.groupby(["scenario", "round"]):
@@ -52,23 +78,7 @@ def main():
     summ.to_csv(OUT / "summary.csv", index=False)
     print(summ.to_string())
 
-    # maps
-    mdir = OUT / "maps"
-    for sc in SCENARIOS:
-        for rnd in ROUND_SEEDS:
-            plan = pd.read_csv(OUT / "plans" / f"neutral_{sc}_r{rnd}.csv")
-            d = dissolve_plan(plan)
-            cols = color_districts(d)
-            n = int(seats(sc).__len__() and sum(seats(sc).values()))
-            plot_plan(d, cols, f"Neutral map — {n} seats, round {rnd}",
-                      mdir / f"neutral_{sc}_r{rnd}.png",
-                      subtitle="Drawn from 2011 population and geography only (no vote data). ±10% population band, contiguous.")
-            if rnd == 1:
-                plot_plan(d, cols, f"Neutral map — Uttar Pradesh, {seats(sc)['UP']} seats (round 1)",
-                          mdir / f"neutral_{sc}_r1_UP.png", codes=["UP"], figsize=(11, 9))
-    d = dissolve_plan(cp)
-    plot_plan(d, color_districts(d), "Current Lok Sabha map (2008 delimitation; Assam 2023, J&K 2022)",
-              mdir / "current_2024_map.png", subtitle="543 seats, as rebuilt from this project's building blocks.")
+    draw_maps(cp)
 
     # manifest of phase-1 outputs
     lines = []

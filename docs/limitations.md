@@ -16,6 +16,8 @@ Read these before quoting any number from this project.
 * **Surat 2024** was uncontested, so its votes are imputed from neighbouring Navsari's vote shares.
 * **Special polling segments** (J&K migrants, Manipur displaced voters) and postal ballots are spread over their PC rather than placed exactly.
 
+* **Map outline.** National maps show India's outer boundary as drawn in the Census of India 2011 district map, digitised by DataMeet. This is a community digitisation of the official census maps, not a file downloaded from a government website. Its extreme points agree with the official figures within a few km (37°04.7′ N vs 37°6′ N; 97°24.9′ E vs 97°25′ E; 8°04.7′ N vs 8°4′ N; 68°11.2′ E vs 68°7′ E). Inside the hatched areas of J&K and Ladakh, which have no census data, the boundary between the two union territories is not drawn, because the source has no such line.
+
 ## Modelling choices that affect results
 
 * **Alliances are fixed at 2024.** Parties are pooled within a state only where they did not stand against each other. A different pooling rule (for example, treating every INDIA party as one bloc everywhere) would change some seat counts.

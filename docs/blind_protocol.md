@@ -25,3 +25,5 @@ The project owner required that the first (neutral) maps be drawn with **no acce
 | 3 | `7d22191` (06:23:55) | Gerrymanders, case studies, replication, report |
 
 All phase-1 hashes were re-verified after scoring (04:22, all 25 files OK).
+
+**Map images redrawn later (7 Dec 2026, 12:02–12:05 IST).** At the owner's request, the seven national map images in `outputs/phase1_blind/maps/` were redrawn on India's full official outline, including all of Jammu & Kashmir and Ladakh (`python scripts/04_phase1_maps.py --maps-only`). Only the pictures changed. The neutral plans, ensembles and metrics they show are untouched. So `shasum -a 256 -c outputs/phase1_blind/MANIFEST.sha256` now reports those 7 PNG files as changed and the other 18 files as OK. The original images are in commit `cc050f5` (`git show cc050f5:outputs/phase1_blind/maps/neutral_s824_r1.png > original.png`).

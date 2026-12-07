@@ -52,5 +52,12 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 45 | 06:20:08 | 06:20:10 | 2 s | Combine + replication tables | `logs/chain.log` |
 | 46 | 06:20:47 | 06:21:44 | ~1 min | Report figures and tables (re-run once to fix labels) | `results/` |
 | 47 | 06:22:00 | 06:23:55 | ~2 min | README, results pages, docs; commit `7d22191` pushed | git log |
+| 48 | 11:18:56 | — | — | Owner: "Yes, run them" (robustness checks) | [prompts.md](prompts.md) |
+| 49 | 11:19 | 11:30 | ~11 min | Robustness code: scenario/round filters, ±5% band with vote-blind rebalancing; tests on UP, Karnataka, Himachal | process log 15 |
+| 50 | 11:22:53 | 11:31:22 | — | Unguarded test reached 86.2 °C; guard fixed (11:24:41), logs every reading ≥ 90 °C from 11:31:22 | `logs/thermal_guard.log` |
+| 51 | 11:30:41 | 11:59:11 | 28 min 30 s | Robustness run, round 1, PC-level votes (1 worker) | `logs/11_robustness.log` |
+| 52 | 11:39:48 | 11:39:57 | 9 s | Readings of 92.4–94.4 °C while this run was paused (heat from VS Code's file search) | `logs/thermal_guard.log` |
+| 53 | 11:59:11 | | | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
+| 54 | ~12:00 | 12:04:35 | ~5 min | National maps redrawn on India's full official outline (owner's request) | process log 16 |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

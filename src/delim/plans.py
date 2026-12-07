@@ -21,7 +21,8 @@ from gerrychain import Graph, MarkovChain, Partition
 from gerrychain.accept import always_accept
 from gerrychain.constraints import within_percent_of_ideal_population
 from gerrychain.proposals import recom
-from gerrychain.tree import recursive_tree_part
+from gerrychain.proposals.tree_proposals import epsilon_tree_bipartition
+from gerrychain.tree import bipartition_tree, recursive_tree_part
 from gerrychain.updaters import Tally, cut_edges
 
 from .config import POP_TOL, PROCESSED
@@ -127,12 +128,64 @@ class StateContext:
         return Partition(self.graph, assign, updaters={"population": Tally("pop", alias="population"),
                                                         "cut_edges": cut_edges})
 
+    reselect = False  # robustness runs only: on a hard pair, try another pair instead of failing
+
     def proposal(self, rng: random.Random):
+        kw = {}
+        if self.reselect:
+            kw["bipartition_tree_fn"] = partial(bipartition_tree, max_attempts=2000, allow_pair_reselection=True)
         return partial(recom, pop_col="pop", pop_target=self.ideal, epsilon=self.tol * 0.95,
-                       node_repeats=2, region_surcharge=REGION_SURCHARGE, rng=rng)
+                       node_repeats=2, region_surcharge=REGION_SURCHARGE, rng=rng, **kw)
 
     def constraints(self, init, extra=()):
         return [within_percent_of_ideal_population(init, self.tol), *extra]
+
+    def rebalance(self, a0: np.ndarray, tol_new: float, rng: random.Random, max_steps: int = None):
+        """Bring a plan inside a tighter population band (robustness check only).
+
+        Vote-blind. Repeatedly picks a district outside +/-tol_new and redraws
+        it together with one of its neighbours by a ReCom tree split within
+        +/-0.95*tol_new (so both come out in band). If no neighbour pair can be
+        split, one neighbour is first redrawn with one of its own neighbours.
+        Districts already in band and away from the problem are kept as they
+        were. Sets self.tol = tol_new and returns the plan array.
+        """
+        old = self.tol
+        p = self.partition(self.assign_dict(a0))
+        ideal = self.ideal
+        bt = partial(bipartition_tree, max_attempts=2000, allow_pair_reselection=True,
+                     region_surcharge=REGION_SURCHARGE)
+
+        def nbrs(part, d):
+            a = part.assignment
+            return sorted({a[v] for u, v in part["cut_edges"] if a[u] == d}
+                          | {a[u] for u, v in part["cut_edges"] if a[v] == d})
+
+        def split(part, d, e):
+            try:
+                flips = epsilon_tree_bipartition(part.graph.subgraph(part.parts[d] | part.parts[e]), (d, e),
+                                                 pop_target=ideal, pop_col="pop", epsilon=tol_new * 0.95,
+                                                 bipartition_tree_fn=bt, rng=rng)
+            except Exception:  # noqa: BLE001 - no balanced cut for this pair
+                return None
+            return part.flip(flips)
+
+        self.tol = tol_new  # later proposals and constraints use the new band
+        for _ in range(max_steps or 50 * self.k):
+            bad = sorted(d for d, v in p["population"].items() if abs(v / ideal - 1) > tol_new)
+            if not bad:
+                return self.arr(p)
+            d = rng.choice(bad)
+            ns = nbrs(p, d)
+            rng.shuffle(ns)
+            q = next((r for r in (split(p, d, e) for e in ns) if r is not None), None)
+            if q is None:  # reshape a neighbour first, then try again
+                e = rng.choice(ns)
+                f = [x for x in nbrs(p, e) if x != d]
+                q = split(p, e, rng.choice(f)) if f else None
+            p = q if q is not None else p
+        self.tol = old
+        raise RuntimeError(f"{self.code}: could not reach +/-{tol_new:.0%}")
 
 
 def short_bursts(ctx: StateContext, init: Partition, score, n_bursts: int, burst_len: int,

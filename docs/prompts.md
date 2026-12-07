@@ -39,3 +39,37 @@ For transparency, these are the instructions given to the AI assistant (Claude O
 > Also document your flow and the steps you followed. Be as transparent as possible.
 
 (The step-by-step record is in [`process_log.md`](process_log.md).)
+
+> You are heating up my Mac. Can you do it in a way that doesn't heat it up? You can take more time if you want; I don't mind.
+
+(Sent with a screenshot of CPU core temperatures between 79 and 99 °C.)
+
+> You also have to document everything, even the time each step took: all the timestamps and everything, in as much detail as possible. Go ahead and do it.
+
+(The timestamped record is in [`timeline.md`](timeline.md).)
+
+> You are still heating up my Mac a lot.
+
+(Sent with a screenshot showing performance cores at up to 103 °C. The response, a one-worker run under a thermal guard, is described in [`process_log.md`](process_log.md), steps 7d–7f and 12a.)
+
+> How much more time do you think it is going to take?
+
+> In the meantime, can you keep checking that the temperature of none of the cores crosses 95 °C?
+
+## 4. After the results
+
+The assistant asked whether to run extra robustness checks: the gerrymanders repeated with coarser (PC-level) votes and with a tighter population band, on one worker under the thermal guard, taking about two hours.
+
+> Yes, run them.
+
+(Results: [`results/robustness_s824.md`](../results/robustness_s824.md); steps in [`process_log.md`](process_log.md), step 15.)
+
+While the robustness checks were running:
+
+> Don't use the distorted maps of India. Use the full map, where we have all of J&K and everything.
+
+(Sent with a screenshot of the top of our national maps, where Jammu & Kashmir and Ladakh were cut off at the edge of their constituencies.)
+
+> Can you see the top of this map of India? It has the full J&K. If you are using maps from official government websites, that is fine; otherwise, make sure these are correct maps of India as per the Indian government.
+
+(Sent with a reference map of India's states and union territories. What was done: [`process_log.md`](process_log.md), step 16.)

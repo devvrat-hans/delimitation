@@ -187,3 +187,27 @@ All made **before any vote data was touched**:
 * PC-level vote variant: only the neutral-map scoring was done (neutral maps 458/461/459 at 824 seats). The PC-level gerrymander run (stopped at 04:17 with 1 of 432 tasks done) was not resumed, to save time and heat.
 * The README, results pages and documentation were written and the project committed and pushed.
 
+
+## Step 15 — Robustness checks (11:18:56 → in progress)
+
+The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: the 824-seat gerrymanders repeated, for all three rounds, (A) with PC-level votes and (B) with a ±5% population band. Method: [methodology.md](methodology.md), §5b.
+
+* **11:19–11:30 — code.**
+  * `scripts/07_gerrymander.py` gained `SCEN`, `ROUNDS` and `TOL` options. The main run's settings and seeds are unchanged when they are not set.
+  * The ±5% starting maps come from `StateContext.rebalance` (vote-blind).
+  * A first version picked district pairs at random and stalled on the last one or two out-of-band constituencies: UP took 96 s, and Karnataka had not finished after 100 s. The final version always redraws an out-of-band constituency with one of its neighbours: UP 35 s, Karnataka 20 s, Himachal 0 s (already in band). The rebalanced maps are within the shape bounds (UP: 14,578 km of boundary against a bound of 17,563).
+  * At ±5%, GerryChain sometimes cannot split a district pair ("Could not find a possible cut after 100000 attempts"). For the ±5% runs only, it now tries another pair instead (`allow_pair_reselection`).
+* **Thermal guard.**
+  * The guard recognised only processes started with the virtualenv's full path. A test started at 11:20 with a relative path ran unguarded and reached **86.2 °C** at 11:22:53 (the guard logged a pause with 0 processes stopped).
+  * The guard was fixed at 11:24:41 to also recognise relative-path launches from this folder, and from 11:31:22 it logs **every reading ≥ 90 °C**. On start it now also resumes any process a previous guard left paused.
+* **11:30:40 — run started** (`scripts/11_robustness.sh`, 1 worker, niced; rounds interleaved: round 1 A, round 1 B, round 2 A, …). One PC-level task finished at 04:17 (UP, round 1, worst case, same settings) was kept.
+* **11:39:48–11:39:57 — four readings between 92.4 and 94.4 °C** while this project's processes were already paused by the guard. The heat came from another app: VS Code's file search (ripgrep) was using ~7 CPU cores at that moment. The guard can pause only this project's processes. The readings stayed below the owner's 95 °C limit.
+* Round 1, PC-level votes: 11:30:41 → 11:59:11 (28 min 30 s). Round 1, ±5% band: from 11:59:11.
+
+## Step 16 — Maps redrawn on India's full official outline (12:00 → 12:05)
+
+* The owner pointed out that the national maps cut Jammu & Kashmir and Ladakh off at the edge of their constituencies, and asked for the full map of India as per the Government of India.
+* **Source.** The Census of India 2011 district map (DataMeet digitisation, already in `data/raw/census2011_districts/`, used since phase 0 for district splits) shows the whole of J&K and Ladakh. Two areas of it have no 2011 census data or electoral rolls, and so no building blocks: 77,339 km² in the north and west (marked "Data Not Available" in the census map) and 10,252 km² in the east of Ladakh. `src/delim/maps.py` now draws them, hatched and labelled, under every national map, and closes the J&K and Ladakh outlines along India's outer boundary. The areas are cached in `data/processed/india_no_data_areas.gpkg`.
+* **Check against official figures.** The outline's extreme points are 37°04.7′ N, 8°04.7′ N (mainland), 6°45.4′ N (Indira Point), 68°11.2′ E and 97°24.9′ E. The Government of India's figures are 37°6′ N, 8°4′ N, 6°45′ N, 68°7′ E and 97°25′ E. This is a digitisation of official census maps, not a file downloaded from a government website (see [limitations](limitations.md)).
+* **Not drawn.** The boundary between the two union territories inside the hatched areas, which the source does not contain.
+* **Redrawn** (12:02:51–12:04:35): the 14 national maps (7 in `outputs/phase1_blind/maps/`, via the new `--maps-only` option of `scripts/04_phase1_maps.py`, and 7 in `results/figures/`). State maps (UP, West Bengal) and all tables came out byte-identical. The 7 phase-1 images therefore no longer match `MANIFEST.sha256`; the plans and data still do (see [blind_protocol.md](blind_protocol.md)).

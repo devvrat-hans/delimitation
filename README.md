@@ -62,6 +62,8 @@ Full tables: [`results/national_results.csv`](results/national_results.csv); per
 | ![](results/figures/map_UP_neutral_s824_r1.png) | ![](results/figures/map_UP_best_s824_r1.png) | ![](results/figures/map_UP_worst_s824_r1.png) |
 | ![](results/figures/map_WB_neutral_s824_r1.png) | ![](results/figures/map_WB_best_s824_r1.png) | ![](results/figures/map_WB_worst_s824_r1.png) |
 
+National maps show India's full outline, including all of Jammu & Kashmir and Ladakh (Census of India 2011 district map). The hatched areas have no 2011 census data or electoral rolls, so no seats are simulated there.
+
 All plans are in `outputs/` as `uid → constituency` tables. `data/processed/units.gpkg` holds the building-block geometry.
 
 ---

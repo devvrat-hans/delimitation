@@ -3,8 +3,8 @@
 Every few seconds reads the hottest SMC CPU sensor. If it reaches PAUSE_AT,
 all Python processes started from this repository's virtualenv are paused
 (SIGSTOP); they are resumed (SIGCONT) once the hottest sensor is below
-RESUME_AT. A reading is logged every minute and on every pause/resume, to
-logs/thermal_guard.log.
+RESUME_AT. A reading is logged every minute, on every pause/resume, and whenever it
+is at or above HIGH_AT (90 C), to logs/thermal_guard.log.
 """
 import os
 import signal
@@ -21,16 +21,35 @@ ROOT = Path(__file__).resolve().parents[1]
 VENV_PY = str(ROOT / ".venv" / "bin" / "python")
 PAUSE_AT = float(os.environ.get("PAUSE_AT", 85))
 RESUME_AT = float(os.environ.get("RESUME_AT", 72))
+HIGH_AT = float(os.environ.get("HIGH_AT", 90))  # every reading at or above this is logged
 LOG = ROOT / "logs" / "thermal_guard.log"
+
+
+def _cwd_is_root(pids):
+    """Which of these pids have this repository as their working directory."""
+    if not pids:
+        return set()
+    out = subprocess.run(["lsof", "-a", "-d", "cwd", "-Fpn", "-p", ",".join(map(str, pids))],
+                         capture_output=True, text=True).stdout
+    ok, cur = set(), None
+    for line in out.splitlines():
+        if line.startswith("p"):
+            cur = int(line[1:])
+        elif line.startswith("n") and cur is not None and line[1:] == str(ROOT):
+            ok.add(cur)
+    return ok
 
 
 def project_pids():
     out = subprocess.run(["ps", "-axo", "pid=,command="], capture_output=True, text=True).stdout
-    pids = []
+    pids, relative = [], []
     for line in out.splitlines():
         pid, _, cmd = line.strip().partition(" ")
         if VENV_PY in cmd or ("python" in cmd and "scripts/0" in cmd and str(ROOT) in cmd):
             pids.append(int(pid))
+        elif cmd.startswith(".venv/bin/python"):  # started with a relative path: check its folder
+            relative.append(int(pid))
+    pids += sorted(_cwd_is_root(relative))
     return [p for p in pids if p != os.getpid()]
 
 
@@ -42,7 +61,12 @@ def log(msg):
 def main():
     paused = False
     last_log = 0
-    log(f"guard started: pause at >= {PAUSE_AT} C, resume at <= {RESUME_AT} C")
+    log(f"guard started: pause at >= {PAUSE_AT} C, resume at <= {RESUME_AT} C, log every reading >= {HIGH_AT} C")
+    for p in project_pids():  # a previous guard may have left processes paused
+        try:
+            os.kill(p, signal.SIGCONT)
+        except ProcessLookupError:
+            pass
     while True:
         try:
             t = cpu_temps()
@@ -51,6 +75,8 @@ def main():
             log(f"sensor read failed: {e}")
             time.sleep(5)
             continue
+        if hot >= HIGH_AT:
+            log(f"HIGH   max={hot:.1f} C  paused={paused}")
         if not paused and hot >= PAUSE_AT:
             pids = project_pids()
             for p in pids:

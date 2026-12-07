@@ -9,6 +9,15 @@ ensemble (max boundary km, max district splits).
 
 Usage: python scripts/07_gerrymander.py [BURSTS_PER_SEAT] [ELECTION] [STATES]
 Each task is checkpointed under outputs/phase3_gerrymander/_tasks/.
+
+Robustness options (environment variables):
+  SCEN=s824     only these scenarios (comma-separated)
+  ROUNDS=1,2    only these rounds
+  TOL=0.05      tighter population band: each neutral start is first brought
+                inside +/-TOL by a vote-blind ReCom walk (StateContext.rebalance),
+                then optimised under +/-TOL. States whose phase-1 band had to be
+                widened keep that band. Output goes to <outdir>_tol05/.
+With SCEN or ROUNDS set, combine afterwards with scripts/07b_combine.py.
 """
 import hashlib
 import json
@@ -33,7 +42,11 @@ P1 = OUTPUTS / "phase1_blind"
 BURSTS_PER_SEAT = int(sys.argv[1]) if len(sys.argv) > 1 else 100
 ELECTION = sys.argv[2] if len(sys.argv) > 2 else "2024"
 ONLY = set(sys.argv[3].split(",")) if len(sys.argv) > 3 else None
-OUT = OUTPUTS / ("phase3_gerrymander" if ELECTION == "2024" else f"phase3_gerrymander_{ELECTION}")
+SCEN = os.environ.get("SCEN")
+ROUNDS = os.environ.get("ROUNDS")
+TOL = float(os.environ["TOL"]) if os.environ.get("TOL") else None
+OUT = OUTPUTS / (("phase3_gerrymander" if ELECTION == "2024" else f"phase3_gerrymander_{ELECTION}")
+                 + (f"_tol{round(TOL * 100):02d}" if TOL else ""))
 TASKS = OUT / "_tasks"
 BURST_LEN = 10
 
@@ -62,15 +75,25 @@ def _run_task(task):
     ctx = vote_context(code, k, ELECTION, tol=tol)
     plan = pd.read_csv(P1 / "plans" / f"neutral_{scenario}_r{rnd}.csv")
     a0 = plan_array(ctx, plan[plan.code == code])
+    meta = dict(task=list(task))
+    if TOL and tol <= 0.10 + 1e-9 and k > 1:
+        # vote-blind: depends only on the plan, populations and a seed
+        ctx.reselect = True
+        rb = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "rebalance", TOL))
+        a0 = ctx.rebalance(a0, TOL, rb)
+        tol = TOL
+        meta["rebalanced"] = dict(max_abs_dev=float(np.abs(ctx.pop_dev(a0)).max()),
+                                  cut_km=ctx.cut_km(a0), splits=ctx.admin_splits(a0))
     start = ctx.seats(a0)
-    meta = dict(task=list(task), tol=tol, start=start)
+    meta.update(tol=tol, start=start)
     if k == 1 or ctx.C == 1:
         a, trace, extra = a0, [], {}
     else:
         b = pd.read_csv(P1 / "ensemble_metrics.csv")
         b = b[(b.scenario == scenario) & (b["round"] == rnd) & (b.code == code)].iloc[0]
         init = ctx.partition(ctx.assign_dict(a0))
-        rng = random.Random(seed_for(ROUND_SEEDS[rnd], scenario, code, "gerry", direction, ELECTION))
+        parts = (ROUND_SEEDS[rnd], scenario, code, "gerry", direction, ELECTION) + ((f"tol{TOL}",) if TOL else ())
+        rng = random.Random(seed_for(*parts))
         _, a, _, trace = optimise(ctx, init, direction, BURSTS_PER_SEAT * k, BURST_LEN, rng,
                                   max_cut_km=float(b.cut_km_max), max_splits=int(b.splits_max))
         extra = dict(cut_km=ctx.cut_km(a), bound_cut=float(b.cut_km_max), splits=ctx.admin_splits(a),
@@ -88,9 +111,12 @@ def main():
     TASKS.mkdir(parents=True, exist_ok=True)
     (OUT / "plans").mkdir(exist_ok=True)
     scen = ["s824", "s543"] if ELECTION.startswith("2024") else ["s824"]
+    if SCEN:
+        scen = [x for x in scen if x in SCEN.split(",")]
+    rounds = [r for r in ROUND_SEEDS if not ROUNDS or str(r) in ROUNDS.split(",")]
     tasks = []
     for sc in scen:
-        for rnd in ROUND_SEEDS:
+        for rnd in rounds:
             for code, k in seats(sc).items():
                 if ONLY and code not in ONLY:
                     continue
@@ -113,6 +139,9 @@ def main():
                       f"NDA {r['start']} -> {r['end']} (elapsed {time.time() - t0:.0f}s)", flush=True)
     if errors:
         sys.exit(1)
+    if SCEN or ROUNDS:
+        print("subset run finished; combine with scripts/07b_combine.py", ELECTION, flush=True)
+        return
 
     # combine
     rows, diag = [], []

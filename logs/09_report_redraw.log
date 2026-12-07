@@ -1,0 +1,26 @@
+   scenario                                plan round    NDA    BJP  INDIA  OTHERS  NDA_p05  NDA_p95  NDA_min  NDA_max
+0      s543                     actual 2024 map     -  293.0  240.0  234.0    16.0      NaN      NaN      NaN      NaN
+1      s824                         neutral map     1  460.0  381.0  348.0    16.0      NaN      NaN      NaN      NaN
+2      s824  neutral ensemble (median of 1,000)     1  454.0  373.0  353.0    17.0    447.0    462.0    436.0    470.0
+3      s824       best-case gerrymander for NDA     1  561.0  463.0  255.0     8.0      NaN      NaN      NaN      NaN
+4      s824      worst-case gerrymander for NDA     1  334.0  269.0  458.0    32.0      NaN      NaN      NaN      NaN
+5      s824                         neutral map     2  453.0  373.0  354.0    17.0      NaN      NaN      NaN      NaN
+6      s824  neutral ensemble (median of 1,000)     2  456.0  375.0  352.0    17.0    448.0    463.0    441.0    468.0
+7      s824       best-case gerrymander for NDA     2  566.0  470.0  248.0    10.0      NaN      NaN      NaN      NaN
+8      s824      worst-case gerrymander for NDA     2  333.0  268.0  461.0    30.0      NaN      NaN      NaN      NaN
+9      s824                         neutral map     3  458.0  376.0  349.0    17.0      NaN      NaN      NaN      NaN
+10     s824  neutral ensemble (median of 1,000)     3  456.0  373.0  352.0    16.0    448.0    464.0    443.0    468.0
+11     s824       best-case gerrymander for NDA     3  564.0  465.0  252.0     8.0      NaN      NaN      NaN      NaN
+12     s824      worst-case gerrymander for NDA     3  328.0  261.0  463.0    33.0      NaN      NaN      NaN      NaN
+13     s543                         neutral map     1  302.0  247.0  232.0     9.0      NaN      NaN      NaN      NaN
+14     s543  neutral ensemble (median of 1,000)     1  299.0  246.0  235.0     8.0    294.0    305.0    289.0    311.0
+15     s543       best-case gerrymander for NDA     1  374.0  317.0  165.0     4.0      NaN      NaN      NaN      NaN
+16     s543      worst-case gerrymander for NDA     1  218.0  174.0  305.0    20.0      NaN      NaN      NaN      NaN
+17     s543                         neutral map     2  301.0  250.0  232.0    10.0      NaN      NaN      NaN      NaN
+18     s543  neutral ensemble (median of 1,000)     2  300.0  245.0  235.0     8.0    293.0    305.0    289.0    309.0
+19     s543       best-case gerrymander for NDA     2  375.0  311.0  165.0     3.0      NaN      NaN      NaN      NaN
+20     s543      worst-case gerrymander for NDA     2  213.0  171.0  312.0    18.0      NaN      NaN      NaN      NaN
+21     s543                         neutral map     3  301.0  246.0  231.0    11.0      NaN      NaN      NaN      NaN
+22     s543  neutral ensemble (median of 1,000)     3  298.0  244.0  237.0     8.0    291.0    304.0    286.0    310.0
+23     s543       best-case gerrymander for NDA     3  376.0  313.0  162.0     5.0      NaN      NaN      NaN      NaN
+24     s543      worst-case gerrymander for NDA     3  216.0  173.0  308.0    19.0      NaN      NaN      NaN      NaN

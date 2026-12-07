@@ -13,6 +13,7 @@ import networkx as nx
 import numpy as np
 from gerrychain import Graph, MarkovChain, Partition
 from gerrychain.accept import always_accept
+from gerrychain.proposals.tree_proposals import MetagraphError
 from gerrychain.updaters import Tally, cut_edges
 
 from .plans import StateContext
@@ -123,7 +124,7 @@ def optimise(ctx: VoteContext, init: Partition, direction: int, n_bursts: int, b
                     if ctx.cut_km(a) <= max_cut_km and ctx.admin_splits(a) <= max_splits:
                         improved = improved or s > best_s + 1e-12
                         best, best_s = p, s
-        except RuntimeError:
+        except (RuntimeError, MetagraphError):
             # GerryChain could not split some district pair; end this burst and
             # restart from the best plan (the next burst draws different pairs)
             failures += 1
