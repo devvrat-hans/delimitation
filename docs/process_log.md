@@ -212,9 +212,44 @@ The owner answered "Yes, run them" at 11:18:56 to the extra robustness checks: t
 * **Not drawn.** The boundary between the two union territories inside the hatched areas, which the source does not contain.
 * **Redrawn** (12:02:51–12:04:35): the 14 national maps (7 in `outputs/phase1_blind/maps/`, via the new `--maps-only` option of `scripts/04_phase1_maps.py`, and 7 in `results/figures/`). State maps (UP, West Bengal) and all tables came out byte-identical. The 7 phase-1 images therefore no longer match `MANIFEST.sha256`; the plans and data still do (see [blind_protocol.md](blind_protocol.md)).
 
-## Step 17 — Conclusions page (12:07 → 12:12)
+## Step 17 — Conclusions page (12:07 → 12:09:27)
 
 * At the owner's request, all conclusions were collected in bullet points in [`CONCLUSIONS.md`](../CONCLUSIONS.md), with a ten-bullet summary ("Conclusions at a glance") placed in the README right after the description of the experiments.
 * Every number was re-read from the result files (`results/national_results.csv`, `results/state_ranges_*.csv`, `results/replication_west_bengal.csv`, `results/case_studies.md`, `outputs/phase2_scored/ensemble_national_*`). The vote shares (NDA 44.2%, INDIA 41.8%, BJP 36.9% of valid votes excluding NOTA) were recomputed from ECI Report 33.
 * Some figures were newly derived for this page: the share of neutral maps with an NDA majority (100% at 824 seats) or two-thirds (0%), the BJP range across all neutral maps (355–391 at 824 seats; 231–261 at 543), and where the actual 2024 map sits (92.4% of neutral maps give the NDA more than 293, 4.5% fewer, 3.0% equal).
 * Two caveats were added to [limitations](limitations.md): seat reservation is not modelled, and Lok Sabha seats are not built from whole assembly constituencies.
+
+## Step 18 — Project website (12:10 → 12:31)
+
+* **Reference.** The owner asked for a visual website and gave https://labs.s1d.me/the-eci-project as a reference for presentation, not for content or design copying. The reference was viewed in the browser. Its presentation ideas were used here:
+  * a dark/light theme toggle;
+  * a sticky full-India map that changes as the reader scrolls, with short captions;
+  * big headline numbers;
+  * a stepper under the map;
+  * drill-down maps.
+  None of its code, text or graphics were copied.
+* **Data** (`scripts/13_site_data.py`, 28 s; new dependency `topojson`):
+  * 7 constituency maps as TopoJSON, each constituency with its winner, NDA share, margin and 2011 population: the actual 2024 map, plus neutral, best and worst for 824 and 543 seats (round 1);
+  * an India base layer (state outlines, India's full outline, the no-data areas of J&K and Ladakh);
+  * `results.json` (national and state results, ensembles, case studies, West Bengal, robustness).
+  The seat counts in the map files were checked against the published results: all 7 match exactly (e.g. 293/240, 460/381, 561/463, 334/269).
+* **Site** (`site/`: one HTML page, one stylesheet, one script; D3 and topojson-client loaded from a CDN; no build step). Sections:
+  * hero;
+  * the bill;
+  * the scroll-through story (2024 result → neutral → best → worst, with a seat bar and majority and two-thirds marks);
+  * the range of 3,000 neutral maps;
+  * the House (hemicycle) and seats versus votes;
+  * a state explorer (worst, neutral and best maps side by side, with tooltips);
+  * the video's experiments;
+  * robustness;
+  * method;
+  * open data and timeline;
+  * limitations.
+* **Neutral design.** Party colours are used only on data marks; all buttons and decoration are black and white. The dark-mode colours were checked with the dataviz palette validator: the only flag is that the grey used for "Others" has low chroma, which is intended for a neutral category.
+* **Checked in the browser** at 1400 px (dark and light themes), at 375 px (mobile), and with constituency tooltips. Fixes made while checking:
+  * missing values were written as `NaN` (invalid JSON);
+  * `round` was read as text, which broke one chart;
+  * steps were skipped on fast scrolling;
+  * labels were clipped or collided in two charts;
+  * on mobile, the story cards covered the map.
+* **Publishing.** `.github/workflows/pages.yml` deploys `site/` to GitHub Pages. It is skipped while the repository is private, and Pages must be switched on once in the repository settings.

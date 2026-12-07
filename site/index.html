@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same votes, different lines · India's 2026 delimitation, simulated</title>
+<meta name="description" content="With every 2024 vote held fixed, how many Lok Sabha seats can boundary-drawing alone move under India's 824-seat delimitation bill? Blind neutral maps, best and worst cases, three independent rounds, all data public.">
+<meta property="og:title" content="Same votes, different lines">
+<meta property="og:description" content="Boundaries alone move the NDA's tally by about 230 of 824 seats, with identical 2024 votes. A transparent simulation of India's 2026 delimitation.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Cpath d='M7 22 L13 9 L18 17 L22 12 L26 22' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  // theme before first paint: saved choice, else the OS setting
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Same votes, different lines: back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M7 22 L13 9 L18 17 L22 12 L26 22"/></svg>
+    <span>Same votes, different lines</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#story">Maps</a>
+    <a href="#range">Range</a>
+    <a href="#states">States</a>
+    <a href="#video">Video experiments</a>
+    <a href="#method">Method</a>
+    <a href="#open">Data</a>
+  </nav>
+  <div class="theme" role="group" aria-label="Theme">
+    <button type="button" data-set-theme="light">Paper</button>
+    <button type="button" data-set-theme="dark">Night</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow"><span lang="hi">वही वोट, अलग रेखाएँ</span> · India · delimitation, simulated</p>
+    <h1>Same votes.<br>Different lines.</h1>
+    <p class="lede">India's Constitution (132nd Amendment) Bill, 2026 takes the Lok Sabha from <b>543 to 824 seats</b> and redraws every constituency. We kept every 2024 vote where it was cast and changed only the boundaries.</p>
+    <div class="hero-figure">
+      <span class="big" data-count="230" data-prefix="≈">≈230</span>
+      <span class="unit">seats</span>
+    </div>
+    <p class="hero-caption">The gap between the best and the worst map for the NDA, out of 824 seats. Identical votes in both.</p>
+    <div class="cta">
+      <a class="btn primary" href="#story">See the maps</a>
+      <a class="btn" href="https://github.com/devvrat-hans/delimitation/blob/main/CONCLUSIONS.md">All conclusions</a>
+      <a class="btn ghost" href="https://github.com/devvrat-hans/delimitation">Code &amp; data</a>
+    </div>
+  </div>
+  <figure class="hero-map">
+    <svg id="hero-map" role="img" aria-label="Map of India with 824 simulated constituencies, neutral map, coloured by the winning bloc"></svg>
+    <figcaption>
+      <span class="key"><i class="sw nda"></i>NDA <b>460</b></span>
+      <span class="key"><i class="sw india"></i>INDIA <b>348</b></span>
+      <span class="key"><i class="sw others"></i>Others <b>16</b></span>
+      <span class="muted">Neutral map, 824 seats, round 1</span>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- THE BILL -->
+<section class="band" id="bill">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">The bill</p>
+      <div class="jump"><span data-count="543">543</span><span class="arrow">→</span><span data-count="824">824</span></div>
+      <p class="sub">Lok Sabha seats</p>
+      <ul class="chips">
+        <li>Every state gets 50% more seats, odd counts rounded up</li>
+        <li>State shares frozen until 2051</li>
+        <li>Constituencies redrawn on Census 2011</li>
+      </ul>
+      <p class="note">Each state's seat count is fixed by the bill. What is left to decide is <b>where the lines go</b>. That is what this project measures.</p>
+    </div>
+    <figure class="card">
+      <figcaption class="card-title">Seats per state, today → under the bill <span class="muted">(10 largest)</span></figcaption>
+      <svg id="bill-chart" role="img" aria-label="Paired bars: seats per state today and under the bill"></svg>
+    </figure>
+  </div>
+</section>
+
+<!-- SCROLLY STORY -->
+<section id="story" class="scrolly">
+  <div class="sticky">
+    <div class="map-head">
+      <div class="counter"><span id="story-nda">293</span><small>NDA seats</small></div>
+      <div class="seatbar-wrap"><svg id="story-bar" aria-hidden="true"></svg></div>
+    </div>
+    <svg id="story-map" role="img" aria-label="Map of India coloured by winning bloc, changing with each step"></svg>
+    <div class="stepper" role="tablist" aria-label="Map shown">
+      <button role="tab" data-step="0">2024 result</button>
+      <button role="tab" data-step="1">Neutral</button>
+      <button role="tab" data-step="2">Best for NDA</button>
+      <button role="tab" data-step="3">Worst for NDA</button>
+    </div>
+  </div>
+  <div class="steps">
+    <article class="step" data-step="0">
+      <p class="eyebrow">543 seats · actual 2024 map</p>
+      <h2>Start with the real result.</h2>
+      <p class="stat"><b>293</b> NDA · <b>234</b> INDIA · <b>16</b> others</p>
+      <p>The 2024 map, rebuilt from this project's building blocks. With the official votes it reproduces <b>all 543 winners</b>, which checks the data.</p>
+    </article>
+    <article class="step" data-step="1">
+      <p class="eyebrow">824 seats · neutral map</p>
+      <h2>Now 824 seats, drawn blind.</h2>
+      <p class="stat"><b>460</b> NDA · <b>348</b> INDIA · <b>16</b> others</p>
+      <p>Population and geography only: equal population (±10%), contiguous, compact, respecting district lines. These maps were published <b>before any vote data was downloaded</b>.</p>
+    </article>
+    <article class="step" data-step="2">
+      <p class="eyebrow">824 seats · best case for the NDA</p>
+      <h2>Same votes. Lines drawn for the NDA.</h2>
+      <p class="stat"><b>561</b> NDA · above the <b>550</b> needed for two-thirds</p>
+      <p>Same population and contiguity rules, and shapes no less compact than ordinary neutral maps.</p>
+    </article>
+    <article class="step" data-step="3">
+      <p class="eyebrow">824 seats · worst case for the NDA</p>
+      <h2>Same votes. Lines drawn against it.</h2>
+      <p class="stat"><b>334</b> NDA · short of the <b>413</b> majority</p>
+      <p>Same rules, same optimiser, same budget, opposite direction. Not one vote differs between the four maps.</p>
+    </article>
+  </div>
+</section>
+
+<!-- RANGE -->
+<section class="band" id="range">
+  <div class="wrap">
+    <p class="eyebrow">How unusual is that?</p>
+    <h2 class="h2">3,000 neutral maps barely disagree. The gerrymanders land far outside them.</h2>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Scenario"><button data-range="s824" class="on">824 seats</button><button data-range="s543">543 seats</button></div>
+    </div>
+    <figure class="card">
+      <svg id="range-chart" role="img" aria-label="Distribution of NDA seats in 3,000 neutral maps, with the best-case and worst-case maps marked"></svg>
+      <div class="legend" id="range-legend"></div>
+    </figure>
+    <div class="tiles" id="range-tiles"></div>
+  </div>
+</section>
+
+<!-- HOUSE -->
+<section class="band alt" id="house">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">The House</p>
+      <h2 class="h2">824 seats under each map</h2>
+      <div class="seg" role="group" aria-label="Map"><button data-house="neutral" class="on">Neutral</button><button data-house="best">Best for NDA</button><button data-house="worst">Worst for NDA</button></div>
+      <svg id="house-chart" role="img" aria-label="Hemicycle of 824 seats coloured by bloc"></svg>
+      <p class="muted small" id="house-note"></p>
+    </div>
+    <div>
+      <p class="eyebrow">Seats versus votes</p>
+      <h2 class="h2">44.2% of the votes. Anywhere from 40% to 68% of the seats.</h2>
+      <svg id="share-chart" role="img" aria-label="NDA vote share compared with its seat share on each map"></svg>
+      <div class="callout">
+        <b>BJP on its own</b> wins a majority only in the best-case maps (<b>463 / 470 / 465</b> of 824). Neutral maps give it <b>373–381</b>, and all 3,000 random neutral maps <b>355–391</b>.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATES -->
+<section class="band" id="states">
+  <div class="wrap">
+    <p class="eyebrow">Where the room is</p>
+    <h2 class="h2">A few big, competitive states hold most of the range</h2>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Scenario"><button data-sc="s824" class="on">824 seats</button><button data-sc="s543">543 seats</button></div>
+      <span class="muted small">Pick a state to see its three maps. Round 1 shown.</span>
+    </div>
+    <div class="explorer">
+      <figure class="card list">
+        <div class="legend">
+          <span class="key"><i class="dot india"></i>Worst for NDA</span>
+          <span class="key"><i class="tick"></i>Neutral (median)</span>
+          <span class="key"><i class="dot nda"></i>Best for NDA</span>
+        </div>
+        <div id="state-list" role="listbox" aria-label="States, sorted by range"></div>
+      </figure>
+      <div class="card maps">
+        <div class="state-head"><h3 id="state-name">Uttar Pradesh</h3><span class="muted" id="state-seats"></span></div>
+        <div class="triptych">
+          <figure><figcaption>Worst for NDA <b id="cnt-worst"></b></figcaption><svg id="sm-worst"></svg></figure>
+          <figure><figcaption>Neutral <b id="cnt-neutral"></b></figcaption><svg id="sm-neutral"></svg></figure>
+          <figure><figcaption>Best for NDA <b id="cnt-best"></b></figcaption><svg id="sm-best"></svg></figure>
+        </div>
+        <p class="muted small">Colour = winning bloc. Hover a constituency for its result. Same 2024 votes in all three maps. Vote shares in tooltips are of votes for the main competitors (NOTA and minor candidates excluded).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO EXPERIMENTS -->
+<section class="band alt" id="video">
+  <div class="wrap">
+    <p class="eyebrow">Experiments suggested by the video</p>
+    <h2 class="h2">Checking two claims from the <a href="https://www.youtube.com/watch?v=XSFXrGVOaZI">Yogendra Yadav video</a></h2>
+    <div class="two">
+      <figure class="card">
+        <figcaption class="card-title">West Bengal, 63 seats, 2019 votes: BJP seats</figcaption>
+        <svg id="wb-chart" role="img" aria-label="BJP seats in West Bengal: reported simulation versus this project's three rounds"></svg>
+        <div class="legend"><span class="key"><i class="diamond"></i>Reported (PTI, 29 Nov 2026)</span><span class="key"><i class="dot ink"></i>This project, rounds 1–3</span></div>
+        <p class="small">The reported extremes, <b>36</b> and <b>17</b>, are reproduced (ours: 34–36 and 16–17). The reported even-handed map, 28, sits at the top of our neutral range.</p>
+      </figure>
+      <figure class="card">
+        <figcaption class="card-title">Are real maps outliers? Where each state's actual map sits among 3,000 neutral maps (2024 votes, year the map was drawn)</figcaption>
+        <svg id="outlier-chart" role="img" aria-label="For each state, the share of neutral maps that give the NDA fewer seats than the actual map"></svg>
+        <p class="small"><b>Assam (2023)</b> and <b>J&amp;K (2022)</b> favour the NDA more than 84% and 90% of neutral maps. But maps drawn in <b>2008</b> sit in the tails too, in both directions. An unusual map is <b>not proof of intent</b>.</p>
+      </figure>
+    </div>
+    <div class="tiles">
+      <div class="tile"><span class="v">8.1×</span><span class="l">largest vs smallest Assam assembly seat (after 2023, 2011 population estimates)</span></div>
+      <div class="tile"><span class="v">28%</span><span class="l">of Assam's assembly seats within ±10% of the average</span></div>
+      <div class="tile"><span class="v">7 → 29</span><span class="l">BJP seats in West Bengal with 2024 votes, from worst to best case (neutral maps: 17–19)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROBUSTNESS -->
+<section class="band" id="robust">
+  <div class="wrap">
+    <p class="eyebrow">Robustness</p>
+    <h2 class="h2">Does the range survive coarser data and a tighter population rule?</h2>
+    <figure class="card">
+      <svg id="robust-chart" role="img" aria-label="NDA seats, best and worst case, under three versions of the experiment"></svg>
+      <div class="legend"><span class="key"><i class="dot india"></i>Worst for NDA</span><span class="key"><i class="dot ink"></i>Neutral</span><span class="key"><i class="dot nda"></i>Best for NDA</span></div>
+      <p class="small muted" id="robust-note"></p>
+    </figure>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="band alt" id="method">
+  <div class="wrap">
+    <p class="eyebrow">How it was done</p>
+    <h2 class="h2">Four steps, same rules everywhere</h2>
+    <ol class="steps4">
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12h20v18H8zM32 12h24v10H32zM32 26h24v14H32zM8 34h20v18H8zM32 44h24v8H32z"/></svg>
+        <h3>13,331 building blocks</h3>
+        <p>The 4,105 assembly constituencies, cut into pieces of equal 2011 population: about 16 per seat at 824 seats.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M14 46 50 18"/></svg>
+        <h3>Neutral maps, drawn blind</h3>
+        <p>Population and geography only. ±10% population, contiguous, compact, respecting districts. Plus 1,000 random neutral maps per state, per round.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="32" r="6"/><circle cx="50" cy="32" r="6"/><path d="M20 32h24"/><path d="M14 14v8M50 42v8"/></svg>
+        <h3>Votes only after a public commit</h3>
+        <p>Neutral maps pushed to GitHub at <b>03:54:46 IST</b>. First election data downloaded at <b>03:57:15</b>.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 50 26 30l10 10 18-24"/><path d="M10 14l16 20 10-8 18 24" opacity=".45"/></svg>
+        <h3>Same rules, both directions</h3>
+        <p>An optimiser (GerryChain ReCom, short bursts) searched for the most and the fewest NDA seats under the same rules and budget.</p>
+      </li>
+    </ol>
+    <div class="checks">
+      <div><span class="v">543 / 543</span><span class="l">winners of 2024 reproduced from the vote data</span></div>
+      <div><span class="v">Exact</span><span class="l">match with ECI's totals for every party in every seat</span></div>
+      <div><span class="v">≤ 7 seats</span><span class="l">between the three independent rounds, nationally</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN -->
+<section class="band" id="open">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Everything is public</p>
+      <h2 class="h2">Check every number yourself</h2>
+      <div class="links">
+        <a href="https://github.com/devvrat-hans/delimitation"><b>Code &amp; data</b><span>The whole pipeline, from raw data to these maps</span></a>
+        <a href="https://github.com/devvrat-hans/delimitation/blob/main/CONCLUSIONS.md"><b>Conclusions</b><span>Every finding with its source and caveats</span></a>
+        <a href="https://github.com/devvrat-hans/delimitation/tree/main/outputs"><b>Every map</b><span>All plans as tables (building block → constituency)</span></a>
+        <a href="https://github.com/devvrat-hans/delimitation/blob/main/docs/process_log.md"><b>Process log</b><span>Every step, crash and fix, with timestamps</span></a>
+        <a href="https://github.com/devvrat-hans/delimitation/blob/main/docs/prompts.md"><b>Prompts</b><span>The instructions given to the AI assistant</span></a>
+        <a href="https://github.com/devvrat-hans/delimitation/blob/main/docs/limitations.md"><b>Limitations</b><span>Read before quoting a number</span></a>
+      </div>
+      <p class="small muted">The analysis code and documents were produced with the AI coding assistant Claude Opus 5.5 (Anthropic), working from the prompts published above.</p>
+    </div>
+    <div>
+      <p class="eyebrow">The night, in timestamps (IST, 7 Dec 2026)</p>
+      <ol class="timeline">
+        <li><time>00:50</time>Request received</li>
+        <li><time>01:31</time>Data pipeline committed: geometry and population only</li>
+        <li class="key"><time>03:54</time>Neutral maps pushed to GitHub, before any vote data</li>
+        <li><time>03:57</time>First election results downloaded</li>
+        <li><time>04:20</time>Votes checked: 543 of 543 winners reproduced</li>
+        <li><time>06:15</time>Best- and worst-case maps finished</li>
+        <li><time>06:23</time>Report published</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- LIMITS -->
+<section class="band alt" id="limits">
+  <div class="wrap">
+    <p class="eyebrow">What this does not show</p>
+    <h2 class="h2">Read this before quoting a number</h2>
+    <div class="limits">
+      <div><h3>Not a forecast</h3><p>Voters, candidates and alliances react to new boundaries. Here they are held fixed on purpose.</p></div>
+      <div><h3>The true range is likely wider</h3><p>Best and worst are what our optimiser found within its budget, with votes even inside each assembly segment.</p></div>
+      <div><h3>No claim about intent</h3><p>Nothing here says what any commission did or will do.</p></div>
+      <div><h3>Simplified rules</h3><p>Seat reservation is not modelled, and Lok Sabha seats are built from pieces of assembly constituencies, not whole ones.</p></div>
+      <div><h3>Not bit-for-bit reproducible</h3><p>The redistricting library gives similar, not identical, maps on re-runs. The exact maps used are published.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><b>Same votes, different lines.</b> A neutral, mathematical simulation. It takes no position on the bill or on any party, and is not affiliated with the Election Commission of India or any political party.</p>
+    <p class="small muted">Votes: Election Commission of India, 2024 Statistical Reports 33 and 34. Population: Census of India 2011, WorldPop 2011. Boundaries: DataMeet, india-geodata, ECI. Outer boundary of India: Census of India 2011 district map; hatched areas of J&amp;K and Ladakh have no 2011 census data or electoral rolls, so no seats are simulated there. Code MIT, data and figures CC BY-SA 4.0.</p>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

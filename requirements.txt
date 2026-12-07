@@ -14,3 +14,4 @@ rustworkx==0.18.1
 scipy==1.18.1
 shapely==2.2.0
 tabulate==0.10.0
+topojson==2.2

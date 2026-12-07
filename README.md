@@ -12,6 +12,8 @@ For every state we drew:
 
 Everything was run in **three independent rounds**, with different random seeds, for **824 seats** (the bill) and **543 seats** (today's allocation).
 
+**Interactive website:** [`site/`](site/), with maps, the scroll-through story, a state explorer and every chart. It will be live at https://devvrat-hans.github.io/delimitation/ once the repository is public and GitHub Pages is switched on. To view it locally, run `python3 -m http.server 8765 --directory site` and open http://localhost:8765.
+
 ## Conclusions at a glance
 
 Same 2024 votes throughout (NDA 44.2%, INDIA 41.8%, BJP 36.9%). Numbers are round 1 / round 2 / round 3. All conclusions, with sources and caveats: **[CONCLUSIONS.md](CONCLUSIONS.md)**.
@@ -146,6 +148,8 @@ WORKERS=1 python scripts/07_gerrymander.py 60 2024
 python scripts/08_case_studies.py && python scripts/09_report.py
 python scripts/05a_parse_ac_results.py 2019 && python scripts/05_build_votes.py ac 2019
 WORKERS=1 python scripts/07_gerrymander.py 60 2019 WB && python scripts/10_replication_wb.py
+bash scripts/11_robustness.sh && python scripts/12_robustness_report.py   # robustness checks (824 seats)
+python scripts/13_site_data.py              # data for the website (site/data/)
 ```
 
 GerryChain 1.0's ReCom chains are not bit-for-bit reproducible even with fixed seeds, so a re-run gives statistically similar maps, not identical ones. The exact maps used are published.
@@ -164,6 +168,7 @@ outputs/phase3_gerrymander*/  best/worst-case plans and diagnostics
 outputs/case_studies/    outlier tests of actual maps
 results/                 headline tables and figures
 docs/                    bill, methodology, limitations, blind protocol, process log, timeline, prompts
+site/                    the project website (static HTML/CSS/JS; data in site/data/)
 tools/                   thermal guard used to keep the laptop under 95 °C during runs
 logs/                    raw run logs
 ```

@@ -60,6 +60,9 @@ All times are IST, 7 December 2026. **Sources:** file creation (B) and modificat
 | 53 | 11:59:11 | | | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
 | 54 | ~12:00 | 12:04:35 | ~5 min | National maps redrawn on India's full official outline (owner's request) | process log 16 |
 | 55 | 12:06:07 | — | — | Commit `29d8e26` pushed (maps on full outline; robustness code) | git log |
-| 56 | 12:07 | 12:12 | ~5 min | Conclusions page (`CONCLUSIONS.md`) and README summary (owner's request) | process log 17 |
+| 56 | 12:07 | 12:09:27 | ~2.5 min | Conclusions page (`CONCLUSIONS.md`) and README summary (owner's request) | process log 17 |
+| 57 | 11:59:11 | 12:28:18 | 29 min 7 s | Robustness run, round 1, ±5% band | `logs/11_robustness.log` |
+| 58 | 12:10 | 12:31 | ~21 min | Project website: reference viewed, data export, site built and checked in the browser (owner's request) | process log 18 |
+| 59 | 12:28:18 | | | Robustness run, round 2, PC-level votes | `logs/11_robustness.log` |
 
 Per-task run times (seconds per state, scenario and round) are in `outputs/phase1_blind/neutral_plan_metrics.csv` (column `secs`) and in the run logs.

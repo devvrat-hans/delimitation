@@ -77,3 +77,7 @@ While the robustness checks were running:
 > Also add one file for the conclusions, and also add the conclusions to the README, at the top, in the best place possible. I want to present all the conclusions of our study as transparently as possible, in bullet points, so that the person viewing doesn't have to read everything to understand them.
 
 (Result: [`CONCLUSIONS.md`](../CONCLUSIONS.md) and "Conclusions at a glance" near the top of the [README](../README.md).)
+
+> I also want you to create a proper website for this, with a front end where it can be displayed in the best possible way. I don't want the website loaded with a lot of text; it should have proper graphics. It should represent India properly. It should have a modern UI/UX and be really good. Add all the important text that should be there, and be as transparent as possible. Don't make it look like a typical research page stuffed only with text and no visuals. I'll give you a reference website that has done the representation part well (I don't know about their statistics): https://labs.s1d.me/the-eci-project. Don't copy the UI/UX of the entire website; take inspiration from how they represent things in different ways without stuffing everything with text.
+
+(Result: [`site/`](../site/); [`process_log.md`](process_log.md), step 18.)
